@@ -54,6 +54,8 @@ The character window, its slots and side panels in the EldoUI look, with item le
 
 The friends, guild, calendar, group finder and PvP windows in the EldoUI look, with class colors, a friends search and movable windows.
 
+On the game's Group Finder **Browse** page, use the EldoUI filter bar to narrow listings by activity, class, leader level, role, group size, friends or guild, and text. **Recent** dims older listings. **Unsaved** dims listings whose activities all match your saved instances. Rows that miss a filter stay dimmed so you can still inspect them in the game's list. Find the age limit and filter settings under **Social > Group finder**.
+
 ## NPC Windows
 
 Quest, gossip and other NPC dialogs, the pet stable and the barber shop in the EldoUI look.

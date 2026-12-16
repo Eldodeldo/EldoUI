@@ -88,6 +88,9 @@ EldoUI never connects to the internet and sends nothing to its author or to any 
 
 - **Version check** (on by default) tells guild and group members which EldoUI version you have, so you get one chat line when someone has a newer one. Never sent in combat, boss fights or PvP matches. Turn it off under Plugins > Notices.
 - **Party Quests sync** (on by default) shares your quest progress with your group and shows theirs. Not in battlegrounds or arenas. Turn it off under Party Quests > Sync with group.
+- **Guild quest giver sharing** (off by default) exchanges recorded quest giver locations with guild members who enable it. The addon messages contain a quest ID, NPC ID, giver name, map, and approximate coordinates. Transfers pause in combat and instances. The setting is in My Adventure > Data.
+
+The Journal can also make a copyable list of quest giver locations you found. It includes quest and NPC IDs, giver names, maps, and approximate coordinates. The copy contains only your own discoveries and omits character names.
 
 ## Documentation
 

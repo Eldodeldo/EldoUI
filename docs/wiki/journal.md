@@ -18,6 +18,14 @@ It writes down only what the game shows you. It never reads the combat log, neve
 
 The Dungeons view follows the game's encounter order for matched Classic bosses. Group encounters use the game's fight name and keep the existing loot sources. The list puts rare spawns below the main encounters.
 
+### Quest giver discoveries
+
+Open **Catalog > Zones** to find **Places you found**. When you accept a quest from a giver whose start is missing from the Journal's data, it can remember the giver and your approximate location. Keep **Remember new Forever content** on in My Adventure. Recording the giver name uses the English game client.
+
+Use **Export** to copy your discoveries or **Import** to review someone else's list. Your game or the Journal's data needs to recognize the quest before you can add its location. Shared locations have a question mark on quest giver pins and carry a source label on the waypoint. Your own discoveries and known quest starts take priority.
+
+In **My Adventure > Data**, **Share quest giver locations with your guild** is off by default. Turn it on to exchange discoveries with guild members who also enable it. The Journal sends a few locations per minute outside combat and instances. Turning it off stops new exchanges. Locations you already received remain available.
+
 For WoW: Forever dungeon drops, the Journal shows your other characters' observations alongside your own. Drops are counted from what your characters saw. The Alts recording exclusion also hides those observations from the Journal.
 
 ## Where it is saved

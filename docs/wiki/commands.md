@@ -50,12 +50,12 @@ Every command starts with `/eui` (or `/eldoui`). Names ignore case, and a unique
 |---|---|
 | `/eui profile` | List profiles; also `use <name>`, `copy <from>`, `reset`, `delete <name>` |
 | `/eui renameprofile <new name>` | Rename the profile this character uses |
-| `/eui copyparts <profile>` | Copy chosen modules from another profile |
+| `/eui copyparts <profile>` | Copy chosen modules and settings from another profile |
 | `/eui classprofile [<profile>\|none]` | The profile new characters of your class start with |
 | `/eui profilerules on`, `off` | Switch profiles by talent group and content |
 | `/eui data` | The Saved data page: the copies kept before each update and the values set aside instead of deleted; also `list`, `restore <part> [<name>]`, `follow <part> [<name>]` |
-| `/eui export [all\|<module>]` | Export settings as a share string |
-| `/eui exportlua [all\|<module>]` | Export settings as a readable Lua table |
+| `/eui export [all\|positions\|framevisibility\|keymap\|<module>]` | Export settings as a share string |
+| `/eui exportlua [all\|positions\|framevisibility\|keymap\|<module>]` | Export settings as a readable Lua table |
 | `/eui import` | Open the import window: EldoUI, EllesmereUI, ElvUI and Edit Mode strings, or a bundle of several strings at once |
 | `/eui send <party\|raid\|guild\|player>` | Offer your settings to a group, guild or player |
 | `/eui capture <addon>` | Save another addon's setup into EldoUI (Details, CooldownManager) |
@@ -76,7 +76,7 @@ Commands that belong to one module.
 | `/eui macros` | Macro Editor | Open the EldoUI macro editor |
 | `/eui go [text]` | Finder | Open the Finder search box: panels, settings, mounts, toys, items, macros and places |
 | `/lg [text]`, `/eui guide`, `/eui lootguide` | Loot Guide | Open or close the Loot Guide |
-| `/eui journey [section\|text]` | My Adventure | Open or close My Adventure, on a section or searched; also `data`, `report`, `check`, `export` and `import` ([all of them](my-adventure.md#commands)) |
+| `/eui journey [section\|text]` | My Adventure | Open or close My Adventure, on a section or searched; also `data`, `report`, `check`, `census`, `export` and `import` ([all of them](my-adventure.md#commands)) |
 | `/eui jot [text]` | My Adventure | Write a quick journal note here and now |
 | `/eui adventure [on\|off\|toggle\|<section>]` | My Adventure | Switch My Adventure on or off, open its settings, or open a section |
 | `/eui attune [name]` | Loot Guide | The Loot Guide on the Attunements tab, or one attunement by name |
@@ -98,7 +98,9 @@ Commands that belong to one module.
 | `/eui chat mute <channel>` and more | Chat | Mutes, filters, colors and keyword alerts |
 | `/eui eim [name]` | Instant Messages | The whisper history, or a conversation with a name |
 | `/eui tt` | Chat | Whisper your target: opens the chat box as /w with its name |
+| `/eui photo` | General | Photo mode on or off: no interface, nameplates or floating names until Esc |
 | `/eui chatguild [mute <guild>\|unmute <guild>\|hidden]` | Chat | Muted guilds in chat; no word opens the list |
+| `/eui ignore [Name-Realm]` | Chat | Hide a player's chat on all your characters; no name opens the account ignore list |
 | `/eui trade` | Chat | Open the Trade board of recent trade offers (turn it on in Chat settings first) |
 | `/eui lfg` | Group board | Open the board for public group listings. Enable Group board and Improve for Chat and Group finder first. |
 | `/eui note "First Surname" text` | Player Notes | Save a note. Leave off the text to read it, or use `/eui note list` for all your notes. |
@@ -112,6 +114,7 @@ Commands that belong to one module.
 | `/eui raidtools` | Raid Tools | Show the raid tools bar for a minute |
 | `/eui summon` | Raid Tools | Open the summon list |
 | `/eui raidnote` | Raid Tools | Open the raid note |
+| `/eui groups` | Raid Tools | Save, restore or sort the raid groups |
 | `/eui pull [seconds\|cancel]` | Raid Tools | Start the group pull countdown (party, or lead or assist in a raid), or cancel it |
 | `/eui timeline [test dungeon\|raid\|pull\|stop]` | Encounter Timeline | The timeline settings, or start and stop a test fight |
 | `/eui dbm [setup\|undo\|apply\|test]` | Deadly Boss Mods | Set up Deadly Boss Mods with EldoUI's profile, switch back, apply it again, or show test timers |

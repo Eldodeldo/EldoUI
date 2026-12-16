@@ -20,7 +20,11 @@ Alt-click an item in your bags to disenchant it, or Alt-click a lockbox to pick 
 
 ## Loot Guide
 
-A loot journal for dungeons and raids, best-in-slot sets, a wishlist, search and item pages, and loot lines in item tooltips. The data (drops, chances, creatures and quests) comes from the separate EldoUI_LootData folder, which is generated from CMaNGOS classic-db: Classic values, so WoW: Forever may differ. Open it with `/lg`. All nine WoW: Forever dungeons have their own pages with their level range and zone; a boss joins its page the first time you defeat it, with the items you see it drop. With Drop chances set to Seen or Both, item tooltips show which WoW: Forever dungeon boss you saw drop the item and the number of drops observed across your characters.
+Open `/lg` and choose **Journal** to browse dungeons and raids. Search by name, zone or boss, or narrow the list to your level. Each of the nine new WoW: Forever dungeons has its own page with its known bosses, zone and level range. Open the quest list to see your progress, the map for available floors, or **Access** for known entry requirements and saved lockouts. **My characters** in Access uses the group and scope selected in Alts.
+
+In **Catalog > Crafting**, open a profession to see recipes, known reagents and where to learn a recipe when that information is available. Choose **Camp recipes** in the kind filter to find Camp crafts for that profession.
+
+The Loot Guide also has best-in-slot sets, a wishlist, item pages and loot lines in item tooltips. The optional EldoUI_LootData folder adds Classic drop tables, chances, creatures and quests from CMaNGOS classic-db. WoW: Forever drops can differ. With Drop chances set to Seen or Both, item tooltips show the WoW: Forever boss you saw drop an item and the recorded drop count across your characters.
 
 ## My Adventure
 

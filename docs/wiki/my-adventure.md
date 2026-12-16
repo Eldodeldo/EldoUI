@@ -123,6 +123,7 @@ Companions keep hyphenated last names. Older spellings of the same name are comb
 | `/eui journey data` | The journal data's versions and counts. |
 | `/eui journey report` | Copy new Forever content for a journal-data issue. |
 | `/eui journey check [from-to \| stop]` | After a Forever patch: check which quests of the data the game still knows. |
+| `/eui journey census` | Ask the game for the title and level of the quests your Eldostar guide and the game's quest-starting items name that the data does not know yet, and note them for Report new content. |
 | `/eui journey export [markdown \| html \| text \| code]` | Export your journal to a copy box. |
 | `/eui journey import [code]` | Import from Forever Journal, or paste a backup code. |
 | `/eui jot [text]` | Write a quick note. |

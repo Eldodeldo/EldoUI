@@ -49,6 +49,7 @@ Every file in `Media/` is listed here with its source and license. Nothing in th
 | `SairaCondensed-SemiBold.ttf` | Saira Condensed SemiBold | The Saira Project Authors (Omnibus-Type) | https://github.com/google/fonts/tree/main/ofl/sairacondensed | SIL OFL 1.1, see `OFL-SairaCondensed.txt` |
 | `SairaCondensed-Bold.ttf` | Saira Condensed Bold | same as above | same as above | SIL OFL 1.1, see `OFL-SairaCondensed.txt` |
 | `Anton-Regular.ttf` | Anton Regular | The Anton Project Authors (Vernon Adams) | https://github.com/google/fonts/tree/main/ofl/anton | SIL OFL 1.1, see `OFL-Anton.txt` |
+| `AtkinsonHyperlegibleNext-Medium.ttf` | Atkinson Hyperlegible Next Medium | The Atkinson Hyperlegible Next Project Authors (Braille Institute, Applied Design Works, Letters from Sweden) | https://github.com/googlefonts/atkinson-hyperlegible-next | SIL OFL 1.1, see `OFL-AtkinsonHyperlegibleNext.txt` |
 | `FjallaOne-Regular.ttf` | Fjalla One Regular | The Fjalla Project Authors (Sorkin Type) | https://github.com/google/fonts/tree/main/ofl/fjallaone | SIL OFL 1.1, see `OFL-FjallaOne.txt` |
 | `ChakraPetch-SemiBold.ttf` | Chakra Petch SemiBold | The Chakra Petch Project Authors (Cadson Demak) | https://github.com/google/fonts/tree/main/ofl/chakrapetch | SIL OFL 1.1, see `OFL-ChakraPetch.txt` |
 | `ChakraPetch-Bold.ttf` | Chakra Petch Bold | same as above | same as above | SIL OFL 1.1, see `OFL-ChakraPetch.txt` |
@@ -105,6 +106,7 @@ Every file in `Media/` is listed here with its source and license. Nothing in th
 | `OFL-BebasNeue.txt` | License text for Bebas Neue | | https://github.com/google/fonts/blob/main/ofl/bebasneue/OFL.txt | |
 | `OFL-SairaCondensed.txt` | License text for Saira Condensed | | https://github.com/google/fonts/blob/main/ofl/sairacondensed/OFL.txt | |
 | `OFL-Anton.txt` | License text for Anton | | https://github.com/google/fonts/blob/main/ofl/anton/OFL.txt | |
+| `OFL-AtkinsonHyperlegibleNext.txt` | License text for Atkinson Hyperlegible Next | | https://github.com/googlefonts/atkinson-hyperlegible-next/blob/main/OFL.txt | |
 | `OFL-FjallaOne.txt` | License text for Fjalla One | | https://github.com/google/fonts/blob/main/ofl/fjallaone/OFL.txt | |
 | `OFL-ChakraPetch.txt` | License text for Chakra Petch | | https://github.com/google/fonts/blob/main/ofl/chakrapetch/OFL.txt | |
 | `OFL-RussoOne.txt` | License text for Russo One | | https://github.com/google/fonts/blob/main/ofl/russoone/OFL.txt | |

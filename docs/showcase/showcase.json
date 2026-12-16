@@ -171,7 +171,7 @@
     {
       "module": "Social",
       "title": "Friends and Social",
-      "text": "Friends, guild, calendar, group finder and PvP windows in the EldoUI look, with class colors, a friends search and movable windows.",
+      "text": "Friends, guild, calendar and PvP in the EldoUI look, with native Group Finder filters for activity, class, level, listing age and saved instances.",
       "wiki": "modules",
       "page": "features/interface.md#friends-and-social"
     },
@@ -539,7 +539,7 @@
     {
       "module": "LootGuide",
       "title": "Loot Guide",
-      "text": "Loot journal with all nine WoW: Forever dungeons, best-in-slot sets, wishlist and loot lines in item tooltips.",
+      "text": "Dungeon and raid journal, quest progress, profession recipes, known reagents, best-in-slot sets, wishlist and item sources.",
       "wiki": "modules",
       "page": "features/items-economy.md#loot-guide"
     },
@@ -833,7 +833,7 @@
     {
       "module": "Fishing",
       "title": "Fishing",
-      "text": "Fishing mode: one key casts, then loots the bobber; a bar with Cast, Lure and Swap, and a catch log per spot.",
+      "text": "One key casts Fishing and loots the bobber on separate presses. Search your Catch journal by item, zone or recorded spot.",
       "wiki": "modules",
       "page": "features/quality-of-life.md#fishing"
     },

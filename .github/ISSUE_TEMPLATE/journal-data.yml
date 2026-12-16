@@ -27,6 +27,7 @@ body:
         - Attunement step
         - Zone level range
         - Rare
+        - WoW: Forever boss drops
         - Several of these
     validations:
       required: true
