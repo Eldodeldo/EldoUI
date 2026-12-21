@@ -38,6 +38,8 @@ Upgrade arrows from a stat-weight scale in tooltips, bags, merchants, loot rolls
 
 Shopping lists, quick selling with price checks, canceling, full scans, crafting costs, disenchant values and a price database for the auction house.
 
+The Upgrades tab lists the gear from your last full scan that is an upgrade for any of your characters on this realm and faction, rated against the gear that character last wore. Pick a character, set its max price and level range, and choose Cheap upgrades, Suggested (the best piece for each slot and what the whole set costs) or Wishlist (its Loot Guide wishlist items at any price). Each random bonus, such as "of the Eagle", has its own row and price. Buy opens Blizzard's own buy screen on that exact item, where you confirm the purchase. The full scan also keeps a price for each random bonus and reads a scan another addon started.
+
 Shopping also shows deals from searches and full scans you start. Set a target price on the watch list, open an exact result in Buy, and see a warning when your proposed sale is far below the usual price.
 
 Prices and posting history stay with their faction or neutral market. Saved prices are available once the game identifies the market.

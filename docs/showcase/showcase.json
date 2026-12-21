@@ -567,7 +567,7 @@
     {
       "module": "Auction",
       "title": "Auction House",
-      "text": "Shopping lists, quick selling with price checks, canceling, full scans, crafting costs and a price database for the auction house.",
+      "text": "Shopping lists, quick selling with price checks, canceling, gear upgrades for every character, full scans, crafting costs and a price database for the auction house.",
       "wiki": "modules",
       "page": "features/items-economy.md#auction-house"
     },
