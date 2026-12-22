@@ -18,7 +18,21 @@ Tick **Load out of date AddOns** on the AddOns list of the character screen. Thi
 
 ## The Loot Guide says its data is not installed, or chat emoji do not show
 
-The Loot Guide data (`EldoUI_LootData`), the guides (`EldoUI_GuideData`), the gear simulator (`EldoUI_LootSim`), the emoji pictures (`EldoUI_Emoji`), and the Danish texts (`EldoUI_Locale_daDK`) are separate addon folders. They must sit directly in `Interface\AddOns`, next to `EldoUI`, not inside it. A release zip already has them in the right place.
+The Loot Guide data (`EldoUI_LootData`), the guides (`EldoUI_GuideData`), the gear simulator (`EldoUI_LootSim`), the emoji pictures (`EldoUI_Emoji`), the Danish texts (`EldoUI_Locale_daDK`) and the aura engine (`EldoUI_Auras` and three more) are separate addon folders. They must sit directly in `Interface\AddOns`, next to `EldoUI`, not inside it. A release zip already has them in the right place.
+
+## My auras do not show, or /eui wa says no aura engine is running
+
+Turn the engine on in `/eui wa` and reload; it has to start before you log in. If the button does nothing after an update, close the game and start it again, since the game finds new addon folders only when it starts.
+
+## Can I keep my own aura addon?
+
+Yes. While your own aura addon is on, EldoUI's engine stays off and `/eui wa` works through your addon. You can bring your auras along to EldoUI's engine from the Aura Packs page, and go back to your addon at any time. Your addon keeps its own copy.
+
+## Can I use packs made for FojjiCore or AnoUI?
+
+Yes. Install the addon the pack asks for; the import names it. Its packs then work with EldoUI's aura engine or with your own aura addon.
+
+AnoUI's class packs hang on its own player frame. Leave that frame on there and switch off its other unit frames, and EldoUI draws the rest. For every other part, EldoUI steps aside only while AnoUI's part for the same job is on; whole modules follow with the next `/reload`.
 
 ## Another addon already does this. Do they clash?
 

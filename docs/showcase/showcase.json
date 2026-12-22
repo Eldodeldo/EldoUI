@@ -359,6 +359,13 @@
       "page": "features/combat.md#aura-groups"
     },
     {
+      "module": "AuraEngine",
+      "title": "Aura Packs",
+      "text": "The auras and packs players share as strings: see what is in one before you import it, switch your auras on and off, move them, edit them and accept their updates. Works on its own or through the aura addon you already use.",
+      "wiki": "modules",
+      "page": "features/combat.md#aura-packs"
+    },
+    {
       "module": "CombatHUD",
       "title": "Combat HUD",
       "text": "Skins and places Blizzard's own combat displays: damage meter, swing timer, loss of control, mirror and quest timers, death recap. Plus EldoUI's threat meter, combat timer and cursor ring.",
@@ -875,7 +882,7 @@
     {
       "module": "FlightGames",
       "title": "Flight Games",
-      "text": "47 games for the time on a flight path: a small Games box shows while you fly, and a click opens arcade games, puzzles, cards, dice and board games against the other faction, and word and WoW quizzes. A game you leave waits for the next flight.",
+      "text": "52 games for the time on a flight path: a small Games box shows while you fly, and a click opens arcade games, puzzles, cards, dice and board games against the other faction, and word and WoW quizzes. All of them can be played with others who have EldoUI. A game you leave waits for the next flight.",
       "wiki": "modules",
       "page": "features/quality-of-life.md#flight-games"
     },

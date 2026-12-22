@@ -122,6 +122,7 @@ Commands that belong to one module.
 | `/eui routes [dungeon\|import]` | Dungeon Routes | The dungeon map with packs and routes; a name opens that dungeon |
 | `/eui instances [log\|add\|count\|stats\|pvp\|options]` | Instances | The run log and how many instances you entered this hour |
 | `/eui deaths` | Hardcore | Open the Hardcore death log |
+| `/eui wa [import\|updates\|new\|edit]` | Aura Packs | Your auras: the list, the import, their updates, a new aura or the editor. `/wa` does the same while no aura engine runs |
 | `/eui games` or `/eui fg` | Flight Games | Open or close the game window, on a flight path or not |
 | `/eui quickdraw` | Quickdraw | The Quickdraw menu editor |
 | `/eui hud` | Combat HUD | Combat HUD settings |

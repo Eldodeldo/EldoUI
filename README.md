@@ -8,7 +8,7 @@ EldoUI is built with AI assistance, and it is designed and tested for WoW: Forev
 
 This README and the [player guide](docs/wiki/getting-started.md) describe EldoUI's setup. Get published downloads from the [releases page](https://github.com/Eldodeldo/EldoUI/releases). [Current release](docs/wiki/current-release.md) provides the release-note reference.
 
-- **100 modules.** Choose the parts you want in the config window or with a command. Supported replacements restore Blizzard's interface when turned off; optional helpers simply stop.
+- **101 modules.** Choose the parts you want in the config window or with a command. Supported replacements restore Blizzard's interface when turned off; optional helpers simply stop.
 - **Eleven current layouts, four roles.** Start with EldoUI Center or choose another layout, with automatic scaling from a 1440-unit reference canvas and screen-area controls for ultrawide displays. Melee, Ranged, Healer and Tank add role settings; Healer offers group-frame positions and Tank adds threat colors. Check the layout and style previews for your screen and settings.
 - **Guided setup.** A step-by-step setup picks your scale, layout, look, role, modules, chat and keys on the first login, or sets up everything at once from a preset pack. A short tour explains new parts the first time you meet them.
 - **Key sets.** A key set that belongs to your profile and knows US, UK, Nordic, German and French keyboards. The Keys and spells step shows your keys, class spells and macros first and changes nothing on your bars until you press Apply.
@@ -43,10 +43,10 @@ The [module list](docs/wiki/modules.md) describes every module and shows which o
 
 1. Download `EldoUI-<version>.zip` from the [releases page](https://github.com/Eldodeldo/EldoUI/releases).
 2. Close the game and unzip the file into `World of Warcraft\_forever_\Interface\AddOns`. The WoW: Forever beta used the folder `_classic_beta_`; if you played the beta, install EldoUI again into `_forever_`.
-3. Check that these folders sit directly in `AddOns`: `EldoUI`, `EldoUI_LootData`, `EldoUI_GuideData`, `EldoUI_LootSim`, `EldoUI_Emoji`, and `EldoUI_Locale_daDK`.
+3. Check that these folders sit directly in `AddOns`: `EldoUI`, `EldoUI_LootData`, `EldoUI_GuideData`, `EldoUI_LootSim`, `EldoUI_Emoji`, `EldoUI_Locale_daDK`, `EldoUI_Auras`, `EldoUI_AuraOptions`, `EldoUI_AuraArchive`, and `EldoUI_AuraUpdates`.
 4. Start the game, make sure **EldoUI** is ticked in the AddOns list, and log in.
 
-The five companion folders load only when you need them: the Loot Guide data, the guides, the gear simulator, the chat emoji, and the Danish texts.
+The nine companion folders load only when you need them: the Loot Guide data, the guides, the gear simulator, the chat emoji, the Danish texts, and the four parts of the aura engine.
 
 ### Updating
 
@@ -72,6 +72,7 @@ New to EldoUI? Start with [Getting started](docs/wiki/getting-started.md).
 | `/eui export` and `/eui import` | Share your setup as a string |
 | `/eui data` | The Saved data page: copies from before each update, ready to put back |
 | `/eui errors` | Show EldoUI's error log |
+| `/eui wa` | Your auras: the list, the import and their updates; `/eui wa edit` opens the editor |
 | `/eui fg` or `/eui games` | Open or close Flight Games |
 
 The [command reference](docs/wiki/commands.md) lists all of them.
@@ -133,4 +134,4 @@ Thank you to all of their authors. The full list, with every license, is in [Cre
 
 Copyright 2026-2027 Eldodeldo. EldoUI is licensed under the [Apache License, Version 2.0](LICENSE) (see also [NOTICE](NOTICE)).
 
-Bundled libraries, adapted code, data, fonts, and sounds keep their own licenses. The `EldoUI_LootData` folder is licensed under GPL-3.0-or-later because its data comes from CMaNGOS classic-db, and the `EldoUI_GuideData` folder under GPL-3.0 because its guides come from Polestar.
+Bundled libraries, adapted code, data, fonts, and sounds keep their own licenses. The `EldoUI_LootData` folder is licensed under GPL-3.0-or-later because its data comes from CMaNGOS classic-db, and the `EldoUI_GuideData` folder under GPL-3.0 because its guides come from Polestar. The aura engine in `EldoUI_Auras`, `EldoUI_AuraOptions` and `EldoUI_AuraArchive` is licensed under GPL-2.0, like the projects it is built on (see [EldoUI_Auras in the notices](THIRD_PARTY_NOTICES.md)).

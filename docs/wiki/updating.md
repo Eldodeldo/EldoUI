@@ -9,9 +9,9 @@ Version 0.7.1000 starts a fresh EldoUI profile. Earlier EldoUI profiles and pres
 ## From a release zip
 
 1. Close the game.
-2. Delete the old `EldoUI`, `EldoUI_LootData`, `EldoUI_GuideData`, `EldoUI_LootSim`, `EldoUI_Emoji`, and `EldoUI_Locale_daDK` folders in `Interface\AddOns`. (Unzipping over them works too, but deleting first makes sure no removed file stays behind.)
+2. Delete the old `EldoUI`, `EldoUI_LootData`, `EldoUI_GuideData`, `EldoUI_LootSim`, `EldoUI_Emoji`, `EldoUI_Locale_daDK`, `EldoUI_Auras`, `EldoUI_AuraOptions`, `EldoUI_AuraArchive`, and `EldoUI_AuraUpdates` folders in `Interface\AddOns`. (Unzipping over them works too, but deleting first makes sure no removed file stays behind.)
 3. Unzip the new `EldoUI-<version>.zip` into `Interface\AddOns`.
-4. Start the game. `/eui whatsnew` shows what changed.
+4. Start the game. An update that adds a new folder, such as 0.8.0000, needs a full restart: `/reload` does not find new folders. `/eui whatsnew` shows what changed.
 
 Releases are listed on the [GitHub releases page](https://github.com/Eldodeldo/EldoUI/releases), and the [changelog](../../CHANGELOG.md) lists what changed in each version.
 

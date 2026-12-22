@@ -32,6 +32,14 @@ Your own rows of aura icons, each with its own mover: pick the spells, the unit 
 
 Choose the World Buffs example to track your current WoW: Forever world buffs in one group. Use its duration setting to choose how the remaining time appears.
 
+## Aura Packs
+
+The auras and packs players share as strings, in EldoUI. `/eui wa` opens your auras as cards with their icons, a switch and an Update button. Paste a string under Import and see what is in it first: its icons, the number of auras, whether it works in this game, what it needs, and every piece of code in it. Nothing runs before you import it.
+
+The aura engine behind it is part of EldoUI and starts when you turn it on, with the full editor for displays, triggers, conditions and animations. If you already use an aura addon, EldoUI works through that one and leaves its own engine off.
+
+In `/eui move` your auras stand among the rest of your UI. Drag a pack, or pick one part of it from the Auras list. New versions on Wago show under Updates when EldoUI Updater looks for them, and you accept each one in the game.
+
 ## Combat HUD
 
 Skins and places Blizzard's own combat displays: the damage meter, swing timer, loss of control, mirror and quest timers and death recap. Adds EldoUI's threat meter (`/eui threat`), a combat timer, a cursor ring with GCD and cast sweeps (`/eui cursor`) and a crosshair tinted by the game's own range check (`/eui crosshair`). `/eui hud` opens its settings.

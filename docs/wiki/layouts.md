@@ -105,6 +105,7 @@ These options are on the Action Bars page and in the setup's **Keys and spells**
 - click a frame to nudge it by exact X and Y, or one pixel at a time;
 - right-click a frame for its menu: reset its position, open its options, or hide or lock it where that frame allows it. On the action bars, the pet and stance bars, the micro menu and the bag bar the menu also has **Size** and **Spacing**, and the pet and stance bars can be laid out **Horizontal**, **Vertical** or as a **Grid**;
 - Shift-right-click a frame to put it back where the layout wants it;
+- **Auras** in the panel lists your auras and aura packs. Pick a whole pack or one part of it, then drag it or type its place. The place is saved in the aura itself;
 - **Find a frame** in the frames menu shows, selects and flashes any frame's box, and brings a frame that ended up off the screen back to the nearest edge.
 
 `/eui move` again locks them. Your positions are saved per profile, on top of the layout. `/eui resetlayout` puts every frame back. EldoUI's frames also show in Blizzard's Edit Mode.
