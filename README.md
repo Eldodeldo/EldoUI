@@ -131,6 +131,6 @@ Thank you to all of their authors. The full list, with every license, is in [Cre
 
 ## License
 
-Copyright 2026 Eldodeldo. EldoUI is licensed under the [Apache License, Version 2.0](LICENSE) (see also [NOTICE](NOTICE)).
+Copyright 2026-2027 Eldodeldo. EldoUI is licensed under the [Apache License, Version 2.0](LICENSE) (see also [NOTICE](NOTICE)).
 
 Bundled libraries, adapted code, data, fonts, and sounds keep their own licenses. The `EldoUI_LootData` folder is licensed under GPL-3.0-or-later because its data comes from CMaNGOS classic-db, and the `EldoUI_GuideData` folder under GPL-3.0 because its guides come from Polestar.
