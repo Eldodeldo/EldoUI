@@ -24,6 +24,8 @@ The Loot Guide data (`EldoUI_LootData`), the guides (`EldoUI_GuideData`), the ge
 
 Turn the engine on in `/eui wa` and reload; it has to start before you log in. If the button does nothing after an update, close the game and start it again, since the game finds new addon folders only when it starts.
 
+Auras you made or imported in your own aura addon stay in that addon when you switch it off. To bring them along, let it run and pick **Use EldoUI's engine and bring my auras** in the settings of Aura Packs. Picking EldoUI's aura engine on the Other addons page does the same.
+
 ## Can I keep my own aura addon?
 
 Yes. While your own aura addon is on, EldoUI's engine stays off and `/eui wa` works through your addon. You can bring your auras along to EldoUI's engine from the Aura Packs page, and go back to your addon at any time. Your addon keeps its own copy.

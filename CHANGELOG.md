@@ -6,6 +6,22 @@ The in-game **What's New** page (`/eui whatsnew`) shows the highlights of each v
 
 ## [Unreleased]
 
+### Fixed
+
+- **Auras and cooldowns:** EldoUI's aura engine starts again when your own aura addon is switched off for the character. Before, /eui wa could stay on "Your auras are loading" forever.
+- **Auras and cooldowns:** Picking EldoUI's aura engine on the Other addons page or in the setup turns it on and brings a copy of your auras along.
+- **Auras and cooldowns:** Aura Packs shows your auras as soon as they are loaded, without closing the window first, and says so when a reload is needed.
+- **Unit frames:** The edges of removable buffs on the target and focus frames no longer raise errors in combat when the game locks an aura button.
+- **Unit frames:** Buffs you can remove are marked as soon as you learn the spell or summon the pet for it, also when a cast bar shows your own interrupt.
+- **Windows and skins:** Open all in the mailbox empties every letter with one click. It waits for the server after each letter instead of stopping on a slow answer, and a unique item you already carry no longer ends it.
+- **Windows and skins:** Open all takes the gold when your bags are full, fills up stacks that have room, and fetches the letters the mailbox did not show yet.
+- **Windows and skins:** Another addon's tab in the auction house no longer covers EldoUI's tabs, and its page no longer shows through EldoUI's.
+- **Windows and skins:** Prices in the auction house lists end clear of the scroll bar.
+- **Windows and skins:** EldoUI's panels beside the spellbook, trainers, mailbox, vendor, trade and character windows make room for the panels, tabs and buttons other addons place there.
+- **Map and minimap:** The Map Notes button on the world map keeps clear of other addons' wide buttons, texts and docked panels.
+- **Other addons:** Repairs, selling gray items, the camera distance, the chat copy button and battleground bars no longer run twice when another addon already does them, and the Other addons page knows more addons made for Forever.
+- **General:** Imported auras and other addons can no longer change your settings through EldoUI's unit frames, group frames, action bars, class resources and experience bars.
+
 ## [0.8.0000] - 2026-12-22
 
 ### Highlights
