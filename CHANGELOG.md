@@ -6,6 +6,19 @@ The in-game **What's New** page (`/eui whatsnew`) shows the highlights of each v
 
 ## [Unreleased]
 
+### New
+
+- **Other addons:** The Other addons page and move mode show which frames of other addons lie over an EldoUI frame. One click moves EldoUI's frame to the nearest free place, and Undo puts it back. Nothing moves by itself.
+
+### Improved
+
+- **Performance:** The Farming panel needs far less work while a run counts, most of all with long loot lists.
+
+### Fixed
+
+- **General:** The bank window's look, the group finder filters and the flight times in the taxi window are ready for WoW: Forever 1.60.2.
+- **Options:** The options window no longer keeps your settings on its rows, so another addon that reads the screen cannot reach or change them.
+
 ## [0.8.0002] - 2026-12-24
 
 ### Group frames

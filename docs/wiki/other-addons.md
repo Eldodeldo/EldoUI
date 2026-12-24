@@ -37,6 +37,15 @@ Your layout also has spots for the frames of supported addons you keep. Out of c
 - Where an addon keeps a spot of its own, **Save the spot in** *(addon name)* writes the layout's spot into that addon's own settings, so it stays there without EldoUI too. You see every value first, and **Undo** puts them back.
 - In chat: `/eui addons fit` lists them, and `/eui addons fit on` or `off`, with or without an addon name, switches the spots.
 
+## Frames in the way
+
+Any addon can put a small frame of its own on the screen, and it may end up over one of EldoUI's. **Frames in the way** on the Other addons page names each pair, and in move mode the covered box has a **!** in its corner.
+
+- **Move** *(frame)* **aside**, or a click on the **!**, moves EldoUI's frame to the nearest free place. Frames attached to it move along. The other addon's frame stays where it is.
+- **Undo** puts the frame back. In move mode Ctrl+Z does too.
+- Nothing moves without your click, and a frame you locked in move mode stays put.
+- Only frames that are shown count. **Look again** reads the screen again after you opened or closed one.
+
 ## Addons that work alongside EldoUI
 
 Some addons are made to work with EldoUI and never make it step back: EldoUI places Details!, BigWigs, Deadly Boss Mods and others in your layout and sets them up from the setup's Other addons step (`/eui install addons`).
