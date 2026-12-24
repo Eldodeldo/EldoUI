@@ -66,7 +66,15 @@ Hover a zone on the world map to see its level range, the Herbalism, Mining, Ski
 
 ## Farming
 
-A farming session bar (`/eui farm`, and a Farming info bar text). It starts on your first loot, or with a click, and counts the time, the gold you loot, the items you loot and their worth (vendor price, your saved auction prices, or the higher of both) and the XP you gain, each also per hour. Money from merchants, mail, trades, the auction house, the bank and quest rewards is not counted. The timer pauses while you are away. Stopping saves the session under the zone, and the tooltip shows your best gold per hour there and the most valuable items of the session. An optional gold goal gives a note and a sound.
+One panel (`/eui farm`, and a Farming info bar text) with three parts. It is on by default and moves with a drag.
+
+- **Your gold:** the gold you carry and today's result, and up to five lines of your choice: all your characters, this realm or faction, the last seven days, this session, what you spent, and a gold goal with the share reached and about when you get there.
+- **Farm run:** starts with **Start farming** (or by itself on your first loot, as an option) and counts the time, the gold you loot, what merchants pay you, what you spend, and the worth of your loot, each also per hour. The five best items fold out. A run you stop is saved under its zone and listed below the next one to compare; runs with the same note are compared with each other.
+- **Dungeon run:** starts when you enter a dungeon, waits while you are outside, and adds up a series over several runs. It also shows the new dungeons you can still enter this hour.
+
+Loot is priced per item quality: vendor price, your saved auction prices, or the higher of both. A price of your own for an item comes first. Item tooltips show how many you looted and sold, and for how much. Gold from mail, trades, the auction house, the bank and quest rewards does not count toward a run, and the clock pauses while you are away.
+
+Each run part can be taken out as a panel of its own, and the one-line bar is there as a style.
 
 ## Camera Situations
 

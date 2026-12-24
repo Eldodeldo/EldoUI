@@ -770,7 +770,7 @@
     {
       "module": "Farming",
       "title": "Farming",
-      "text": "A farming session bar with time, looted gold, item value and XP, each per hour, and sessions saved per zone.",
+      "text": "A panel with your gold, your farm run and your dungeon runs: gold and loot value per hour, the best items and the runs before.",
       "wiki": "modules",
       "page": "features/quality-of-life.md#farming"
     },

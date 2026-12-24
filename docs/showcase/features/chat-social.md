@@ -6,7 +6,7 @@ Chat that keeps up with you, and whispers in their own windows.
 
 ## Chat
 
-Chat on an EldoUI panel with clean tabs at the bottom, clickable links with tooltips and icons, and a right panel. It keeps your history between sessions (it asks before deleting it), searches the selected window (`/eui chatsearch <text>`), and alerts you on keywords with a sound per keyword. A spam filter, content filters with blocked phrases, per-channel mutes and colors, emoji with a picker and shortcodes, and the EldoUI error log (`/eui errors`) are built in.
+Chat on an EldoUI panel with clean tabs at the bottom, clickable links with tooltips and icons, and a right panel. It keeps your history between sessions (it asks before deleting it), searches the selected window (`/eui chatsearch <text>`), and alerts you on keywords with a sound per keyword. A spam filter, content filters with blocked phrases, per-channel mutes and colors, emoji with a picker and shortcodes, and the EldoUI error log (`/eui errors`) are built in. Message buttons, off at first, are a small movable bar where each button sends a line of your own on your click.
 
 ## Instant Messages
 

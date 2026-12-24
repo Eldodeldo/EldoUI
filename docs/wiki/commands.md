@@ -35,6 +35,7 @@ Every command starts with `/eui` (or `/eldoui`). Names ignore case, and a unique
 | `/eui scale auto` or `/eui scale <number>` | Automatic or your own UI scale |
 | `/eui windows [lock\|unlock\|reset\|list]` | Move and scale Blizzard windows |
 | `/eui blizz [element] [on\|off\|toggle]` | Which parts of Blizzard's UI EldoUI may change |
+| `/eui plates [close]` | The nameplate editor: a live plate with a button for every part |
 | `/eui editmode [conflicts\|layouts\|forget]` | EldoUI and Blizzard's Edit Mode |
 | `/eui editlayout [copy]` | Copy Blizzard's active Edit Mode layout as text, or open the import window |
 | `/eui infobar [show\|tab\|hide] [2]` | Show the Info Bar, fold it to a small tab or hide it (`2`: the second bar); alone it opens the Info Bar settings |
@@ -91,7 +92,7 @@ Commands that belong to one module.
 | `/eui trades` | Trade | The gold trade log |
 | `/eui loothistory` | Loot | Open or close Blizzard's loot history |
 | `/eui raidloot [ledger\|sr\|tmb\|clear\|post <item>]` | Raid Loot | Soft reserves, TMB lists and the GDKP ledger |
-| `/eui farm [start\|pause\|stop\|reset\|history]` | Farming | The farming session bar and its history |
+| `/eui farm [start\|pause\|stop\|reset\|history\|prices\|panel]` | Farming | Your farm run, its history, your item prices, and the Farming panel on or off |
 | `/eui gather [list\|clear [all]\|export [all]\|import\|send <who> [all]\|show]` | Gathering | The herb, ore, treasure and fishing nodes you have gathered |
 | `/eui fish [mode\|log\|reset]` | Fishing | Fishing mode and the catch log |
 | `/eui chatsearch <text>` | Chat | Search the selected chat window |

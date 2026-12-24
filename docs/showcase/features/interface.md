@@ -40,7 +40,7 @@ Move, resize and restyle Blizzard's micro menu and bag bar, or fold them into th
 
 ## Alerts and Banners
 
-Toasts, banners and the talking head, raid warnings, the red error text, zone text, ready checks, queue pop-ups and cutscenes, each in the EldoUI look and placed by your layout. EldoUI's alert lane shows its own messages in one place, and pings get a short feed. Its level-up toast lists the spells and new ranks your class trainer has for you at the new level; a click opens them in the Training window. `/eui notify test` previews them.
+Toasts, banners and the talking head, raid warnings, the red error text, zone text, ready checks, queue pop-ups and cutscenes, each in the EldoUI look and placed by your layout. EldoUI's alert lane shows its own messages in one place, and pings get a short feed. Its level-up toast lists the spells and new ranks your class trainer has for you at the new level; a click opens them in the Training window. Two more are off at first: a card when a group member dies, and a line in your own chat with the level, class and role of someone who joins your group. `/eui notify test` previews them.
 
 ## Loot
 
@@ -98,4 +98,4 @@ Deadly Boss Mods with an EldoUI touch: its own DBM profile per layout, timers an
 
 ## Macro Editor
 
-A wider editor next to Blizzard's macro window (`/eui macros`, or "Edit in EldoUI"). It checks the macro as you type, has a condition builder that inserts at the cursor, finds icons by spell or item name and duplicates macros. Saving happens out of combat, and the editor never runs a macro.
+A wider editor next to Blizzard's macro window (`/eui macros`, or "Edit in EldoUI"). It checks the macro as you type, has a condition builder that inserts at the cursor, finds icons by spell or item name and duplicates macros. One click copies or moves a macro between the account's list and the character's own, and your action buttons follow; a move asks first when it would take the macro from your other characters. Saving happens out of combat, and the editor never runs a macro.

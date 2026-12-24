@@ -157,6 +157,7 @@ All files are 32-bit uncompressed TGA with an 8-bit alpha channel and power-of-t
 | `EldoLogo.tga` | 256x64 | Troll mascot icon plus the "ELDO UI" wordmark with a turquoise-to-blue accent, on a transparent background. Installer, /eui sidebar, Settings panel. |
 | `EldoIcon.tga` | 64x64 | Troll mascot icon (see `Media/Logo/`). TOC `IconTexture`: addon list and minimap addon compartment. |
 | `EldoEye.tga`, `EldoChevron.tga`, `EldoDot.tga` | 32x32 | Small white-on-transparent glyphs (eye, chevron, dot) for the character and social skins. Tint them with `SetVertexColor`. |
+| `EldoPointer.tga` | 32x64 | White-on-transparent filled arrowhead, drawn for EldoUI. The nameplates' "Arrows at the bar" target highlight. Tint it with `SetVertexColor`. |
 | `EldoCross.tga`, `EldoCheck.tga` | 32x32 | White-on-transparent cross and check mark. `E:SetClientAtlas` shows them when the client lacks `common-icon-delete` / `common-icon-checkmark`. Tint them with `SetVertexColor`. |
 | `EldoCopy.tga` | 32x32 | White-on-transparent copy mark (two overlapping squares), drawn for EldoUI. The `E.UIKit` "copy" glyph (copy a list or a search term). Tint it with `SetVertexColor`. |
 | `EldoMove.tga`, `EldoKey.tga`, `EldoGear.tga`, `EldoProfile.tga` | 32x32 | White-on-transparent four-way arrow, key cap, gear and person marks, drawn for EldoUI. The `E.UIKit` "move", "keybind", "gear" and "profile" glyphs (the quick actions at the top of the options sidebar). Tint them with `SetVertexColor`. |

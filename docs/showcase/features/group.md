@@ -8,7 +8,7 @@ Frames and tools for playing with others.
 
 When raid frames are sorted by group, the labels beside rows or above columns show the groups currently in each one. Turn **Raid group numbers** off separately for each raid size.
 
-Party, raid, main tank and pet frames with role, leader, status, aggro, buff, debuff, defensive and boss-mechanic indicators. Each section (party, raid sizes, main tanks, pets) has its own layout, text tags, fades, aura filters, glows and heal prediction. The empty part of the health bar stays dark and clearly apart from the frame art in every skin, and the Healer role moves the frames next to the center and makes them larger. `/eui grouptest party` (or `raid10`, `raid20`, `raid25`, `raid40`) shows test frames so you can place and style them.
+Party, raid, main tank and pet frames with role, leader, status, aggro, buff, debuff, defensive and boss-mechanic indicators. Each section (party, raid sizes, main tanks, pets) has its own layout, text tags, fades, aura filters, glows and heal prediction. The empty part of the health bar stays dark and clearly apart from the frame art in every skin, and the Healer role moves the frames next to the center and makes them larger. `/eui grouptest party` (or `raid10`, `raid20`, `raid25`, `raid40`) shows test frames so you can place and style them. Players who know each other by another name can share a nickname with the group, and the frames show it to everyone who wants to see it; both parts are off at first.
 
 ## Click Casting
 
@@ -42,7 +42,7 @@ When a ready check starts, one panel shows what each member is missing: class bu
 
 ## Party Quests
 
-An optional panel in a group compares your quest log with your party in three cards: Shared, Only mine and Only theirs. Share uses the game's own quest share; Ask sends one whisper per click and is never answered automatically. Party Quests is on by default, and so is "Sync with group": it shares your quest progress with group members who also use EldoUI, as addon messages only, never chat, for progress popups and a summary when the group ends. It stays silent in battlegrounds and arenas, and in raids while Hide in raids is on (the default). `/eui party`.
+An optional panel in a group compares your quest log with your party in three cards: Shared, Only mine and Only theirs. Share uses the game's own quest share; Ask sends one whisper per click and is never answered automatically. Party Quests is on by default, and so is "Sync with group": it shares your quest progress with group members who also use EldoUI, as addon messages only, never chat, for progress popups and a summary when the group ends. It stays silent in battlegrounds and arenas, and in raids while Hide in raids is on (the default). With Level and experience on, each member who shares it gets a bar with their level, experience and rested experience. `/eui party`.
 
 ## Blessing Plan
 

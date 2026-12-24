@@ -159,7 +159,7 @@ Most modules have style presets: one click sets a module's presentation, includi
 - **Unit Frames**: Clean bars, Portraits, Minimal, Healer wide, Blizzard-like, Classic frames, Boxed and Orbs. Classic frames gives the player, target, target of target and pet frames the shape of the original frames, with a round portrait.
 - **Party and Raid**: Vertical list, Healer grid, Wide bars, Blizzard-like, Minimal, Boxed and Raid leader.
 - **Action Bars**: Standard, Clean, Macro names, Compact and Large.
-- **Nameplates**: EldoUI, Twilight slim, Whisper, Beacon, Old road, Bastion and Headline.
+- **Nameplates**: EldoUI, Frontline, Twilight slim, Whisper, Beacon, Old road, Bastion and Headline.
 - **Minimap**: Square, Large, Minimal, Clock only, Framed, Round and Button rail.
 
 Find them on each module's page, on the Style presets page in `/eui`, or in the setup's Styles step. A unit frame graphics choice that does not fit your layout is grayed out, with the reason in its tooltip.

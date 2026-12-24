@@ -16,7 +16,7 @@ Eight flat action bars plus pet, stance, vehicle, zone ability, totem and gamepa
 
 ## Nameplates
 
-Slim nameplates per unit type (enemies, friends, pets and more), with a cast bar, your debuffs, quest and elite icons, quest objective progress next to the quest icon, style filters and a target highlight. They wear your skin's frame edge and follow your unit frame graphics choice, and in big groups and cities each plate listens only to its own unit, so they stay light. Switches for Blizzard's nameplate parts and its nameplate settings come back as they were when you turn the module off.
+Slim nameplates per unit type (enemies, friends, pets and more), with a cast bar, your debuffs, quest and elite icons, quest objective progress next to the quest icon, style filters and a target highlight. The cast bar can also show your own interrupt with its cooldown and a red border on casts aimed at you (both off by default). The nameplate editor (`/eui plates`) shows a live plate in a window with a button for every part: pick a part for its settings, drag it to move it, zoom in and play the effects one by one. They wear your skin's frame edge and follow your unit frame graphics choice, and in big groups and cities each plate listens only to its own unit, so they stay light. Switches for Blizzard's nameplate parts and its nameplate settings come back as they were when you turn the module off.
 
 ## Buffs and Debuffs
 
@@ -42,11 +42,11 @@ In `/eui move` your auras stand among the rest of your UI. Drag a pack, or pick 
 
 ## Combat HUD
 
-Skins and places Blizzard's own combat displays: the damage meter, swing timer, loss of control, mirror and quest timers and death recap. Adds EldoUI's threat meter (`/eui threat`), a combat timer, a cursor ring with GCD and cast sweeps (`/eui cursor`) and a crosshair tinted by the game's own range check (`/eui crosshair`). `/eui hud` opens its settings.
+Skins and places Blizzard's own combat displays: the damage meter, swing timer, loss of control, mirror and quest timers and death recap. Adds EldoUI's threat meter (`/eui threat`), a combat timer, a cursor ring with GCD and cast sweeps (`/eui cursor`) and a crosshair tinted by the game's own range check (`/eui crosshair`). Two lists are there to turn on: **Enemy casts** shows what the enemies around you are casting, whom the spell is aimed at and the time left, with a shield on casts nobody can interrupt and a border on casts aimed at you; **Spell history** shows your own latest casts as icons or named bars. `/eui hud` opens its settings.
 
 ## Cooldown Manager
 
-Skins and places Blizzard's own Cooldown Manager: essential and utility cooldowns, buff icons and buff bars. Blizzard keeps tracking every cooldown; EldoUI only changes the look and the position. EldoUI's own rows add trinkets and mobility spells, and stand in when Blizzard's manager has no spells. Own groups (off by default) let you arrange those icons yourself: drag an icon into another group or onto empty screen in move mode, give one icon its own size, shape, border and up to three text labels, let icons slide when one hides, set a visibility rule per group, and keep a separate layout per talent group. `/eui cdm` opens it.
+Skins and places Blizzard's own Cooldown Manager: essential and utility cooldowns, buff icons and buff bars. Blizzard keeps tracking every cooldown; EldoUI only changes the look and the position. EldoUI's own rows add trinkets and mobility spells, and stand in when Blizzard's manager has no spells. Own groups (off by default) let you arrange those icons yourself: drag an icon into another group or onto empty screen in move mode, give one icon its own size, shape, border and up to three text labels, let icons slide when one hides, set a visibility rule per group, and keep a separate layout per talent group. **Class layout** is a ready setup for each talent tree of all nine classes: the cooldowns that matter in the Main and Utility rows, and your debuffs, procs and heals in aura groups, with an undo. It can follow your talents. `/eui cdm` opens it.
 
 ## Quickdraw
 
