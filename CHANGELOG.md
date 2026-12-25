@@ -6,18 +6,31 @@ The in-game **What's New** page (`/eui whatsnew`) shows the highlights of each v
 
 ## [Unreleased]
 
-### New
+## [0.8.0003] - 2026-12-24
 
-- **Other addons:** The Other addons page and move mode show which frames of other addons lie over an EldoUI frame. One click moves EldoUI's frame to the nearest free place, and Undo puts it back. Nothing moves by itself.
+### Other addons
 
-### Improved
+#### New
 
-- **Performance:** The Farming panel needs far less work while a run counts, most of all with long loot lists.
+- The Other addons page and move mode show which frames of other addons lie over an EldoUI frame. One click moves EldoUI's frame to the nearest free place, and Undo puts it back. Nothing moves by itself.
 
-### Fixed
+### Options
 
-- **General:** The bank window's look, the group finder filters and the flight times in the taxi window are ready for WoW: Forever 1.60.2.
-- **Options:** The options window no longer keeps your settings on its rows, so another addon that reads the screen cannot reach or change them.
+#### Fixed
+
+- The options window no longer keeps your settings on its rows, so another addon that reads the screen cannot reach or change them.
+
+### Performance
+
+#### Improved
+
+- The Farming panel needs far less work while a run counts, most of all with long loot lists.
+
+### General
+
+#### Fixed
+
+- The bank window's look, the group finder filters and the flight times in the taxi window are ready for WoW: Forever 1.60.2.
 
 ## [0.8.0002] - 2026-12-24
 
@@ -3569,7 +3582,8 @@ The versions from 0.5.0 to 0.6.6005 in short: what they brought that is still in
 - **Paladin:** The Blessing Plan (/eui blessings) plans which blessing each paladin keeps up on each class.
 - **Shaman:** Shaman Totems: a totem bar, a cooldown bar with your shield, weapon imbues, Reincarnation and Ankhs, up to eight totem loadouts, and a group plan for Mana Tide Totem and the resistance totems.
 
-[Unreleased]: https://github.com/Eldodeldo/EldoUI/compare/v0.8.0002...HEAD
+[Unreleased]: https://github.com/Eldodeldo/EldoUI/compare/v0.8.0003...HEAD
+[0.8.0003]: https://github.com/Eldodeldo/EldoUI/releases/tag/v0.8.0003
 [0.8.0002]: https://github.com/Eldodeldo/EldoUI/releases/tag/v0.8.0002
 [0.8.0001]: https://github.com/Eldodeldo/EldoUI/releases/tag/v0.8.0001
 [0.8.0000]: https://github.com/Eldodeldo/EldoUI/releases/tag/v0.8.0000
