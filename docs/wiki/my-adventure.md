@@ -1,6 +1,6 @@
 # My Adventure
 
-This page describes My Adventure in **0.7.1000**. For step-by-step leveling routes, see [Eldostar](eldostar.md).
+This page explains the journal and its pages. For step-by-step leveling routes, see [Eldostar](eldostar.md).
 
 My Adventure is your character's journal. It is the first tab of the Journal window (the Loot Guide's window, `/lg`), called **My Adventure**, and it writes itself as you play: levels, places, dungeons, quests, finds, the people you traveled with, and your own goals and notes. It tells it back as a diary, a book from level 1 to 60, keepsake cards, and tips for where to go next.
 
@@ -50,7 +50,7 @@ The rail on the left groups the pages under Today, Story, and Atlas. "Open on" (
 
 In **Quests → In progress**, expand a quest and choose **Quest details** to read its current objectives. A quest missing from the catalog can still show its title and the objectives the game provides.
 
-**Run details in 0.7.4003.** Hover over a dungeon or raid run to see the bosses you defeated, the time into the run, recorded attempts, and your deaths. The dungeon and raid summaries you post to others include the run time and boss count.
+**Run details.** Hover over a dungeon or raid run to see the bosses you defeated, the time into the run, recorded attempts, and your deaths. The dungeon and raid summaries you post to others include the run time and boss count.
 
 **Dungeon XP.** A dungeon suggestion can show the XP per hour you earned there in two or more recorded runs near your current level. The trip plan shows a typical recorded duration and XP reward. When your recent play outside instances also supplies a comparison, a clear difference can move the dungeon suggestion up or down.
 

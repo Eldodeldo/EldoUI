@@ -23,7 +23,7 @@
     {
       "module": "InfoBar",
       "title": "Info Bar",
-      "text": "Full-width bars and your own datatext panels with clock, gold, durability, stats and more.",
+      "text": "Full-width bars and your own datatext panels with clock, gold, durability, stats, world buffs, PvP rank, gold and XP per hour, and more.",
       "wiki": "modules",
       "page": "features/interface.md#info-bar",
       "settings": [
@@ -122,7 +122,7 @@
     {
       "module": "Maps",
       "title": "Maps",
-      "text": "World map, quest log, flight map, battlefield map and UI widgets: skin, position, scale, coordinates and fading, and a dungeon map with the game's minimap large in Live.",
+      "text": "World map, quest log, flight map, battlefield map and UI widgets: skin, position, scale, coordinates and fading, a zone map that can follow you, objective spots for your quests, and a dungeon map with the game's minimap large in Live.",
       "wiki": "modules",
       "page": "features/interface.md#maps"
     },
@@ -157,7 +157,7 @@
     {
       "module": "Loot",
       "title": "Loot",
-      "text": "Loot window, group roll bars, loot history and loot toasts in the EldoUI look.",
+      "text": "Loot window, group roll bars, loot history, loot toasts and a loot feed with slim side cards in the EldoUI look.",
       "wiki": "modules",
       "page": "features/interface.md#loot"
     },
@@ -307,7 +307,7 @@
     {
       "module": "Nameplates",
       "title": "Nameplates",
-      "text": "Slim nameplates per unit type, with cast bar, your debuffs, quest and elite icons, style filters and a target highlight.",
+      "text": "Nameplates per unit type, with cast bar, your debuffs, quest and elite icons, style filters and a target highlight, and an editor with a live plate where you drag every part into place.",
       "wiki": "modules",
       "page": "features/combat.md#nameplates",
       "settings": [
@@ -368,7 +368,7 @@
     {
       "module": "CombatHUD",
       "title": "Combat HUD",
-      "text": "Skins and places Blizzard's own combat displays: damage meter, swing timer, loss of control, mirror and quest timers, death recap. Plus EldoUI's threat meter, combat timer and cursor ring.",
+      "text": "Skins and places Blizzard's own combat displays: damage meter, swing timer, loss of control, mirror and quest timers, death recap. Plus EldoUI's threat meter, swing and range bars, combat timer and cursor ring, and two lists you can turn on: what the enemies around you are casting, and your own latest casts.",
       "wiki": "modules",
       "page": "features/combat.md#combat-hud"
     },
@@ -410,7 +410,7 @@
     {
       "module": "Alerts",
       "title": "Danger Alerts",
-      "text": "GTFO-style sound alarms: standing in bad stuff (spell list), breath, fatigue, attacked while AFK.",
+      "text": "Sound alarms when you stand in something harmful (spell list), run out of breath or fatigue, or are attacked while AFK.",
       "wiki": "modules",
       "page": "features/combat.md#danger-alerts"
     },
@@ -431,21 +431,21 @@
     {
       "module": "GroupFrames",
       "title": "Party and Raid",
-      "text": "Party, raid, main tank and pet frames with role, leader, status, aggro, buff, debuff, defensive and boss-mechanic indicators.",
+      "text": "Party, raid, main tank and pet frames with role, leader, status, aggro, buff, debuff, defensive and boss-mechanic indicators, plus marks for your own heals, a healer mana list and party cast bars.",
       "wiki": "modules",
       "page": "features/group.md#party-and-raid"
     },
     {
       "module": "ClickCast",
       "title": "Click Casting",
-      "text": "Bind spells and macros to clicks on party, raid and unit frames, and see every binding in the frame's tooltip.",
+      "text": "Bind spells and macros to clicks on party, raid and unit frames, for friends, enemies or both, and see every binding in the frame's tooltip.",
       "wiki": "modules",
       "page": "features/group.md#click-casting"
     },
     {
       "module": "RaidTools",
       "title": "Raid Tools",
-      "text": "A bar with ready check, role check, pull countdown, world markers, target icons and group tools for leaders and assists.",
+      "text": "A bar with ready check, role check, pull countdown, world markers, target icons and group tools for leaders and assists, and raid groups you can save, restore and sort.",
       "wiki": "modules",
       "page": "features/group.md#raid-tools"
     },
@@ -459,7 +459,7 @@
     {
       "module": "Chat",
       "title": "Chat",
-      "text": "Chat on an EldoUI panel: clean tabs, clickable links, keyword alerts, saved history, search, a right panel and the error log.",
+      "text": "Chat on an EldoUI panel: clean tabs, clickable links, keyword alerts, saved history, search, an ignore list for all your characters, a trade board, a right panel and the error log.",
       "wiki": "modules",
       "page": "features/chat-social.md#chat",
       "settings": [
@@ -658,7 +658,7 @@
     {
       "module": "Battlegrounds",
       "title": "Battleground Timers",
-      "text": "Queue, start, capture, winner and flag timers for battlegrounds.",
+      "text": "Queue, start, capture, winner, flag and resurrection timers for battlegrounds.",
       "wiki": "modules",
       "page": "features/group.md#battleground-timers"
     },
@@ -679,7 +679,7 @@
     {
       "module": "ConsumableBar",
       "title": "Consumable Bar",
-      "text": "A small bar with your best food, drink, potions, bandage and healthstone for your level, with counts and cooldowns. One click uses one.",
+      "text": "A small bar with your best food, drink, potions, bandage, healthstone and cures for your level, with counts and cooldowns. One click uses one.",
       "wiki": "modules",
       "page": "features/combat.md#consumable-bar"
     },
@@ -693,7 +693,7 @@
     {
       "module": "Characters",
       "title": "Alts",
-      "text": "An Alts window with overview, search, professions, mail, quests, grids, level log and agenda for all your characters.",
+      "text": "An Alts window with overview, search, professions, mail, quests, a gold ledger, grids, level log and agenda for all your characters.",
       "wiki": "modules",
       "page": "features/items-economy.md#alts"
     },
@@ -742,7 +742,7 @@
     {
       "module": "Gathering",
       "title": "Gathering",
-      "text": "Remembers every herb, ore vein and chest you gather and shows them as pins on the world map and minimap.",
+      "text": "Remembers every herb, ore vein and chest you gather, shows them as pins on the world map and minimap, and plans a route through them.",
       "wiki": "modules",
       "page": "features/quality-of-life.md#gathering"
     },
@@ -889,7 +889,7 @@
     {
       "module": "Transport",
       "title": "Transport Maps",
-      "text": "Flight masters, boats, zeppelins, the tram and portals on the world map, with where each one goes.",
+      "text": "Flight masters, boats, zeppelins, the tram and portals on the world map, with where each one goes, and the quickest way there from where you stand.",
       "wiki": "modules",
       "page": "features/quality-of-life.md#transport-maps"
     },
@@ -924,7 +924,7 @@
     {
       "module": "BlessingPlan",
       "title": "Blessing Plan",
-      "text": "Plan which blessing each paladin keeps up on each class, then send the plan to the group or post it in chat with one click.",
+      "text": "Plan which blessing each paladin keeps up on each class, and which raid groups priests, mages and druids buff, then send the plan to the group or post it in chat with one click.",
       "wiki": "modules",
       "page": "features/group.md#blessing-plan"
     },

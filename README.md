@@ -15,27 +15,31 @@ This README and the [player guide](docs/wiki/getting-started.md) describe EldoUI
 - **Your layout and look.** `/eui move` opens the available movers, with grid snap and pixel nudging. Fourteen skins set the art, module styles set details such as size and text, and preset packs combine a layout, look and settings. Your dragged positions stay unless you choose to reset them.
 - **Undo when you change your mind.** Every layout or pack change can be undone from the alert after the change or with `/eui layout undo`, and a Recent changes list in the config window undoes single settings.
 - **One config window.** Search finds any setting by name, description, or choice, and changed rows are marked.
+- **Ready for your class.** Class layouts fill your cooldown rows and aura groups for each talent tree of all nine classes with one click, and can follow your talents. Reminders, click casting and the Class Bar know your class spells too.
+- **Auras.** Import the auras and packs players share as strings with `/eui wa`, see what is in them first, and move them with the rest of your UI. EldoUI works through your own aura addon while you keep one.
 - **[Eldostar](docs/wiki/eldostar.md) and [My Adventure](docs/wiki/my-adventure.md).** EldoUI's own guide window follows community guides, with step controls and a waypoint to the next goal. The Journal brings together your character's story, dungeon runs, quests, keepsakes and notes.
+- **Flight Games.** 52 small games for the time on a flight path, alone or with up to ten players who have EldoUI.
 - **Profiles and sharing.** Account and character profiles, profiles per talent group, and share strings for a whole setup or a single module. Imports EllesmereUI, ElvUI, and Edit Mode strings.
 - **Saved data and backups.** Settings and journals live separately from the addon files. `/eui data` lists copies kept before saved-data updates and lets you restore them; the journal also has backup and export controls.
+- **Easy to read.** High contrast, large text, an easy-to-read font, color-blind safe colors, sound cues, and EldoUI's own alerts read aloud.
 - **English and Danish.** EldoUI's own texts can be shown in Danish, under General > EldoUI language.
-- **Other addon choices.** Setup offers profiles for supported addons such as Details! and BigWigs. The Other addons page lets you choose who handles recognized overlapping jobs.
+- **Other addon choices.** Setup offers profiles for supported addons such as Details! and BigWigs. The Other addons page lets you choose who handles recognized overlapping jobs, and moves an EldoUI frame out from under another addon's with one click.
 - **Fair play.** EldoUI only changes how the interface looks and where things sit, and shows only what the game gives addons. It never plays for you, and nothing acts without your click unless you turn it on.
 
-What changed in each release is in the [changelog](CHANGELOG.md). Version 0.7.1000 starts with a fresh EldoUI profile and eleven built-in presets. Profile and preset updates are supported from this version onward.
+What changed in each release is in the [changelog](CHANGELOG.md). Updates keep your profile, back to 0.7.1000; see [Updating](docs/wiki/updating.md).
 
 ## What is inside
 
 | Area | Modules |
 |---|---|
-| Frames | Unit Frames, Party and Raid with Click Casting, Class Resources, Buffs and Debuffs, Aura Groups, Nameplates, Action Bars |
-| Combat | Combat HUD, Cooldown Manager, Combat Text, Encounter Timeline, Cast Bar Effects, Tracking Bars, Cooldown Pulse, Consumable Bar, Danger Alerts |
+| Frames | Unit Frames, Party and Raid with Click Casting, Class Resources, Buffs and Debuffs, Aura Groups, Aura Packs, Nameplates with an editor, Action Bars |
+| Combat | Combat HUD with enemy casts and spell history, Cooldown Manager with class layouts, Quickdraw, Class Bar, Shaman Totems, Combat Text, Encounter Timeline, Cast Bar Effects, Tracking Bars, Cooldown Pulse, Consumable Bar, Danger Alerts, Nemesis |
 | Interface | Info Bar, Minimap, Maps, Quest Tracker, Tooltip, XP and Reputation Bars, Micro Menu and Bag Bar, Alerts and Banners, Edit Mode, skins for Blizzard's windows |
 | Chat and social | Chat with history and search, Instant Messages, Chat Bubbles, Chat Input, Player Notes, Streamer Mode |
 | Items and economy | Bags and bank across your characters, Upgrades, Auction House, Merchant, Mail, Trade, Appearances, Profession Planner, Alts |
 | Guides | Eldostar, Loot Guide with Attunements, the My Adventure journal, Zone Quests, Training, Talent Planner, Legacy Planner, Dungeon Routes |
 | Group | Raid Tools, Ready Check Report, Party Quests, Raid Loot, Blessing Plan, Battleground Timers, Instances |
-| Quality of life | Waypoints, Map Notes, Rare Alerts, Gathering, Fishing, Farming, Finder, Macro Editor, Camp Helper, Mage Travel, Shaman Totems, and more |
+| Quality of life | Waypoints, Transport Maps, Map Notes, Rare Alerts, Gathering, Fishing, Farming, Flight Games, Finder, Macro Editor, Camp Helper, Mage Travel, Hardcore, and more |
 
 The [module list](docs/wiki/modules.md) describes every module and shows which ones start on, and the [feature showcase](docs/showcase/overview.md) goes into detail.
 

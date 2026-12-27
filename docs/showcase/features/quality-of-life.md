@@ -10,6 +10,8 @@ One page with five tabs. **Interface**: Wowhead links for what the tooltip shows
 
 Under **Sound and misc**, the targeting, camera, and display sections offer extra game settings where available. Choose **Game setting** to restore your own value for an individual setting.
 
+More comforts, each with its own switch: mute town bells, spell fizzles, zeppelins, ships, horse footsteps or the ready check sound, and bring your companion pet back after you die, fly or pass a loading screen. **Photo mode** (`/eui photo`) hides the interface, nameplates and floating names until you press Esc, and combat brings everything back at once.
+
 ## Training
 
 What your class trainer can teach you now and later, with costs, totals, an ignore list, weapon skills and pet training. It has its own window (`/eui training` or `/wt`), a spellbook tab and an info bar block.
@@ -30,11 +32,15 @@ Plan your Legacy points without touching them (`/eui legacy`). Copy your current
 
 Type `/way 45 63 Goldshire` or `/way Elwynn Forest 41 65`, or Ctrl+right-click on the world map, to set a waypoint. An arrow in EldoUI's look points the way and shows the distance and arrival time, and pins show on the world map and minimap. Waypoints are kept per character, and the game's own map pin follows the arrow. In dungeons, where the game hides your position, the arrow says so. After you release your spirit, the arrow points to your corpse. `/way paste` takes many /way lines at once, for example from a guide. `/way list` opens the Waypoints window: every waypoint by zone with its distance, a click to point the arrow at one, and an export of them all as /way lines to copy.
 
+`/way nearest` points at the nearest flight master, inn, repair vendor, banker, auctioneer, stable master or trainer of your side.
+
 ## Eldostar
 
 See the [Eldostar guide](../../wiki/eldostar.md) for the guide list, step controls, provider choices and window settings.
 
 EldoUI's own leveling guide, with over 200 community guides for WoW: Forever: leveling routes for every race and faction, class quests, professions, reputation, exploration and collectibles. The guide window sits on your layout's guide spot and shows the step, its tip and its goals. Goals tick by themselves from your quest log, bags, level, reputation and professions; what the game cannot tell you tick with a click. Next, Skip and Undo move through the guide, goals for the way show under each stop, and one waypoint points to the next goal. The Journal's My Adventure has a Guides page to find and start a guide for your character; at the level cap, Eldostar shows nothing until you start one. Pick Automatic, Eldostar, RestedXP, Guidelime or Off for the guide spot in setup or on Eldostar's page. Automatic uses RestedXP when it is installed and on, else Eldostar; Guidelime is an explicit choice. Only the selected guide uses this spot. Setup explains when a guide needs a reload to take its saved position, and switching guides preserves manual placements. EldoUI never turns the other guide addon off, and Eldostar never accepts, turns in or buys anything for you. `/eui eldostar`.
+
+Eldostar can suggest your Hearthstone when the next stop is close to your inn, and its arrow leads to the nearest camp of what drops the item you need. A class quest you are old enough for waits in the Reminders until you know the spell it teaches.
 
 ## Bar Snapshots
 
@@ -50,7 +56,9 @@ Marks quests that are new in WoW: Forever. A new quest gets a small "New in Fore
 
 ## Gathering
 
-Remembers every herb, ore vein and chest you gather and shows the nodes as pins on the world map and minimap (`/eui gather`). Finds of the same node close together count as one node, with how often you gathered it and when you last did. Pins can be profession icons or small colored dots; filter by herbs, ore and treasure, keep far nodes on the minimap's edge, and right-click a pin to set a waypoint there or forget the node. Only your own finds are shown.
+Remembers every herb, ore vein and chest you gather and shows the nodes as pins on the world map and minimap (`/eui gather`). Finds of the same node close together count as one node, with how often you gathered it and when you last did. Pins can be profession icons or small colored dots; filter by herbs, ore and treasure, keep far nodes on the minimap's edge, and right-click a pin to set a waypoint there or forget the node. Your own finds always come first.
+
+Right-click a node on the world map to plan a route: one short loop through every matching node of the zone, also on the minimap. Routes are saved by name and can be shared. Gathering can also show where herbs, ore veins, common chests and fishing pools spawn before you have found them, drawn lighter than your own finds.
 
 ## Map Notes
 
@@ -63,6 +71,8 @@ Tells you when a rare creature, a treasure or an event shows up, from what the g
 ## Zone Info
 
 Hover a zone on the world map to see its level range, the Herbalism, Mining, Skinning and Fishing ranges colored by your own skill, its dungeons (with the ones new in Forever marked) and whose territory it is. Hold Shift to list the node types you have found there with Gathering. An optional zone toast shows the same facts when you enter a new zone, in six styles.
+
+It can also write each zone's level range on the continent maps in the colors for your level.
 
 ## Farming
 
@@ -106,8 +116,8 @@ While you fly a flight path, a small Games box shows how long the flight has lef
 
 - **Arcade:** Gnome Dash (ten scrolling courses, with a gnome who grows into a dwarf after a mushroom), Snake, Murloc Crossing (hop a murloc over the road and the river), Candle Mine (pick up candles while bats hunt you), Air Hockey, Rune Stack (falling shapes that fill rows), Gryphon Raid, Whack-a-Gnoll, Fishing Reflex, Don't Stand in the Fire, Defend the Flight Master (build archers, bombardiers and frost casters beside the road and hold out for fifteen waves), Gryphon Glide, Kodo Run (jump and duck across the Barrens), Elemental Storm (break drifting elementals with your ship), Loot Catch (catch the loot by quality, let the bombs fall), Mana Bubbles (shoot and pop bubbles of one color) and Brick Breaker.
 - **Puzzles:** Crest Match (swap class crests into lines of three), Coin Merge, Mines, Rune Memory, Light the Braziers, Sliding Map (the pieces of a zone map), Rune Sudoku, Picture Logic, Pairs, Icon Mahjong, Dwarven Crates, Ley Lines (join each pair of runes and fill every cell), Caravan Jam (slide the carts until the kodo cart can leave, with the fewest moves shown), Peg Runes (the cross and the triangle) and Word Hunt (words of the game's world in English or Danish). Every board has an answer.
-- **Cards, dice and board:** Solitaire, Dice Duel, Five Dice (the Scandinavian score card), and Chess, Four in a Row, Reversi, Checkers, Sea Battle, Five Stones, Stone Pits, Mill and Fence the Pens against the other faction on several levels. Your pieces and banners use your faction's colors.
-- **Words and quiz:** WoW Trivia asks from more than 1,300 questions about the world of the original game, in rounds of 10 or 25, as sudden death or as a daily round that is the same for everyone on a date, with a table of how your guild did beside it for those who share their rounds. Daily Word hides a five-letter word in English or Danish. Which Spell? shows a class spell's icon, and Where Is It? asks you to find a zone or a city on the continent map. In Quick Sketch, played with others only, one draws a word and the rest type what it is.
+- **Cards, dice and board:** Solitaire, Dice Duel, Five Dice (the Scandinavian score card), and Chess, Four in a Row, Reversi, Checkers, Sea Battle, Five Stones, Stone Pits, Mill and Fence the Pens against the other faction on several levels. Tavern Pool puts four balls each and a golden one on a small table, and Higher or Lower asks you to guess the next card. Your pieces and banners use your faction's colors.
+- **Words and quiz:** WoW Trivia asks from more than 1,300 questions about the world of the original game, in rounds of 10 or 25, as sudden death or as a daily round that is the same for everyone on a date, with a table of how your guild did beside it for those who share their rounds. Daily Word hides a five-letter word in English or Danish. Which Spell? shows a class spell's icon, and Where Is It? asks you to find a zone or a city on the continent map. Quick Trials runs ten short tests of hand, eye and mind. In Quick Sketch, played with others only, one draws a word and the rest type what it is.
 
 The games can be played with others who have EldoUI. "Play with others" opens a table for up to ten: pick a game, click Invite next to a player from your group, guild or friends, or right-click a player and choose "Invite to a game". They get a card with Join, No thanks and Mute player. WoW Trivia, Which Spell? and Where Is It? run as shared rounds: everyone gets the same question, a right answer gives 100 points and a fast one up to 50 more, and the standings stay beside the board. The board games and Dice Duel are played by two, each with the board from their own side, and Chess, Checkers and Mill take a draw on offer. Every other game is a race: the same start and the same luck for all, a time limit the host picks, and the best score or the first solved puzzle wins. Your own saved games and best scores stay as they are. The host starts each round, and nothing is written in chat. On the "With others" options tab you choose who may invite you and whether others can see that you have the games.
 
@@ -118,6 +128,8 @@ Each game lies on its own table (green felt for cards and board games, wood for 
 `/way nearest flight` places a waypoint at the closest flight master for your faction or a neutral flight master on the current continent.
 
 The world map shows flight masters, boats, zeppelins, the tram and fixed portals for your side, each kind with its own shape and color. Flight masters and their "not found yet" state come from the game; where each one flies is learned when you open its flight map, and learned flight times show in the tooltip. Right-click a stop to set a waypoint. The Routes tab lists the stops of a zone, where each goes and what arrives there. Taking a flight is always your own click at the flight master.
+
+**How do I get there?** on a transport pin or a waypoint lists the quickest way from where you stand, step by step with times, using your flight masters, ships, zeppelins, the tram, portals and your Hearthstone. A click sets a waypoint on the first stop. A flight master's tooltip lists every place it flies to, with the time and the price, before you have opened its flight map.
 
 ## Mage Travel
 

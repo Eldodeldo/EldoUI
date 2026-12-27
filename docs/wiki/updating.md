@@ -1,6 +1,6 @@
 # Updating
 
-For the **0.7.1000** interface and setup, start with [Getting started](getting-started.md). Check the [releases page](https://github.com/Eldodeldo/EldoUI/releases) for published downloads and [Current release](current-release.md) for the release-note reference.
+New to EldoUI? Start with [Getting started](getting-started.md). Check the [releases page](https://github.com/Eldodeldo/EldoUI/releases) for published downloads and [Current release](current-release.md) for the release-note reference.
 
 Your settings are saved in the game's `WTF` folder (`WTF\Account\<account>\SavedVariables\EldoUI.lua`), not in the addon folders. Keep a copy of that folder before updating.
 

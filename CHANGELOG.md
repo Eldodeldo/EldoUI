@@ -6,6 +6,12 @@ The in-game **What's New** page (`/eui whatsnew`) shows the highlights of each v
 
 ## [Unreleased]
 
+### Fixed
+
+- **Map and minimap:** Follow me on the zone map no longer blocks the world map's pins in combat.
+- **Leveling and quests:** The XP food reminder stays quiet while you are Well Fed or have an XP bonus from any food or event.
+- **Setup and profiles:** The Twin Orbs card in the setup shows both orbs, one on each side of the action bars.
+
 ## [0.8.0003] - 2026-12-24
 
 ### Other addons

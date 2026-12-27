@@ -2,7 +2,7 @@
 
 > Release notes for EldoUI **0.8.0003**. See [Current release](current-release.md) for this version's changes.
 
-This guide covers the **0.7.1000** setup and features. Get published downloads from the [releases page](https://github.com/Eldodeldo/EldoUI/releases); [Current release](current-release.md) provides the release-note reference.
+This guide covers the setup and the first steps in the current version. Get published downloads from the [releases page](https://github.com/Eldodeldo/EldoUI/releases); [Current release](current-release.md) provides the release-note reference.
 
 EldoUI is an AI-made, deeply modular UI for **WoW: Forever** (the game folder `_forever_`). It does not run on Classic Era or Retail.
 
@@ -23,7 +23,7 @@ EldoUI is an AI-made, deeply modular UI for **WoW: Forever** (the game folder `_
 
 If you unzip into a folder of its own by mistake (`AddOns\EldoUI-<version>\EldoUI\...`), the game does not see EldoUI. Move the ten folders up into `AddOns`.
 
-Version 0.7.1000 begins with a fresh EldoUI profile. Choose one of the eleven built-in presets in the setup below. Profile and preset updates are supported from this version onward.
+Your first login starts a fresh EldoUI profile, and the setup below lets you choose one of the eleven built-in layouts. Updates keep your profile, back to 0.7.1000; see [Updating](updating.md) for older versions.
 
 ## The setup
 
@@ -43,7 +43,7 @@ Then go two ways:
 | **UI scale** | How big the whole UI is. EldoUI is made for 1440p, and Auto (recommended) scales from that reference. Every other value is marked as supported or not recommended. |
 | **Layout** | One of the eleven layouts (see [Layouts and presets](layouts.md)). Click one to preview it. |
 | **Styles** | The skin for every window and panel, and one look per part of the UI. Choices depend on the layout and available space; check the preview before applying. |
-| **Accessibility** | High contrast, large text and color-blind safe colors. Nothing is ticked unless you tick it, and General > Accessibility in `/eui` turns it off again and adds sound cues. |
+| **Accessibility** | High contrast, large text, an easy-to-read font and color-blind safe colors. Nothing is ticked unless you tick it, and General > Accessibility in `/eui` turns it off again, adds sound cues and can read EldoUI's own alerts aloud with the game's text-to-speech voice. |
 | **Role** | Melee, Ranged, Healer or Tank: a small layer over your layout for the job you do in groups (see [Roles](layouts.md#roles)). Healers can also tick click-casting suggestions; nothing is bound unless you tick it. |
 | **Addons you already use** | Shown only when EldoUI finds an addon that does the same job as part of EldoUI: keep that addon or let EldoUI do it (see [Using EldoUI with other addons](other-addons.md)). |
 | **Modules** | Which EldoUI modules are on. Optional helpers stop when switched off; supported replacements restore Blizzard's interface. |

@@ -13,15 +13,15 @@ Each module name links to its section in the showcase.
 
 | Module | What it does | `/eui` name | Default |
 |---|---|---|---|
-| [Info Bar](../showcase/features/interface.md#info-bar) | Full-width bars and your own datatext panels with clock, gold, durability, stats and more, plus gold and XP per hour, a group roll tracker and mail on all your characters. | `infobar` | On |
+| [Info Bar](../showcase/features/interface.md#info-bar) | Full-width bars and your own datatext panels with clock, gold, durability, stats and more, plus gold and XP per hour, world buffs, your PvP rank, a group roll tracker and mail on all your characters. | `infobar` | On |
 | [Minimap](../showcase/features/interface.md#minimap) | Square or round minimap with zone, coordinates, clock, button placement, EldoUI's own minimap button, and an addon button bin. | `minimap` | On |
 | [Tooltip](../showcase/features/interface.md#tooltip) | Clean tooltips in the game's own style with quality and class borders, a tidy info area and a movable anchor. | `tooltip` | On |
-| [Maps](../showcase/features/interface.md#maps) | World map, quest log, flight map, battlefield map and UI widgets: skin, position, scale, coordinates and fading, and a dungeon map with Live. | `maps` | On |
+| [Maps](../showcase/features/interface.md#maps) | World map, quest log, flight map, battlefield map and UI widgets: skin, position, scale, coordinates and fading, a zone map that can follow you, objective spots for your quests, and a dungeon map with Live. | `maps` | On |
 | [Quest Tracker](../showcase/features/interface.md#quest-tracker) | Blizzard's quest and objective tracker: EldoUI look, mover, height, font, fade in combat and Questie support. | `objectivetracker` | On |
 | [XP and Reputation Bars](../showcase/features/interface.md#xp-and-reputation-bars) | Experience, rested XP, reputation, honor and pet experience bars in one movable stack. | `statusbars` | On |
 | [Micro Menu and Bag Bar](../showcase/features/interface.md#micro-menu-and-bag-bar) | Move, resize and restyle Blizzard's micro menu and bag bar, or fold them into the Info Bar and bag window. | `micromenu` | On |
 | [Alerts and Banners](../showcase/features/interface.md#alerts-and-banners) | Toasts, banners, talking head, raid warnings, red error text, zone text, ready checks and cutscenes. | `notifications` | On |
-| [Loot](../showcase/features/interface.md#loot) | Loot window, group roll bars, loot history and loot toasts in the EldoUI look. | `loot` | On |
+| [Loot](../showcase/features/interface.md#loot) | Loot window, group roll bars, loot history, loot toasts and a loot feed with slim side cards in the EldoUI look. | `loot` | On |
 | [Character Panel](../showcase/features/interface.md#character-panel) | The character window, its slots and side panels in the EldoUI look. | `character` | On |
 | [Friends and Social](../showcase/features/interface.md#friends-and-social) | Friends, guild, calendar, group finder and PvP windows in the EldoUI look, with class colors, a friends search and movable windows. | `social` | On |
 | [NPC Windows](../showcase/features/interface.md#npc-windows) | Quest, gossip and other NPC dialogs, the pet stable and the barber shop in the EldoUI look. | `npcwindows` | On |
@@ -41,12 +41,12 @@ Each module name links to its section in the showcase.
 |---|---|---|---|
 | [Unit Frames](../showcase/features/combat.md#unit-frames) | Player, target, focus, pet, target-of-target, boss, party pet and party target frames, plus Blizzard's own unit frames and cast bar. | `unitframes` | On |
 | [Action Bars](../showcase/features/combat.md#action-bars) | Eight flat action bars, pet and stance bars, cooldown numbers, proc glow, spell cues and fade rules, plus key sets and spells on their keys (see [Action bars and keys](layouts.md#action-bars-and-keys)). | `actionbars` | On |
-| [Nameplates](../showcase/features/combat.md#nameplates) | Slim nameplates per unit type, with cast bar, your debuffs, quest and elite icons, style filters and a target highlight. | `nameplates` | On |
+| [Nameplates](../showcase/features/combat.md#nameplates) | Nameplates per unit type, with cast bar, your debuffs, quest and elite icons, style filters and a target highlight, and an editor with a live plate (`/eui plates`) where you drag every part into place. | `nameplates` | On |
 | [Buffs and Debuffs](../showcase/features/combat.md#buffs-and-debuffs) | Your buffs (right-click to cancel), debuffs, weapon enchants and boss mechanic auras, plus Blizzard's buff frames. | `auras` | On |
 | [Class Resources](../showcase/features/combat.md#class-resources) | Health, power, combo points, druid mana and a GCD bar under your character, plus Blizzard's class resource frames. | `classpower` | On |
 | [Aura Groups](../showcase/features/combat.md#aura-groups) | Your own rows of aura icons, each with its own mover: pick the spells, the unit and whether only yours count, when the group shows and an optional sound. The game shows each aura; EldoUI only places and dresses the icons. | `auragroups` | On |
 | [Aura Packs](../showcase/features/combat.md#aura-packs) | The auras and packs players share as strings: import them, switch them on and off, move them, edit them and get their updates. Its aura engine starts when you turn it on. | `aurapacks` | On |
-| [Combat HUD](../showcase/features/combat.md#combat-hud) | Skins and places Blizzard's own combat displays: damage meter, swing timer, loss of control, mirror and quest timers, death recap. Plus EldoUI's threat meter, combat timer and cursor ring, and two lists you can turn on: **Enemy casts** (what the enemies around you are casting, and at whom) and **Spell history** (your own latest casts). | `combathud` | On |
+| [Combat HUD](../showcase/features/combat.md#combat-hud) | Skins and places Blizzard's own combat displays: damage meter, swing timer, loss of control, mirror and quest timers, death recap. Plus EldoUI's threat meter, swing and range bars, combat timer and cursor ring, and two lists you can turn on: **Enemy casts** (what the enemies around you are casting, and at whom) and **Spell history** (your own latest casts). | `combathud` | On |
 | [Cooldown Manager](../showcase/features/combat.md#cooldown-manager) | Skins and places Blizzard's own Cooldown Manager (essential, utility, buff icons and buff bars). Blizzard keeps tracking every cooldown; EldoUI only changes the look and the position. Plus EldoUI's own rows (a fallback when Blizzard's has no spells, trinkets and mobility), which you can rearrange into your own groups and free icons with their own looks and labels. **Class layout** fills those rows and your aura groups for your class and talents with one click, and can follow your talents. | `cooldownmanager` | On |
 | [Quickdraw](../showcase/features/combat.md#quickdraw) | Hold a key for a ring, fan or grid of your own spells, items, macros, mounts and markers; let go on one to use it. | `quickdraw` | On |
 | [Shaman Totems](../showcase/features/combat.md#shaman-totems) | Shamans: a totem bar with an element picker and Drop All, a shield and imbue cooldown bar, saved loadouts and party coverage. | `shamantotems` | Off |
@@ -62,20 +62,20 @@ Each module name links to its section in the showcase.
 
 | Module | What it does | `/eui` name | Default |
 |---|---|---|---|
-| [Party and Raid](../showcase/features/group.md#party-and-raid) | Party, raid, main tank and pet frames with role, leader, status, aggro, buff, debuff, defensive and boss-mechanic indicators. | `groupframes` | On |
-| [Click Casting](../showcase/features/group.md#click-casting) | Bind spells and macros to clicks on party, raid and unit frames, and see every binding in the frame's tooltip. | `clickcast` | On |
-| [Raid Tools](../showcase/features/group.md#raid-tools) | A bar with ready check, role check, pull countdown, world markers, target icons and group tools for leaders and assists. | `raidtools` | On |
+| [Party and Raid](../showcase/features/group.md#party-and-raid) | Party, raid, main tank and pet frames with role, leader, status, aggro, buff, debuff, defensive and boss-mechanic indicators, plus marks for your own heals, a healer mana list and party cast bars. | `groupframes` | On |
+| [Click Casting](../showcase/features/group.md#click-casting) | Bind spells and macros to clicks on party, raid and unit frames, for friends, enemies or both, and see every binding in the frame's tooltip. | `clickcast` | On |
+| [Raid Tools](../showcase/features/group.md#raid-tools) | A bar with ready check, role check, pull countdown, world markers, target icons and group tools for leaders and assists, and raid groups you can save, restore and sort. | `raidtools` | On |
 | [Dungeon Routes](../showcase/features/group.md#dungeon-routes) | Packs, patrols and bosses of the Classic dungeons on a map, with numbered pull routes you can edit, draw on, share and send to your group; the dungeon floor on the world map inside a dungeon, and an optional route card. | `dungeonroutes` | On |
 | [Raid Loot](../showcase/features/group.md#raid-loot) | softres.it and That's My BiS imports on tooltips and loot rolls, and a GDKP ledger with sales, cuts and payouts. | `raidloot` | On |
 | [Ready Check Report](../showcase/features/group.md#ready-check-report) | On a ready check, one panel lists each member's missing buffs, flask or elixir, food, selected protection potions, shared resistance and durability, with one-click Post to group. | `readyreport` | On |
 | [Party Quests](../showcase/features/group.md#party-quests) | In a group, compare your quests with your party (Shared, Only mine, Only theirs), with one-click Share and Ask and progress sync with members who run EldoUI (addon messages only, never chat). | `partyquests` | On |
-| [Blessing Plan](../showcase/features/group.md#blessing-plan) | Plan which blessing each paladin keeps up on each class, then send the plan to the group or post it in chat with one click. | `blessingplan` | On |
+| [Blessing Plan](../showcase/features/group.md#blessing-plan) | Plan which blessing each paladin keeps up on each class, and which raid groups priests, mages and druids buff, then send the plan to the group or post it in chat with one click. | `blessingplan` | On |
 
 ## Chat and Social
 
 | Module | What it does | `/eui` name | Default |
 |---|---|---|---|
-| [Chat](../showcase/features/chat-social.md#chat) | Chat on an EldoUI panel: clean tabs, clickable links, keyword alerts, saved history, search, a right panel and the error log. | `chat` | On |
+| [Chat](../showcase/features/chat-social.md#chat) | Chat on an EldoUI panel: clean tabs, clickable links, keyword alerts, saved history, search, an ignore list for all your characters, a trade board, a right panel and the error log. | `chat` | On |
 | [Instant Messages](../showcase/features/chat-social.md#instant-messages) | Whispers (and, if you like, guild and group chat) in their own messenger windows, with contact info and a history browser. | `messages` | On |
 | [Chat Bubbles](../showcase/features/chat-social.md#chat-bubbles) | Flat EldoUI speech bubbles with the EldoUI font, and control over which bubbles show, also in instances. | `chatbubbles` | On |
 
@@ -95,7 +95,7 @@ Each module name links to its section in the showcase.
 | [Trade](../showcase/features/items-economy.md#trade) | Trade window look, mover, who you trade with, what each side's items are worth, and a gold trade log. | `trade` | On |
 | [Mob and Loot Info](../showcase/features/items-economy.md#mob-and-loot-info) | Tracks what you loot from each mob and shows drop rates in item and mob tooltips. | `mobinfo` | On |
 | [Appearances](../showcase/features/items-economy.md#appearances) | A small mark on item buttons in bags, vendors, loot, rolls and mail that says whether you have the item's look, and an "Appearance:" tooltip line. | `appearances` | On |
-| [Profession Planner](../showcase/features/items-economy.md#profession-planner) | Pin recipes and see every reagent you need, what you have on all characters, a shopping list and a cheapest leveling plan. | `professionplanner` | On |
+| [Profession Planner](../showcase/features/items-economy.md#profession-planner) | Pin recipes and see every reagent you need, what you have on all characters, a shopping list, a cheapest leveling plan and an optional bar for your professions. | `professionplanner` | On |
 | [Zone Quests](../showcase/features/items-economy.md#zone-quests) | Every zone's done and remaining quests with their givers, optional quest giver pins on the world map and a quest count in the zone tooltip. | `zonequests` | On |
 | [Quest Starter Drops](../showcase/features/items-economy.md#quest-starter-drops) | Creatures that can drop an item that starts a quest say so in their tooltip and with a small icon on their EldoUI nameplate. | `questdrops` | On |
 
@@ -110,19 +110,19 @@ Each module name links to its section in the showcase.
 | [Cast Bar Effects](../showcase/features/combat.md#cast-bar-effects) | Themed cast bars with sparks, trails, particles and finish effects, for EldoUI's and Blizzard's cast bars. | `castfx` | Off |
 | [Instances](../showcase/features/group.md#instances) | Tracks dungeon visits and lockouts, with private run summaries for boss progress, personal loot, and known wishlist sources. | `instances` | Off |
 | [Combat Text](../showcase/features/combat.md#combat-text) | Scrolling combat text in movable areas with notifications, nameplate numbers and a Blizzard hand-off. | `combattext` | On (new installs) |
-| [Battleground Timers](../showcase/features/group.md#battleground-timers) | Queue, start, capture, winner and flag timers for battlegrounds. | `battlegrounds` | On |
+| [Battleground Timers](../showcase/features/group.md#battleground-timers) | Queue, start, capture, winner, flag and resurrection timers for battlegrounds. | `battlegrounds` | On |
 | [Cooldown Pulse](../showcase/features/combat.md#cooldown-pulse) | A center pulse when your own spell or item is ready again. | `cdpulse` | Off |
 | [Tracking Bars](../showcase/features/combat.md#tracking-bars) | One bar per spell for aura time, stacks, cooldown or charges, under the cooldown rows. | `trackingbars` | Off |
-| [Consumable Bar](../showcase/features/combat.md#consumable-bar) | Your best food, drink, potions, bandage and healthstone on one small bar; one click uses one. With a key set, bar 3's keys 10 to 12 use it. | `consumablebar` | Off |
+| [Consumable Bar](../showcase/features/combat.md#consumable-bar) | Your best food, drink, potions, bandage, healthstone and cures on one small bar; one click uses one. With a key set, bar 3's keys 10 to 12 use it. | `consumablebar` | Off |
 | [Encounter Timeline](../showcase/features/combat.md#encounter-timeline) | A small timeline that shows the timers your boss mod publishes as icons sliding towards now, with a big icon for the next one. | `encountertimeline` | On |
-| [Alts](../showcase/features/items-economy.md#alts) | An Alts window with overview, search, professions, mail, quests, grids, level log and agenda for all your characters. | `alts` | Off |
+| [Alts](../showcase/features/items-economy.md#alts) | An Alts window with overview, search, professions, mail, quests, a gold ledger, grids, level log and agenda for all your characters. | `alts` | Off |
 | [Deadly Boss Mods](../showcase/features/interface.md#deadly-boss-mods) | Deadly Boss Mods with EldoUI's look, layout placement and quiet chat. | `dbm` | On |
 | [Waypoints](../showcase/features/quality-of-life.md#waypoints) | `/way` coordinates, a direction arrow with distance and arrival time, pins on the world map and minimap, and a Waypoints window with export. | `waypoints` | On |
 | [Eldostar](../showcase/features/quality-of-life.md#eldostar) | EldoUI's own leveling guide: over 200 community guides for WoW: Forever, step by step in a window on your layout's guide spot, with goals that tick from the game and a waypoint to the next one. [Guide and controls](eldostar.md). | `eldostar` | On |
 | [Bar Snapshots](../showcase/features/quality-of-life.md#bar-snapshots) | Save and restore action bars, macros and key bindings; automatic backups and a restore offer after a reset. | `snapshots` | On |
 | [Camp Helper](../showcase/features/quality-of-life.md#camp-helper) | Campfire and feature tooltips, class-buff clashes, a camp panel with buff timers and a warning before Camp Benefits ends. | `camp` | On |
 | [Quest Marks](../showcase/features/quality-of-life.md#quest-marks) | Tags and tints quests that are new in WoW: Forever in the quest window, quest log and quest giver lists. | `questmarks` | On |
-| [Gathering](../showcase/features/quality-of-life.md#gathering) | Remembers your herb, ore and treasure finds and shows them on the world map and minimap. | `gathering` | On |
+| [Gathering](../showcase/features/quality-of-life.md#gathering) | Remembers your herb, ore and treasure finds, shows them on the world map and minimap, and plans a route through them. | `gathering` | On |
 | [Map Notes](../showcase/features/quality-of-life.md#map-notes) | Rares and your own notes on the world map and minimap, and one button on the map that shows or hides every EldoUI pin (and HandyNotes). | `mapnotes` | On |
 | [Rare Alerts](../showcase/features/quality-of-life.md#rare-alerts) | A card and one sound when a rare, a treasure or an event shows up on the minimap, a nameplate, your target or in a yell; quiet zones, an optional Rare History window, a tooltip line and a "Rares" data text. | `rarescanner` | On |
 | [Zone Info](../showcase/features/quality-of-life.md#zone-info) | World map zone tooltip with levels, gathering, dungeons, territory, flight master discovery and logged catches. On a zone map, hover the EldoUI coordinate line to open it. Maps Improve and its coordinates must be on for this. Hold Shift for more detail. Older fishing records appear as account catches. | `zoneinfo` | On |
@@ -136,7 +136,7 @@ Each module name links to its section in the showcase.
 | [Hardcore](../showcase/features/quality-of-life.md#hardcore) | For Hardcore characters: a death log, death alerts, a Tell the guild card, PvP-flag warnings and Self-Found reminders. | `hardcore` | On |
 | [Split Timer](../showcase/features/quality-of-life.md#split-timer) | A leveling timer that races your own best, with a card at each level-up and a Splits tab in the Characters window. | `splittimer` | On |
 | [Flight Games](../showcase/features/quality-of-life.md#flight-games) | 52 games for the time on a flight path: a small Games box shows while you fly, and a click opens arcade games, puzzles, cards, dice and board games against the other faction, and word and WoW quizzes. All of them can be played with others who have EldoUI. A game you leave waits for the next flight. | `flightgames` | On |
-| [Transport Maps](../showcase/features/quality-of-life.md#transport-maps) | Flight masters, boats, zeppelins, the tram and portals on the world map, with where each one goes. | `transport` | On |
+| [Transport Maps](../showcase/features/quality-of-life.md#transport-maps) | Flight masters, boats, zeppelins, the tram and portals on the world map, with where each one goes, and the quickest way there from where you stand. | `transport` | On |
 | [Mage Travel](../showcase/features/quality-of-life.md#mage-travel) | For mages: one button that lists the teleports and portals you know with your rune counts; click a row to cast it. | `magetravel` | Off |
 | [NPC Dialog](../showcase/features/quality-of-life.md#npc-dialog) | An optional dialog view for quest and gossip NPCs with big text, numbered choices, Space to go on and Esc to leave. | `dialogue` | Off |
 

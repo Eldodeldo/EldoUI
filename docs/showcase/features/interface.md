@@ -10,6 +10,15 @@ Full-width bars at the top or bottom of the screen and your own datatext panels 
 
 The optional Weapon skill block shows an equipped weapon's current rank, cap, and points left. Its tooltip lists your other learned weapon skills and Defense. Click to open the game's Skills tab.
 
+More blocks to pick from:
+
+- **World buffs** lists your world buffs and when each last dropped on your realm and layer, as you saw it. It can warn you a few seconds before a buff lands.
+- **PvP rank** shows your season rank and the Rank Points to the next one.
+- **Group** shows the group size, its roles, who is offline and the loot method.
+- **Lua errors** appears when EldoUI's error log has something new.
+
+The gold tooltip also shows the gold of your sold auctions on its way to the mailbox, and when it arrives.
+
 ## Minimap
 
 A square or round minimap with zone text, coordinates and a clock, rebuilt behind Blizzard's minimap. You decide where the minimap buttons sit, and an addon button bin gathers other addons' buttons in one place. The minimap buttons and the queue button have their own Blizzard switches. With the Vanilla Original skin, a round minimap wears the game's own classic border, scaled with the map.
@@ -20,9 +29,15 @@ Clean tooltips in the game's own style with quality and class-colored borders, a
 
 Use the tracking menu or a key binding to show a large, see-through minimap in the center. Its usual pins follow it. Click the world through it and use the mouse wheel to zoom. Choose its size, opacity and optional compass or range circle on the Minimap page.
 
+Item tooltips show where a vendor sells the item and for how much, what disenchanting it is worth, and which quest in your log still needs it. Trainers, vendors and flight masters say what they have for you: spells you can learn now, weapon skills you lack, recipes and flight paths. Buffs and debuffs name who cast them when the game tells.
+
 ## Maps
 
 The world map, quest log, flight map, battlefield map and UI widgets with an EldoUI skin, your own position and scale, coordinates and fading while you move. The world map can show the level range of the zone under the cursor. Show unexplored areas dims undiscovered parts on both the world map and the battlefield map when EldoUI is allowed to improve the world map and change the battlefield map. Inside a dungeon, Live puts the game's own minimap on the dungeon map, large, with your arrow, your group and the rooms; WoW: Forever's own dungeons open in Live with their boss list, checked off as you kill them. `/eui map reset` puts them back where Blizzard places them.
+
+The zone map (Shift+M) can follow you, zoomed in to the area around you, and can show EldoUI's waypoints, map notes, gathering nodes, quest givers and transport pins. **Objective spots** mark where the quests in your log can be done, one color per quest, on the world map and the minimap.
+
+All nine of WoW: Forever's own dungeons have a dungeon map with the boss list beside it. Each boss skull carries its name and turns gray once you killed it this lockout, and in a Classic dungeon that names its rooms the map opens on the floor you are on. With a seamless world map addon installed, EldoUI leaves the world map to it and shows its pins there.
 
 ## Quest Tracker
 
@@ -44,7 +59,7 @@ Toasts, banners and the talking head, raid warnings, the red error text, zone te
 
 ## Loot
 
-The loot window, group roll bars, loot history and loot toasts in the EldoUI look. Rolls stay fully manual: EldoUI never rolls for you. A loot feed mode turns the toasts into a running list.
+The loot window, group roll bars, loot history and loot toasts in the EldoUI look. Rolls stay fully manual: EldoUI never rolls for you. Every item in a group roll gets its own bar at once. A loot feed mode turns the toasts into a running list, and its Side cards look shows slim cards with a large icon for loot, money, experience, reputation and honor. An optional setting confirms Bind on Pickup items while you loot alone.
 
 ## Character Panel
 
@@ -79,6 +94,8 @@ Layouts also place Details!, RestedXP guides, BigWigs bars and Questie's tracker
 ## Buff and Consumable Reminders
 
 A large icon when a class buff, gathering tracking or a consumable you chose is missing or running out. Rules can follow the content you are in, and a click casts the missing buff where the game allows it. It reads auras only out of combat.
+
+Pick the spell and rank each class buff reminder asks for: the imbue per hand, your armor, aspect, aura, seal or blessing. While you level, an optional reminder says when no XP bonus is running; it stays quiet while you are Well Fed or have an XP bonus from any food or event.
 
 ## Counters
 

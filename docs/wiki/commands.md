@@ -140,7 +140,7 @@ Commands that belong to one module.
 | `/eui notify test [lane\|errors\|warning\|bg\|pings]` | Alerts and Banners | Preview EldoUI's alerts and messages |
 | `/eui cutscenes forget` | Alerts and Banners | Play every cutscene again once |
 | `/eui map reset` | Maps | Put the world map, flight map and taxi window back where Blizzard places them |
-| `/eui way [zone] x y [title]`, `/way` | Waypoints | Set a waypoint and follow the arrow; also `list` (the Waypoints window), `print` (the list in chat), `closest`, `nearest flight` and `reset [zone\|all]` |
+| `/eui way [zone] x y [title]`, `/way` | Waypoints | Set a waypoint and follow the arrow; also `list` (the Waypoints window), `print` (the list in chat), `closest`, `nearest <place>` for the nearest flight master, inn, repair vendor, banker, trainer and more, and `reset [zone\|all]` |
 | `/eui eldostar [show\|hide\|guides]` | Eldostar | Show or hide the guide window, or open the guide list in the Journal |
 | `/eui mapnote [on\|off\|add x y title\|hidden\|undo]` | Map Notes | Show or hide every EldoUI map pin, or add a map note |
 | `/eui rares [test]` | Rare Alerts | Rare Alerts settings, or show a test card |

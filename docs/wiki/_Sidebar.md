@@ -1,4 +1,4 @@
-- [EldoUI 0.7.1000 guide](getting-started.md)
+- [Getting started](getting-started.md)
 - [Current release](current-release.md)
 - [Updating](updating.md)
   - [Starting with 0.7.1000](updating-from-0-6.md)

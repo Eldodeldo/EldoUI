@@ -8,7 +8,7 @@ EldoUI separates **where** things sit from **how** they look:
 - **preset packs** combine a layout, skin, styles and other settings;
 - **movers** (`/eui move`) let you place the available frames yourself on top of all of it.
 
-The table below lists the eleven built-in presets in **0.7.2000**.
+The table below lists the eleven built-in layouts.
 
 ## Layout presets
 

@@ -10,13 +10,25 @@ When raid frames are sorted by group, the labels beside rows or above columns sh
 
 Party, raid, main tank and pet frames with role, leader, status, aggro, buff, debuff, defensive and boss-mechanic indicators. Each section (party, raid sizes, main tanks, pets) has its own layout, text tags, fades, aura filters, glows and heal prediction. The empty part of the health bar stays dark and clearly apart from the frame art in every skin, and the Healer role moves the frames next to the center and makes them larger. `/eui grouptest party` (or `raid10`, `raid20`, `raid25`, `raid40`) shows test frames so you can place and style them. Players who know each other by another name can share a nickname with the group, and the frames show it to everyone who wants to see it; both parts are off at first.
 
+For healers:
+
+- **Spell marks** show your own heal-over-time and shield spells as small squares or icons, each on its own spot and in its own color, in combat too.
+- **Focus on the groups you heal** fades or hides the raid groups you did not tick. A key you pick shows them at full strength while you hold it.
+- **Healer mana** lists your raid or party healers with their mana bars.
+
+Party frames can show each member's cast bar with the time left. A watch list column beside the main tanks shows the players you add from their right-click menu, such as a second tank, and battlegrounds can use a raid tab of your choice.
+
 ## Click Casting
 
 Bind spells and macros to clicks on party, raid and unit frames, and see every binding in the frame's tooltip. `/eui clickcast` opens the bindings window.
 
+A binding can act on all units, only friends or only enemies, so one click can heal a friend and attack an enemy. Two options, both off at first, make bindings act on the press and let a plain left click resurrect a dead member out of combat.
+
 ## Raid Tools
 
 A bar for leaders and assists with ready check, role check, a pull countdown, world markers, target icons and group tools. `/eui raidtools` shows it for a minute. The summon list opens with `/eui summon` and shows group members in other known locations. You can highlight short party or raid requests while the list is open, and warlocks see their Soul Shard count. Open the raid note with `/eui raidnote`. Your group leader or an assist can write and send a short note there.
+
+`/eui groups` saves the raid groups under a name, restores them later, or sorts the raid by role. A preview shows who moves, and nobody moves until you click Move. The optional Loot button shows the loot method, the master looter and the threshold. `/eui lfg` opens the group board, which lists public group messages by activity, level and role once you turn it on.
 
 ## Instances
 
@@ -25,6 +37,8 @@ An Info Bar block estimates when your next instance slot will be available. The 
 ## Battleground Timers
 
 Timer bars for battlegrounds: queue time against the game's estimate, time to enter, battle start, base captures from the map, the expected winner and time left from the score widgets, and when a flag is back. Skins, moves or hides Blizzard's start countdown. Shift-click puts a bar's text in the chat box (it never sends on its own). Steps back for DBM-PvP and Capping. `/eui probe bg` prints the battleground's widgets and map points, and keeps the last 20 of these reports in the SavedVariables file (`/eui probe bg clear` removes them).
+
+In Arathi Basin the winner bar adds how many bases your side needs to hold to win, such as "hold 3 bases". While you wait for the spirit healer, a Next resurrection bar counts down to the next wave.
 
 ## Dungeon Routes
 
@@ -35,6 +49,8 @@ Live puts the game's own minimap on the dungeon map, large, with your arrow, you
 ## Raid Loot
 
 Paste a softres.it or That's My BiS export and every item tooltip and loot roll shows who reserved it ("SR:") or has it on their list ("TMB:"); the Loot Guide marks the items you reserved. A GDKP ledger keeps each sale, the pot, cuts and every player's payout, with a text export. Posting a line to the group is one click and off by default, and EldoUI never rolls, trades or bids for you. `/eui raidloot`.
+
+The roll window names the item being rolled for and tags soft reservers, and can count a /roll 99 as off-spec. The Reserves page counts the group members without a reserve. Attendance records who was there for each boss and raid night, with a bench list and a copy as text or CSV.
 
 ## Ready Check Report
 
@@ -47,3 +63,5 @@ An optional panel in a group compares your quest log with your party in three ca
 ## Blessing Plan
 
 A small window with one row per paladin in your group and one square per class. Click a square to pick the blessing that paladin keeps up on that class, right-click to clear it. Send to group shares the plan with paladins who run EldoUI, who see their part in one chat line and on the blessing reminder's tooltip; Post in chat writes one line per paladin to party or raid chat. Both happen only on your click and never in combat, and nothing is cast for you.
+
+Priests, mages and druids have tabs of their own and plan Fortitude, Shadow Protection, Divine Spirit, Arcane Intellect and Mark of the Wild per raid group in the same way.

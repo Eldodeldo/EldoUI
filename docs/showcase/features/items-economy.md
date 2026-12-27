@@ -26,6 +26,8 @@ In **Catalog > Crafting**, open a profession to see recipes, known reagents and 
 
 The Loot Guide also has best-in-slot sets, a wishlist, item pages and loot lines in item tooltips. The optional EldoUI_LootData folder adds Classic drop tables, chances, creatures and quests from CMaNGOS classic-db. WoW: Forever drops can differ. With Drop chances set to Seen or Both, item tooltips show the WoW: Forever boss you saw drop an item and the recorded drop count across your characters.
 
+Start a **rare drop hunt** for any item from its menu or its page. It counts your attempts from every source that can give the item, shows how many players would have it by now, and closes with the count when it drops.
+
 ## My Adventure
 
 Your character's journal, as the first tab of the Journal window (`/eui journey`). It writes itself as you play: levels, places, dungeons and bosses, quests with who gave them, finds, the people you traveled with, and your own goals and notes with reminders. It tells it back as a Journey by level, day, or zone, as a Book from level 1 to 60 in the tone you pick, as keepsake cards, and as a character card for your screenshot. Every dungeon and raid run is kept with who was in it and its loot rolls: who won which item and everyone's roll. Next trips suggests dungeons, quests, and attunement steps that fit your level. Moments show in the alert lane and a small tracker sits under your quests. It writes down only what the game shows you and never acts for you. Moving from Forever Journal keeps your history. More on [its wiki page](../../wiki/my-adventure.md).
@@ -70,6 +72,8 @@ Tracks what you loot from each mob and shows drop rates in item and mob tooltips
 
 An Alts window with every character you log in on: an overview table with level, rested XP, gold and played time, plus tabs for search across all bags, banks, mail and auctions, professions and recipes, mail and auctions, quests, grids for gear, reputation, currencies and lockouts, a character page, a level log and an agenda with reminders. Recipe tooltips and vendors show which of your characters know or can learn a recipe. Hold Shift over a reagent to see the recipes that use it and useful skill-ups. Crafted items show the characters who know a matching recipe in the scope selected in Alts. Each character records itself at login; nothing is ever sent unless you turn on the guild exchange and click. Steps back while Altoholic or DataStore is loaded. `/eui alts` opens the window.
 
+The Gold tab's **Ledger** lists where your gold came from and went, from looted coin and quests to repairs, training, the auction house and mail, per session, day, week, month or all time.
+
 ## Appearances
 
 A small mark on item buttons in your bags and bank, at vendors, in loot windows and rolls, and in the mailbox tells you whether you already have the item's look, have it from another item, or can't collect it. The item tooltip gets an "Appearance:" line, and the Loot Guide's Sets page counts the looks you have per set. Pick an icon, a colored corner or a text badge.
@@ -77,6 +81,8 @@ A small mark on item buttons in your bags and bank, at vendors, in loot windows 
 ## Profession Planner
 
 Pin recipes with a number of crafts, from the profession window, the Loot Guide's Crafting page or the Alts window. The planner lists every reagent, sub-reagents included, with what you have in bags, bank and on your other characters, recipe cooldowns and missing prices. A tracker shows what is left to buy, "Send to Shopping" fills an auction house shopping list, and a leveling plan picks the cheapest recipes up to the skill you want. `/eui plan`.
+
+The optional **Profession Bar** has one button per profession you know and its tools, such as Smelting and Disenchant, with your skill and recipe cooldown on each.
 
 ## Zone Quests
 

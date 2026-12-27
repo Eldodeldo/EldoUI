@@ -10,6 +10,8 @@ Player, target, focus, pet, target-of-target, boss, party pet and party target f
 
 Turn on Show my interrupt separately for target and focus to put your known interrupt's icon and cooldown beside the current cast. It starts off and follows your current pet's Spell Lock when available.
 
+The target and focus frames mark an enemy's buffs you can remove with Purge, Dispel Magic, Tranquilizing Shot or your felhunter, in the same colors as the nameplates.
+
 ## Action Bars
 
 Eight flat action bars plus pet, stance, vehicle, zone ability, totem and gamepad bars, each with its own size, fade and visibility rules. Cooldown numbers, proc glow and Masque support are built in. Keybind mode (`/eui kb`) lets you hover a button and press a key, and five key sets put keys on bars 1 to 3 in one go, on US, UK, Nordic, German and French keyboards. Your key set belongs to your profile, keys you set yourself are never written over, and a bar a layout hides keeps its keys and shows when you point at it out of combat. New spells land on their own button on bars 1 to 3, the same on every character of your class. Buttons that still hold a lower spell rank light up while the spellbook is open; its Check ranks button (or `/eui rankcheck`) lists them, and `/eui ranks` moves them to the highest rank you know. After you learn a rank EldoUI offers the change, or, when you turn on Upgrade spell ranks automatically, moves bars 1 to 3 and the gamepad bars for you out of combat, with an Undo. Fill bars 4 and 5, when you turn it on, puts your out-of-combat class spells such as teleports, tracking and pet care on the empty buttons of bars 4 and 5. With the Vanilla Original skin, a one-row bar 1 sits on the classic stone tray with a gryphon at each end. Spell cues, off until you turn them on, flash a spell's buttons once when the game lights it up, with an optional sound, and your buffs glow on the spells they change.
@@ -17,6 +19,8 @@ Eight flat action bars plus pet, stance, vehicle, zone ability, totem and gamepa
 ## Nameplates
 
 Slim nameplates per unit type (enemies, friends, pets and more), with a cast bar, your debuffs, quest and elite icons, quest objective progress next to the quest icon, style filters and a target highlight. The cast bar can also show your own interrupt with its cooldown and a red border on casts aimed at you (both off by default). The nameplate editor (`/eui plates`) shows a live plate in a window with a button for every part: pick a part for its settings, drag it to move it, zoom in and play the effects one by one. They wear your skin's frame edge and follow your unit frame graphics choice, and in big groups and cities each plate listens only to its own unit, so they stay light. Switches for Blizzard's nameplate parts and its nameplate settings come back as they were when you turn the module off.
+
+Frontline is the style new setups start with on seven of the eleven layouts: tall bars with the level and exact health inside, large debuffs and white arrows at your target. It is one click away under Style presets on the others.
 
 ## Buffs and Debuffs
 
@@ -32,6 +36,8 @@ Your own rows of aura icons, each with its own mover: pick the spells, the unit 
 
 Choose the World Buffs example to track your current WoW: Forever world buffs in one group. Use its duration setting to choose how the remaining time appears.
 
+A crowd-control example for Mages, Rogues, Hunters, Priests, Druids, Warlocks and Paladins shows your Polymorph, Sap, trap or Shackle on your focus, with the time left and a warning sound when it breaks or runs out.
+
 ## Aura Packs
 
 The auras and packs players share as strings, in EldoUI. `/eui wa` opens your auras as cards with their icons, a switch and an Update button. Paste a string under Import and see what is in it first: its icons, the number of auras, whether it works in this game, what it needs, and every piece of code in it. Nothing runs before you import it.
@@ -43,6 +49,8 @@ In `/eui move` your auras stand among the rest of your UI. Drag a pack, or pick 
 ## Combat HUD
 
 Skins and places Blizzard's own combat displays: the damage meter, swing timer, loss of control, mirror and quest timers and death recap. Adds EldoUI's threat meter (`/eui threat`), a combat timer, a cursor ring with GCD and cast sweeps (`/eui cursor`) and a crosshair tinted by the game's own range check (`/eui crosshair`). Two lists are there to turn on: **Enemy casts** shows what the enemies around you are casting, whom the spell is aimed at and the time left, with a shield on casts nobody can interrupt and a border on casts aimed at you; **Spell history** shows your own latest casts as icons or named bars. `/eui hud` opens its settings.
+
+EldoUI's own swing bars mark the auto shot window for Hunters, can show a seal window for Paladins, and can turn yellow while Heroic Strike, Cleave, Maul or Raptor Strike waits for the next swing. The **Range bar**, off by default, names how far away your target is in bands your own spells set, such as melee, Charge or Frostbolt.
 
 ## Cooldown Manager
 
@@ -94,7 +102,7 @@ One bar per spell under your cooldown rows: an aura's time left or stacks (in co
 
 ## Consumable Bar
 
-A small bar with one button each for food, drink, a health potion, a mana potion, a bandage and a healthstone. Each button holds the best item of its kind in your bags that your level can use (conjured food and water first, if you like), with the count and the cooldown. One click uses one item; nothing is used for you. Right-click a button to pick a specific item. Buttons change only out of combat. Six style presets (Standard, Caster, Melee, Compact, Vertical, Always all). With a key set, bar 3's keys 10 to 12 use its health potion, healthstone, and mana potion or bandage. Off by default; turn it on under Combat or from the key set preview.
+A small bar with one button each for food, drink, a health potion, a mana potion, a bandage and a healthstone. Each button holds the best item of its kind in your bags that your level can use (conjured food and water first, if you like), with the count and the cooldown. One click uses one item; nothing is used for you. Right-click a button to pick a specific item. Buttons change only out of combat. It can also show a button each for your cure against disease, bleeding and poison. Six style presets (Standard, Caster, Melee, Compact, Vertical, Always all). With a key set, bar 3's keys 10 to 12 use its health potion, healthstone, and mana potion or bandage. Off by default; turn it on under Combat or from the key set preview.
 
 ## Encounter Timeline
 

@@ -8,6 +8,10 @@ Chat that keeps up with you, and whispers in their own windows.
 
 Chat on an EldoUI panel with clean tabs at the bottom, clickable links with tooltips and icons, and a right panel. It keeps your history between sessions (it asks before deleting it), searches the selected window (`/eui chatsearch <text>`), and alerts you on keywords with a sound per keyword. A spam filter, content filters with blocked phrases, per-channel mutes and colors, emoji with a picker and shortcodes, and the EldoUI error log (`/eui errors`) are built in. Message buttons, off at first, are a small movable bar where each button sends a line of your own on your click.
 
+An account ignore list hides a player on all your characters: right-click them and pick **Ignore on all characters**, or type `/eui ignore Name-Realm`. An entry keeps a reason and can end after 30 or 90 days. A whole guild can be muted with `/eui chatguild`.
+
+Two helpers wait until you turn them on: the **Trade board** (`/eui trade`) keeps recent public trade offers in one searchable window and opens a whisper draft when you click one, and a keyword of your own invites the players who whisper it to you, out of combat only.
+
 ## Instant Messages
 
 EIM: whispers (and, if you like, guild and group chat) in their own messenger windows, with contact info and a history browser. `/eui eim` opens the history; `/eui eim <name>` opens a conversation.
