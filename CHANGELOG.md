@@ -6,11 +6,25 @@ The in-game **What's New** page (`/eui whatsnew`) shows the highlights of each v
 
 ## [Unreleased]
 
-### Fixed
+## [0.8.0004] - 2026-12-27
 
-- **Map and minimap:** Follow me on the zone map no longer blocks the world map's pins in combat.
-- **Leveling and quests:** The XP food reminder stays quiet while you are Well Fed or have an XP bonus from any food or event.
-- **Setup and profiles:** The Twin Orbs card in the setup shows both orbs, one on each side of the action bars.
+### Setup and profiles
+
+#### Fixed
+
+- The Twin Orbs card in the setup shows both orbs, one on each side of the action bars.
+
+### Leveling and quests
+
+#### Fixed
+
+- The XP food reminder stays quiet while you are Well Fed or have an XP bonus from any food or event.
+
+### Map and minimap
+
+#### Fixed
+
+- Follow me on the zone map no longer blocks the world map's pins in combat.
 
 ## [0.8.0003] - 2026-12-24
 
@@ -3588,7 +3602,8 @@ The versions from 0.5.0 to 0.6.6005 in short: what they brought that is still in
 - **Paladin:** The Blessing Plan (/eui blessings) plans which blessing each paladin keeps up on each class.
 - **Shaman:** Shaman Totems: a totem bar, a cooldown bar with your shield, weapon imbues, Reincarnation and Ankhs, up to eight totem loadouts, and a group plan for Mana Tide Totem and the resistance totems.
 
-[Unreleased]: https://github.com/Eldodeldo/EldoUI/compare/v0.8.0003...HEAD
+[Unreleased]: https://github.com/Eldodeldo/EldoUI/compare/v0.8.0004...HEAD
+[0.8.0004]: https://github.com/Eldodeldo/EldoUI/releases/tag/v0.8.0004
 [0.8.0003]: https://github.com/Eldodeldo/EldoUI/releases/tag/v0.8.0003
 [0.8.0002]: https://github.com/Eldodeldo/EldoUI/releases/tag/v0.8.0002
 [0.8.0001]: https://github.com/Eldodeldo/EldoUI/releases/tag/v0.8.0001
