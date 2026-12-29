@@ -108,9 +108,9 @@ Each module name links to its section in the showcase.
 | [Talent Planner](../showcase/features/quality-of-life.md#talent-planner) | Plan your talents, see the plan on Blizzard's talent page and learn the next point with one click. | `talents` | Off |
 | [Legacy Planner](../showcase/features/quality-of-life.md#legacy-planner) | Plan Legacy points in a draft with a cost check, share profiles across characters, and browse challenges. Never spends a point. | `legacy` | Off |
 | [Cast Bar Effects](../showcase/features/combat.md#cast-bar-effects) | Themed cast bars with sparks, trails, particles and finish effects, for EldoUI's and Blizzard's cast bars. | `castfx` | Off |
-| [Instances](../showcase/features/group.md#instances) | Tracks dungeon visits and lockouts, with private run summaries for boss progress, personal loot, and known wishlist sources. | `instances` | Off |
+| [Instances](../showcase/features/group.md#instances) | Tracks dungeon visits and lockouts, with private run summaries for boss progress, personal loot, and known wishlist sources, and a Today tab for your Tarnished Undermine Reals. | `instances` | Off |
 | [Combat Text](../showcase/features/combat.md#combat-text) | Scrolling combat text in movable areas with notifications, nameplate numbers and a Blizzard hand-off. | `combattext` | On (new installs) |
-| [Battleground Timers](../showcase/features/group.md#battleground-timers) | Queue, start, capture, winner, flag and resurrection timers for battlegrounds. | `battlegrounds` | On |
+| [Battleground Timers](../showcase/features/group.md#battleground-timers) | Queue, start, capture, winner, flag and resurrection timers for battlegrounds, and the state of the towers in Eastern Plaguelands. | `battlegrounds` | On |
 | [Cooldown Pulse](../showcase/features/combat.md#cooldown-pulse) | A center pulse when your own spell or item is ready again. | `cdpulse` | Off |
 | [Tracking Bars](../showcase/features/combat.md#tracking-bars) | One bar per spell for aura time, stacks, cooldown or charges, under the cooldown rows. | `trackingbars` | Off |
 | [Consumable Bar](../showcase/features/combat.md#consumable-bar) | Your best food, drink, potions, bandage, healthstone and cures on one small bar; one click uses one. With a key set, bar 3's keys 10 to 12 use it. | `consumablebar` | Off |
@@ -130,7 +130,7 @@ Each module name links to its section in the showcase.
 | [Camera Situations](../showcase/features/quality-of-life.md#camera-situations) | The camera zooms to your distance at NPCs, in combat, mounted, indoors and in cities, and back afterwards. | `camera` | Off |
 | [Player Notes](../showcase/features/chat-social.md#player-notes) | Your notes and Good/Avoid marks on players, on their tooltip, and a journal of who you grouped with. | `playernotes` | On |
 | [Finder](../showcase/features/quality-of-life.md#finder) | One search box for game panels, EldoUI settings, mounts, toys, bag items, macros, places and commands. | `finder` | On |
-| [Streamer Mode](../showcase/features/chat-social.md#streamer-mode) | Aliases in place of real character names on EldoUI's frames, tooltips and chat while you stream or record. | `streamermode` | On |
+| [Streamer Mode](../showcase/features/chat-social.md#streamer-mode) | Aliases in place of real character names on EldoUI's frames, tooltips and chat while you stream or record. EldoUI also follows the game's own Streamer Mode. | `streamermode` | On |
 | [Chat Input](../showcase/features/chat-social.md#chat-input) | Long messages in parts you send one Enter at a time, a letter counter, undo and redo, and draft recovery. | `chatinput` | On |
 | [Fishing](../showcase/features/quality-of-life.md#fishing) | Fishing mode: one key casts, then loots the bobber; a bar with Cast, Lure and Swap, and a catch log per spot. | `fishing` | Off |
 | [Hardcore](../showcase/features/quality-of-life.md#hardcore) | For Hardcore characters: a death log, death alerts, a Tell the guild card, PvP-flag warnings and Self-Found reminders. | `hardcore` | On |

@@ -29,7 +29,7 @@ Clean tooltips in the game's own style with quality and class-colored borders, a
 
 Use the tracking menu or a key binding to show a large, see-through minimap in the center. Its usual pins follow it. Click the world through it and use the mouse wheel to zoom. Choose its size, opacity and optional compass or range circle on the Minimap page.
 
-Item tooltips show where a vendor sells the item and for how much, what disenchanting it is worth, and which quest in your log still needs it. Trainers, vendors and flight masters say what they have for you: spells you can learn now, weapon skills you lack, recipes and flight paths. Buffs and debuffs name who cast them when the game tells.
+Item tooltips show where a vendor sells the item and for how much, what disenchanting it is worth, and which quest in your log still needs it. An item no vendor buys says so. Trainers, vendors and flight masters say what they have for you: spells you can learn now, weapon skills you lack, recipes and flight paths. Buffs and debuffs name who cast them when the game tells.
 
 ## Maps
 

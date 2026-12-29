@@ -36,6 +36,14 @@ Yes. Install the addon the pack asks for; the import names it. Its packs then wo
 
 AnoUI's class packs hang on its own player frame. Leave that frame on there and switch off its other unit frames, and EldoUI draws the rest. For every other part, EldoUI steps aside only while AnoUI's part for the same job is on; whole modules follow with the next `/reload`.
 
+## Does EldoUI follow the game's Streamer Mode?
+
+Yes, from WoW: Forever 1.60.2 on, where the game has one. The Battle.net names, whispers and group texts the game hides are hidden in EldoUI's windows too, with nothing to set up. EldoUI's own [Streamer Mode](../showcase/features/chat-social.md#streamer-mode) is separate: it shows aliases in place of character names, and you can use both.
+
+## Which specialization does EldoUI use for me?
+
+The talent tree you have the most points in. Best in Slot and the item scores follow it when you move your points, unless you pick a specialization yourself on the Best in Slot page. The setup suggests your role from the same tree. A class layout changes with your talents when you turn on **Follow my talents**.
+
 ## Another addon already does this. Do they clash?
 
 For recognized addons, EldoUI offers choices for supported overlapping jobs: Bags stays off while Bagnon, AdiBags or Baganator is loaded, Nameplates while Plater is loaded, and Action Bars while Bartender4 or Dominos is loaded. With addons that do many small things, such as Leatrix Plus, only the parts both do step back. You pick who handles each job on the Other addons page (`/eui addons`) or in the setup. See [Using EldoUI with other addons](other-addons.md).

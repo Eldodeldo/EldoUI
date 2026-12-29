@@ -14,7 +14,7 @@ Two helpers wait until you turn them on: the **Trade board** (`/eui trade`) keep
 
 ## Instant Messages
 
-EIM: whispers (and, if you like, guild and group chat) in their own messenger windows, with contact info and a history browser. `/eui eim` opens the history; `/eui eim <name>` opens a conversation.
+EIM: whispers (and, if you like, guild and group chat) in their own messenger windows, with contact info and a history browser. `/eui eim` opens the history; `/eui eim <name>` opens a conversation. The + in a window sends the player a friend request, and the window shows who is already your friend.
 
 ## Chat Bubbles
 
@@ -27,6 +27,8 @@ Write your own note on any player and mark them Good or Avoid, from their right-
 ## Streamer Mode
 
 While you stream or record, party members show as aliases (party number, class, role or names you choose) on EldoUI's frames, tags, tooltips and chat. It can also give everyone else a generic name and hide names above heads; those game settings come back when you turn it off. `/eui streamer` or the Streamer datatext switches it.
+
+WoW: Forever 1.60.2 brings a Streamer Mode of the game's own. EldoUI follows it by itself: what the game hides, the Battle.net names and the texts of whispers and group chat, is hidden in EldoUI too. That covers chat with its right panel and Alerts tab, Instant Messages, the friends list, the Info Bar and the away screen. Your saved chat keeps the real text, so it reads as before when you turn the mode off. The two work on their own or together.
 
 ## Chat Input
 

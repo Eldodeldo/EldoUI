@@ -8,7 +8,7 @@ Frames and tools for playing with others.
 
 When raid frames are sorted by group, the labels beside rows or above columns show the groups currently in each one. Turn **Raid group numbers** off separately for each raid size.
 
-Party, raid, main tank and pet frames with role, leader, status, aggro, buff, debuff, defensive and boss-mechanic indicators. Each section (party, raid sizes, main tanks, pets) has its own layout, text tags, fades, aura filters, glows and heal prediction. The empty part of the health bar stays dark and clearly apart from the frame art in every skin, and the Healer role moves the frames next to the center and makes them larger. `/eui grouptest party` (or `raid10`, `raid20`, `raid25`, `raid40`) shows test frames so you can place and style them. Players who know each other by another name can share a nickname with the group, and the frames show it to everyone who wants to see it; both parts are off at first.
+Party, raid, main tank and pet frames with role, leader, status, aggro, buff, debuff, defensive and boss-mechanic indicators. Each section (party, raid sizes, main tanks, pets) has its own layout, text tags, fades, aura filters, glows and heal prediction. The empty part of the health bar stays dark and clearly apart from the frame art in every skin, and the Healer role moves the frames next to the center and makes them larger. `/eui grouptest party` (or `raid10`, `raid20`, `raid25`, `raid40`) shows test frames so you can place and style them. On WoW: Forever 1.60.2 the party frames leave out the auras the game keeps off its own party frames; **Leave out what the game hides** in the aura filter turns that off. Players who know each other by another name can share a nickname with the group, and the frames show it to everyone who wants to see it; both parts are off at first.
 
 For healers:
 
@@ -34,11 +34,15 @@ A bar for leaders and assists with ready check, role check, a pull countdown, wo
 
 An Info Bar block estimates when your next instance slot will be available. The estimate defaults to five entries per hour and you can adjust it in Options. It uses EldoUI's recorded entries across your characters on the same ruleset. Turn on Count raids to include 40-player raids in the estimate. A run log lists every run with time, XP, kills, gold and reputation, and a battleground tab lists your battlegrounds with result and honor. Use Same run as last in the run log to combine entries from the same dungeon run. Reset notices tell you and your group what was reset, and Raid Tools can get a Reset instances button. `/eui instances` opens the log.
 
+The log's **Today** tab lists the Tarnished Undermine Reals you looted since the daily reset, boss by boss, with the amount you hold against its limit. **Alts** adds your other characters. It lists what you looted, never what a boss could still give.
+
 ## Battleground Timers
 
 Timer bars for battlegrounds: queue time against the game's estimate, time to enter, battle start, base captures from the map, the expected winner and time left from the score widgets, and when a flag is back. Skins, moves or hides Blizzard's start countdown. Shift-click puts a bar's text in the chat box (it never sends on its own). Steps back for DBM-PvP and Capping. `/eui probe bg` prints the battleground's widgets and map points, and keeps the last 20 of these reports in the SavedVariables file (`/eui probe bg clear` removes them).
 
 In Arathi Basin the winner bar adds how many bases your side needs to hold to win, such as "hold 3 bases". While you wait for the spirit healer, a Next resurrection bar counts down to the next wave.
+
+In Eastern Plaguelands, while you are flagged for PvP, each tower a side holds or fights for has a line in that side's color. **Eastern Plaguelands towers** in the options turns the lines off.
 
 ## Dungeon Routes
 

@@ -22,9 +22,11 @@ Alt-click an item in your bags to disenchant it, or Alt-click a lockbox to pick 
 
 Open `/lg` and choose **Journal** to browse dungeons and raids. Search by name, zone or boss, or narrow the list to your level. Each of the nine new WoW: Forever dungeons has its own page with its known bosses, zone and level range. Open the quest list to see your progress, the map for available floors, or **Access** for known entry requirements and saved lockouts. **My characters** in Access uses the group and scope selected in Alts.
 
-In **Catalog > Crafting**, open a profession to see recipes, known reagents and where to learn a recipe when that information is available. Choose **Camp recipes** in the kind filter to find Camp crafts for that profession.
+Hyjal Summit, The Barrow Deeps and Onyxia's Lair are listed with the place of their entrance. **Entrance** puts a pin there and turns on the waypoint arrow.
 
-The Loot Guide also has best-in-slot sets, a wishlist, item pages and loot lines in item tooltips. The optional EldoUI_LootData folder adds Classic drop tables, chances, creatures and quests from CMaNGOS classic-db. WoW: Forever drops can differ. With Drop chances set to Seen or Both, item tooltips show the WoW: Forever boss you saw drop an item and the recorded drop count across your characters.
+In **Catalog > Crafting**, open a profession to see recipes, known reagents and where to learn a recipe when that information is available. Choose **Camp recipes** in the kind filter to find Camp crafts for that profession. A camp blueprint you do not know yet shows which boss drops it and in which dungeon, here and in its tooltip.
+
+The Loot Guide also has best-in-slot sets, a wishlist, item pages and loot lines in item tooltips. Best in Slot opens on the talent tree you have the most points in, and the item scores in tooltips follow the same tree. The optional EldoUI_LootData folder adds Classic drop tables, chances, creatures and quests from CMaNGOS classic-db. WoW: Forever drops can differ. With Drop chances set to Seen or Both, item tooltips show the WoW: Forever boss you saw drop an item and the recorded drop count across your characters.
 
 Start a **rare drop hunt** for any item from its menu or its page. It counts your attempts from every source that can give the item, shows how many players would have it by now, and closes with the count when it drops.
 

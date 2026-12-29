@@ -121,7 +121,7 @@ Commands that belong to one module.
 | `/eui dbm [setup\|undo\|apply\|test]` | Deadly Boss Mods | Set up Deadly Boss Mods with EldoUI's profile, switch back, apply it again, or show test timers |
 | `/eui readycheck [post]` | Ready Check Report | Open the ready check report, or post its summary to the group |
 | `/eui routes [dungeon\|import]` | Dungeon Routes | The dungeon map with packs and routes; a name opens that dungeon |
-| `/eui instances [log\|add\|count\|stats\|pvp\|options]` | Instances | The run log and how many instances you entered this hour |
+| `/eui instances [log\|add\|count\|stats\|pvp\|options]` | Instances | The run log, today's Tarnished Undermine Reals and how many instances you entered this hour |
 | `/eui deaths` | Hardcore | Open the Hardcore death log |
 | `/eui wa [import\|updates\|new\|edit]` | Aura Packs | Your auras: the list, the import, their updates, a new aura or the editor. `/wa` does the same while no aura engine runs |
 | `/eui games` or `/eui fg` | Flight Games | Open or close the game window, on a flight path or not |
