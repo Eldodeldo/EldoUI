@@ -41,6 +41,8 @@ The buttons at the top pick the view:
 - **Try on set** shows the pieces you can see on your character in the dressing room.
 - **Add my BiS** puts the pieces you do not have on your wishlist, when the set is for your own specialization.
 
+Both sets follow your side. When a piece can only be had by the Alliance or only by the Horde, you see the one your side can get, and its source is a quest or faction of your own.
+
 A row marked **EldoUI's pick** is a slot the known set leaves open. EldoUI fills it with the item that scores best for your specialization.
 
 The sets are a goal, not a rule. A set assumes level 60 and a typical raid group, so an item with a little less on paper can still be right for you.

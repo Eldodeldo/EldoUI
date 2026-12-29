@@ -1,153 +1,150 @@
 # Current release
 
-<!-- eldoui:release-docs 0.8.1000 -->
+<!-- eldoui:release-docs 0.8.1001 -->
 
-EldoUI **0.8.1000**, 2026-12-29.
+EldoUI **0.8.1001**, 2026-12-29.
 
-[Download this version](https://github.com/Eldodeldo/EldoUI/releases/tag/v0.8.1000) · [All changes](https://github.com/Eldodeldo/EldoUI/blob/v0.8.1000/CHANGELOG.md) · [Updating](updating.md)
+[Download this version](https://github.com/Eldodeldo/EldoUI/releases/tag/v0.8.1001) · [All changes](https://github.com/Eldodeldo/EldoUI/blob/v0.8.1001/CHANGELOG.md) · [Updating](updating.md)
 
 These notes describe this version. Migration guides keep the version numbers of the updates they explain.
 
+### Highlights
+
+- Best in Slot in the Journal has a set for every specialization before the raids and for the raids, with the enchant for each slot and where every piece comes from.
+- A quest's page shows its chain at the top, with every quest it opens and a button to the step you are on.
+- The nine new dungeons, Hyjal Summit and The Barrow Deeps list their bosses and loot.
+- World events, sets, reputation, PvP rewards, crafting and collections in the Journal are clearer and quicker to browse.
+- Items, quests, creatures, recipes, trainers and their prices match WoW: Forever as it is now.
+- Item tooltips say what WoW: Forever changed on an item and name the gear sets that use it.
+- City services know nearly 200 more trainers, vendors, bankers and innkeepers, and Transport Maps count down to every boat, zeppelin and skyboat.
+
 ### Setup and profiles
 
-#### Fixed
+#### Improved
 
-- The setup no longer shows an earlier page behind the new one when you open it again after closing it.
+- The key map places every ability each class can learn on WoW: Forever, with a line on what the newer ones do.
 
 ### Unit frames
 
 #### Improved
 
-- The cast bar has tick marks for Penance, Starshards, Wrack, Rapid Regeneration and bandages, and the right number for each rank of Arcane Missiles.
+- Silence and Feral Charge count as your own interrupt on cast bars and nameplates.
 
 #### Fixed
 
-- Aura icons on unit, party and raid frames no longer stay behind after the aura has ended.
-
-### Group frames
-
-#### Improved
-
-- On WoW: Forever 1.60.2 the party frames leave out the auras the game keeps off its own party frames. An aura filter option shows them again.
-
-#### Fixed
-
-- Party frames appear when your group forms in the middle of a fight.
-- The Prayer of Mending mark lights up for the buff itself, on everyone it jumps to.
-
-### Nameplates
-
-#### Fixed
-
-- An enemy 10 or more levels above you is no longer taken for a boss when the game tells its level.
+- The cast bar themes follow the school the game gives each spell.
 
 ### Action bars
 
-#### New
+#### Improved
 
-- Moonkin Form and Shadowform can have their own page on bar 1, like Cat Form and Bear Form. Off until you turn it on in the Action Bars options.
+- The Consumable Bar and the ready check know more food, drink, elixirs and flasks of WoW: Forever.
 
-#### Fixed
+### Auras and cooldowns
 
-- Buttons with a plain spell no longer cause an error in the check for assisted combat.
+#### Improved
+
+- Spell cues light up for many more of your abilities, such as Lacerate, Curse of the Elements, Barkskin, Shield Block and Death Mark.
+- Aura displays find every rank of a spell by its name, with the spells the game added since launch.
 
 ### Combat
 
-#### New
-
-- Battleground Timers show who holds or fights for each tower in Eastern Plaguelands while you are flagged for PvP there.
-
-#### Improved
-
-- The hunter's swing timer starts Auto Shot over after a melee swing.
-
-### Chat
-
-#### New
-
-- EldoUI follows the game's own Streamer Mode, new in WoW: Forever 1.60.2, and hides the Battle.net names and the whisper and group texts that the game hides.
-- The game's Streamer Mode also counts in the right chat panel, the Alerts tab, Instant Messages, the friends list, the Info Bar and the away screen. Saved chat keeps the real text.
-
 #### Fixed
 
-- Add friend in the whisper window and in Social sends the game's new friend request, and shows who is already your friend.
+- Summoned bosses no longer count toward a full dungeon clear.
 
 ### Tooltips
 
-#### Improved
+#### New
 
-- An item no vendor buys says so in the value section, next to its auction price.
+- Item tooltips name the gear sets that use the item for your class. Hold Shift for every class.
+- Item tooltips say when an item is new in WoW: Forever, or what the game changed on it: quality, item level, stats and more.
 
 ### Bags and loot
 
 #### New
 
-- The Loot Guide shows where the entrances of Hyjal Summit, The Barrow Deeps and Onyxia's Lair are, with a map pin.
-- The instance log has a Today tab with the Tarnished Undermine Reals you looted since the daily reset, boss by boss, and the amount against its limit.
+- The Character window names the best enchant for your specialization on a slot without one, and also counts the neck and what you hold in your off hand.
 
 #### Improved
 
-- Camp blueprints show which boss drops them and in which dungeon, in the item tooltip and in the Loot Guide.
+- Item scores use WoW: Forever's stat values for most specializations.
+- Upgrade hints and loot rolls know WoW: Forever's item stats before the game has loaded the item.
+- The Loot Simulator uses the live game's spell damage, talents, seals, rage, hit and critical strike rules.
 
 #### Fixed
 
-- The guild bank's new menu and search box on WoW: Forever 1.60.2 have EldoUI's look.
-- Your specialization is read from the talents you picked. Best in Slot, item scores, the Character window, the Info Bar, the nameplates, class layouts and the role the setup suggests follow the tree with the most points.
-- Two Bind on Pickup rolls in a row each get their own confirmation. The second no longer replaces the first.
-- Item and profession cooldowns of your characters no longer show weeks too many after your computer has been on for a long time.
-- Your other characters no longer carry an unreadable realm code in the bags and item tooltips. Their ruleset shows instead when it differs from yours.
+- Items the game never lets you disenchant no longer show a disenchant value or button.
 
 ### Journal
 
+#### New
+
+- Best in Slot has a Before the raids and a Raids view for all specializations. It shows the enchant for each slot, where each piece comes from and how much of the set you have.
+- Specializations with more than one way to play, such as ranged, weaving and melee Survival hunters, have a set for each.
+- Best in Slot can group the set by where to go: each dungeon or raid with the pieces it still has for you, then quests, crafting, vendors and reputations.
+- Try the whole set on in the dressing room, or put every piece you miss on your wishlist with one click.
+- The nine new dungeons, Hyjal Summit and The Barrow Deeps list their bosses in order with their loot, and the loot of other enemies.
+- A quest's page shows its chain at the top, with the quest before it, every quest it opens and a button to the step you are on.
+- Collections list every mount, companion and tabard of WoW: Forever, with where to get it and the Legacy Rank rewards.
+- Adventure stories know the Riverglades, Mount Hyjal, Shen'dralas, Zephras Isle, the nine new dungeons, both new raids and the new factions.
+
+#### Improved
+
+- Item stats, sources, quality and levels are WoW: Forever's own. Classic items that are not in the game, or that nothing gives yet, are no longer suggested.
+- World events show what is on now, what comes next and what each event gives, by the game's own calendar.
+- Item sets and tokens are easier to browse, by class and by kind, with every piece, its source and the set bonuses.
+- Reputation shows what each faction sells at every standing, how much you still need and what is open to you now.
+- PvP rewards leave out what only the other side can buy, and can show only what beats your gear.
+- For You shows six upgrades for your level, one per slot, with the gain over what you wear.
+- The World tab opens a zone for your level when the zone you are in has no rares.
+- Attunements open on the first chain and name the next step, and chains for raids that are not out stay hidden until you begin them.
+- Next trips, Goals, Notes, Quests and Places in My Adventure have the same clear headings and rows as the other tabs.
+- The Database can show only what WoW: Forever added or changed.
+
 #### Fixed
 
-- The Legacy Planner reads your Legacy points on WoW: Forever 1.60.2.
+- Crafting lists the recipes of today's game. More than 150 were missing, recipes nobody can learn are gone, and healing potions are under First Aid.
+- 58 items have the names WoW: Forever gives them.
+- Quests have the titles, levels, objectives and numbers of WoW: Forever, and creatures its names and levels.
+- Dungeon levels match the game's own group finder.
+- With Large text, the lines in Reputation and in the Attunements flowchart no longer cover each other.
 
 ### Leveling and quests
 
 #### Improved
 
-- The accept helper leaves escort quests and quests that start a fight at once to you. The turn-in helper stops at quests that pick a profession specialization.
+- The quest window tells when a quest opens several new ones, and names them.
+- Training shows the prices the trainers ask today for every class, and the nearest class trainer counts the trainers of the new towns.
+- Eldostar has the community guides of December 21, with the Feast of Winter Veil, the corrected Riverglades, Searing Gorge and Eastern Plaguelands routes, and steps that follow a buff or a part of a quest's count.
+- Zone Info lists the dungeon and raid levels of the game's own group finder, and the right herbs, ore and fishing skill for every zone.
+
+#### Fixed
+
+- The fishing helper knows every lure of WoW: Forever.
 
 ### Map and minimap
 
-#### Improved
+#### New
 
-- Battleground timers use Alterac Valley's own assault time and the scoring speed of Darkspear Islands.
-- A fishing pool the game names in its loot is remembered without pointing at it first.
-
-#### Fixed
-
-- The minimap has no gap in its edge for a button EldoUI moved or hid on WoW: Forever 1.60.2.
-- The flight map window has EldoUI's look on WoW: Forever 1.60.2, and gets the game's own look back when you turn the skin off.
-
-### Notifications
-
-#### Fixed
-
-- Hardcore death alerts read the new announcements of WoW: Forever 1.60.2 and show the class of the fallen character.
-- Turning the error message filter off brings back exactly the messages the game shows on WoW: Forever 1.60.2.
+- City services know nearly 200 trainers, vendors, bankers, innkeepers and quartermasters that only WoW: Forever has, on the map and in the nearest list.
+- Release your spirit at a graveyard no list has and City services remember it, so the graveyards of the new zones show too.
+- Transport Maps count down to every boat, zeppelin and skyboat, the Menethil round trip and the ships of Stormwind Harbor, Powderfuse Port and Zephras Isle among them.
 
 ### General
 
 #### New
 
-- EldoUI is ready for WoW: Forever 1.60.2 and works on 1.60.1 as before.
-
-#### Improved
-
-- The aura engine is updated to 1.4.78. Its options open on the first click after login with the aura you clicked, displays no longer freeze when they fail to open, and aura updates are spread out when a fight starts or ends.
+- The trivia game asks about WoW: Forever's own zones, dungeons, raids and the Skyborne.
 
 #### Fixed
 
-- Small parts of the pet page, the auction window and the PvP button work with the windows of WoW: Forever 1.60.2.
+- The trivia game no longer marks answers right that WoW: Forever changed, such as the profession that makes healing potions.
 
 ### Classes
 
-#### New
+#### Fixed
 
-- **Paladin:** The class layouts have a Holy layout for dealing damage, next to the one for healing.
-
-#### Improved
-
-- **Paladin:** The Retribution layout shows the Seals you have stored for your next Judgement, with their stacks.
+- **Paladin:** Training lists riding as free, since the quests for your class mounts teach it.
+- **Rogue:** The poison reminder and the Reminders list know Deadly Poison V.
+- **Warlock:** Training lists riding as free, since the quests for your class mounts teach it.
