@@ -8,7 +8,7 @@ Each character has a journal of its own:
 
 - **Moments**: levels, places, dungeons, bosses, deaths, quests, finds, spells, professions, reputation, mounts, pets and flights, each with when and where.
 - **Quests**: every quest you handed in, with where, when, who gave it and who came along, and quests that left your log without a hand-in.
-- **Dungeons**: all nine WoW: Forever dungeons have their own page with their level range and zone; a boss joins the page the first time you defeat it, with the items you saw it drop.
+- **Dungeons**: what your characters saw each boss drop, shown beside the known loot on the dungeon's page.
 - **Runs**: every dungeon and raid run, with who was in it (name, class, level, role and guild as the game showed them) and the loot rolls that ended while you were inside.
 - **Companions**: the people you traveled with, and your notes on them.
 - **Your own words**: goals, notes, reminders and notes on keepsakes.

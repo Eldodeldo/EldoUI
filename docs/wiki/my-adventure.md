@@ -1,6 +1,6 @@
 # My Adventure
 
-This page explains the journal and its pages. For step-by-step leveling routes, see [Eldostar](eldostar.md).
+This page explains the journal and its pages. For the other tabs of the same window, such as Dungeons and Best in Slot, see [Loot Guide](loot-guide.md). For step-by-step leveling routes, see [Eldostar](eldostar.md).
 
 My Adventure is your character's journal. It is the first tab of the Journal window (the Loot Guide's window, `/lg`), called **My Adventure**, and it writes itself as you play: levels, places, dungeons, quests, finds, the people you traveled with, and your own goals and notes. It tells it back as a diary, a book from level 1 to 60, keepsake cards, and tips for where to go next.
 
@@ -9,7 +9,6 @@ My Adventure is your character's journal. It is the first tab of the Journal win
 - It stays off while Forever Journal is loaded, so two journals never write the same thing. Its import still works then (see [Moving from Forever Journal](#moving-from-forever-journal)).
 
 The journal only writes down what the game shows you. It never reads the combat log, never guesses kills or hidden numbers, and never does anything for you: every button opens a page, the map, or a waypoint.
-
 
 Open **Dungeons** to browse by level or search by dungeon, zone or boss. An instance row shows your quest progress when it is available. Use its quest or map icon to go straight to that view.
 

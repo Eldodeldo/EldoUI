@@ -2,7 +2,7 @@
 
 [My Adventure](my-adventure.md) suggests quests and dungeons that fit your level ("Next trips", the quest pages, "Where next" on Today). Those suggestions come from three layers:
 
-1. **The quest data**: Classic values from the EldoUI_LootData folder.
+1. **The quest data**: the quests in the EldoUI_LootData folder, with the titles, levels and objectives of WoW: Forever.
 2. **The Forever overlay**: what is new or different in WoW: Forever, shipped with EldoUI and updated with each release.
 3. **What you saw**: the quests, dungeons, and zone levels the game showed you that the data does not know yet. It stays on your PC.
 

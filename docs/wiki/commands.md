@@ -77,6 +77,14 @@ Commands that belong to one module.
 | `/eui macros` | Macro Editor | Open the EldoUI macro editor |
 | `/eui go [text]` | Finder | Open the Finder search box: panels, settings, mounts, toys, items, macros and places |
 | `/lg [text]`, `/eui guide`, `/eui lootguide` | Loot Guide | Open or close the Loot Guide |
+| `/eui bis [pre\|raid\|1\|2\|wish\|export]` | Loot Guide | Best in Slot: the set before the raids, the raid set, a plan of your own, your wishlist, or an export string |
+| `/eui crafting [profession]` | Loot Guide | Every recipe of a profession, with reagents and where to learn it |
+| `/eui reputation [faction]` | Loot Guide | What each faction sells or gives at every standing |
+| `/eui pvp [av\|wsg\|ab\|sets\|armor\|weapons\|mounts\|insignia]` | Loot Guide | PvP rewards and the planner |
+| `/eui sets [name]` | Loot Guide | Item sets and raid tokens |
+| `/eui collections [mounts\|pets\|tabards\|legendary\|epics]` | Loot Guide | Mounts, companions, tabards, legendary items and world epics |
+| `/eui events [name]` | Loot Guide | World events and what they give |
+| `/eui zones [zone]` | Zone Quests | Every zone's quests, done and left |
 | `/eui journey [section\|text]` | My Adventure | Open or close My Adventure, on a section or searched; also `data`, `report`, `check`, `census`, `export` and `import` ([all of them](my-adventure.md#commands)) |
 | `/eui jot [text]` | My Adventure | Write a quick journal note here and now |
 | `/eui adventure [on\|off\|toggle\|<section>]` | My Adventure | Switch My Adventure on or off, open its settings, or open a section |

@@ -18,6 +18,7 @@ This README and the [player guide](docs/wiki/getting-started.md) describe EldoUI
 - **Ready for your class.** Class layouts fill your cooldown rows and aura groups for each talent tree of all nine classes with one click, and can follow your talents. Reminders, click casting and the Class Bar know your class spells too.
 - **Auras.** Import the auras and packs players share as strings with `/eui wa`, see what is in them first, and move them with the rest of your UI. EldoUI works through your own aura addon while you keep one.
 - **[Eldostar](docs/wiki/eldostar.md) and [My Adventure](docs/wiki/my-adventure.md).** EldoUI's own guide window follows community guides, with step controls and a waypoint to the next goal. The Journal brings together your character's story, dungeon runs, quests, keepsakes and notes.
+- **[Loot Guide](docs/wiki/loot-guide.md).** A best-in-slot set with enchants for every specialization, before and in the raids, where to get each piece, quest chains you can page through, and WoW: Forever's own dungeon and raid loot.
 - **Flight Games.** 52 small games for the time on a flight path, alone or with up to ten players who have EldoUI.
 - **Profiles and sharing.** Account and character profiles, profiles per talent group, and share strings for a whole setup or a single module. Imports EllesmereUI, ElvUI, and Edit Mode strings.
 - **Saved data and backups.** Settings and journals live separately from the addon files. `/eui data` lists copies kept before saved-data updates and lets you restore them; the journal also has backup and export controls.
@@ -105,6 +106,7 @@ The Journal can also make a copyable list of quest giver locations you found. It
 - [Modules](docs/wiki/modules.md)
 - [Layouts and presets](docs/wiki/layouts.md)
 - [Eldostar](docs/wiki/eldostar.md)
+- [Loot Guide](docs/wiki/loot-guide.md)
 - [My Adventure](docs/wiki/my-adventure.md)
 - [Commands](docs/wiki/commands.md)
 - [FAQ](docs/wiki/faq.md)
@@ -129,7 +131,7 @@ Plugins add their own modules to EldoUI through the global `EldoUI` and get a se
 
 EldoUI is written from scratch for WoW: Forever, and it builds on the work of the WoW addon community:
 
-- **Builds on** the embedded libraries LibStub, CallbackHandler-1.0, and LibActionButton-1.0; open-source code from What's Training?, Molinari, and Forever Journal; loot data from CMaNGOS classic-db; guides from the Polestar community guide project; and open fonts, sounds and emoji.
+- **Builds on** the embedded libraries LibStub, CallbackHandler-1.0, and LibActionButton-1.0; open-source code from What's Training?, Molinari, and Forever Journal; loot data from CMaNGOS classic-db and wowsims/forever; guides from the Polestar community guide project; and open fonts, sounds and emoji.
 - **Inspired by** addons players already love, such as ElvUI, EllesmereUI, Plater, Details!, and Leatrix Plus, and by public community layout presets: seven of the eleven built-in layouts take their general idea from one.
 
 Thank you to all of their authors. The full list, with every license, is in [Credits and third-party notices](THIRD_PARTY_NOTICES.md) and the [media credits](LICENSES/Media.md).

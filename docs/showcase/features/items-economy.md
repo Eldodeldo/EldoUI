@@ -20,13 +20,23 @@ Alt-click an item in your bags to disenchant it, or Alt-click a lockbox to pick 
 
 ## Loot Guide
 
-Open `/lg` and choose **Journal** to browse dungeons and raids. Search by name, zone or boss, or narrow the list to your level. Each of the nine new WoW: Forever dungeons has its own page with its known bosses, zone and level range. Open the quest list to see your progress, the map for available floors, or **Access** for known entry requirements and saved lockouts. **My characters** in Access uses the group and scope selected in Alts.
+Open `/lg` to see what to wear, where to get it and which quest comes next. The [Loot Guide page](../../wiki/loot-guide.md) of the wiki explains every tab.
+
+**Best in Slot** has a level 60 set for every specialization, one for before the raids and one for the raids. Each row names the item, where it comes from, the enchant for the slot and what you have of it. List the set by slot, or by place to see where most of it still waits for you. Specializations with more than one way to play have a set for each. **Best for me now** picks the best gear for your level instead, and two plans are yours to fill.
+
+**Dungeons** lists every dungeon and raid with its bosses in order and the loot of each. Search by name, zone or boss, or narrow the list to your level. The nine new WoW: Forever dungeons, Hyjal Summit and The Barrow Deeps have their own bosses, loot, zone and level range. Open the quest list to see your progress, the map for available floors, or **Access** for known entry requirements and saved lockouts. **My characters** in Access uses the group and scope selected in Alts.
 
 Hyjal Summit, The Barrow Deeps and Onyxia's Lair are listed with the place of their entrance. **Entrance** puts a pin there and turns on the waypoint arrow.
 
+A quest's details start with its chain: which part you are on, the quest before, every quest it opens, and a button to your own step.
+
 In **Catalog > Crafting**, open a profession to see recipes, known reagents and where to learn a recipe when that information is available. Choose **Camp recipes** in the kind filter to find Camp crafts for that profession. A camp blueprint you do not know yet shows which boss drops it and in which dungeon, here and in its tooltip.
 
-The Loot Guide also has best-in-slot sets, a wishlist, item pages and loot lines in item tooltips. Best in Slot opens on the talent tree you have the most points in, and the item scores in tooltips follow the same tree. The optional EldoUI_LootData folder adds Classic drop tables, chances, creatures and quests from CMaNGOS classic-db. WoW: Forever drops can differ. With Drop chances set to Seen or Both, item tooltips show the WoW: Forever boss you saw drop an item and the recorded drop count across your characters.
+The rest of the **Catalog** covers reputations, PvP rewards, item sets and raid tokens, every mount, companion and tabard, the world events of the game's calendar, and zone quests.
+
+The Loot Guide also has a wishlist, item pages and loot lines in item tooltips. The tooltip names the gear sets that use an item and says when an item is new in WoW: Forever or what the game changed on it. Your specialization is the talent tree you have the most points in, and the item scores follow the same tree.
+
+The EldoUI_LootData folder holds the data. Items, bosses, loot, enchants and gear sets are WoW: Forever's own. Quests, creatures and most drop chances come from CMaNGOS classic-db, so a chance can differ in the game. With Drop chances set to Seen or Both, item tooltips show the WoW: Forever boss you saw drop an item and the recorded drop count across your characters.
 
 Start a **rare drop hunt** for any item from its menu or its page. It counts your attempts from every source that can give the item, shows how many players would have it by now, and closes with the count when it drops.
 
@@ -36,7 +46,7 @@ Your character's journal, as the first tab of the Journal window (`/eui journey`
 
 ## Upgrades
 
-Upgrade arrows from a stat-weight scale in tooltips, bags, merchants, loot rolls and quest rewards. Gems and enchants count, and Pawn scales can be imported and exported.
+Upgrade arrows from a stat-weight scale in tooltips, bags, merchants, loot rolls and quest rewards. Gems and enchants count, and Pawn scales can be imported and exported. The scales use WoW: Forever's own stat values for most specializations.
 
 ## Auction House
 

@@ -63,7 +63,7 @@ The loot window, group roll bars, loot history and loot toasts in the EldoUI loo
 
 ## Character Panel
 
-The character window, its slots and side panels in the EldoUI look, with item level, a classic or modern stats layout and stat sections you can fold. Gear set buttons equip a set on a click.
+The character window, its slots and side panels in the EldoUI look, with item level, a classic or modern stats layout and stat sections you can fold. Gear set buttons equip a set on a click. A slot without an enchant is marked, the neck and what you hold in your off hand included, and at level 60 its tooltip names the best enchant for your specialization.
 
 ## Friends and Social
 
@@ -73,7 +73,7 @@ On the game's Group Finder **Browse** page, use the EldoUI filter bar to narrow 
 
 ## NPC Windows
 
-Quest, gossip and other NPC dialogs, the pet stable and the barber shop in the EldoUI look.
+Quest, gossip and other NPC dialogs, the pet stable and the barber shop in the EldoUI look. The quest window says which part of a chain a quest is. Hover the line for the whole chain and the quests that open next.
 
 ## Window Skins
 

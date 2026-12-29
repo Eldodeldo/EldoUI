@@ -7,6 +7,7 @@
   - [Using EldoUI with other addons](other-addons.md)
 - [Layouts and presets](layouts.md)
 - [Eldostar](eldostar.md)
+- [Loot Guide](loot-guide.md)
 - [My Adventure](my-adventure.md)
   - [Journal](journal.md)
   - [My Adventure API](my-adventure-api.md)

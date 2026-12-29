@@ -82,6 +82,7 @@ In **Profiles**, the usage line lists the characters on the selected profile, an
 - `/eui help` lists every command. See [Commands](commands.md).
 - `/eui whatsnew` shows what changed in the installed version.
 - [Eldostar](eldostar.md) follows community guides; `/eui eldostar guides` opens the guide list in the Journal. [My Adventure](my-adventure.md) explains the journal, its pages and backups.
+- [Loot Guide](loot-guide.md) explains Best in Slot, quest chains, the Catalog and where the data comes from.
 - Tour helps explain something new once, the first time you meet it. General > **Tour helps** turns them all off, **Show tour helps again** brings them back, and `/eui tour` lists them and shows one again.
 
 ## Language
