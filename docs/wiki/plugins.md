@@ -5,7 +5,7 @@ A plugin is a separate addon that adds its own module to EldoUI. It gets a setti
 The smallest plugin is a `.toc` that depends on EldoUI:
 
 ```
-## Interface: 16001
+## Interface: 16001, 16002
 ## Title: My Bars
 ## Dependencies: EldoUI
 ```

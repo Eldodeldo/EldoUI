@@ -33,7 +33,7 @@ rules as EldoUI itself (the design rules are in `DESIGN.md` in the repository):
 `Interface/AddOns/MyBars/MyBars.toc`:
 
 ```
-## Interface: 16001
+## Interface: 16001, 16002
 ## Title: My Bars
 ## Notes: Two extra bars for EldoUI.
 ## Author: You

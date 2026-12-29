@@ -83,7 +83,7 @@ The [command reference](docs/wiki/commands.md) lists all of them.
 
 ## Compatibility
 
-- **Game:** WoW: Forever (Interface 16001). EldoUI does not run on Classic Era or Retail.
+- **Game:** WoW: Forever (Interface 16001 and 16002). EldoUI does not run on Classic Era or Retail.
 - **Languages:** EldoUI's own texts are in English (US) and Danish: pick Dansk under General > EldoUI language and reload. The Loot Guide is also translated into German, French, Spanish, Brazilian Portuguese, Russian, Korean, and Chinese.
 - **Other addons:** EldoUI works next to Details!, BigWigs, Deadly Boss Mods, Questie, RestedXP, Guidelime, HandyNotes, and Masque. For recognized addons, it offers ownership choices for supported jobs such as bags, bars, frames and chat: a whole module (Bags while Bagnon is loaded) or only the parts both do (selling gray items with Leatrix Plus). You pick who handles each job on the Other addons page, with `/eui addons`, or in the setup. See [Using EldoUI with other addons](docs/wiki/other-addons.md).
 

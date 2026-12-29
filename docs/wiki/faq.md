@@ -6,7 +6,7 @@ Yes. EldoUI is designed and written with AI assistance for WoW: Forever. It foll
 
 ## Does EldoUI work on Classic Era or Retail?
 
-No. EldoUI is made for WoW: Forever (Interface 16001) and uses its API. It does not load on other game versions.
+No. EldoUI is made for WoW: Forever (Interface 16001 and 16002) and uses its API. It does not load on other game versions.
 
 ## Is EldoUI allowed under Blizzard's addon rules?
 
