@@ -1,6 +1,6 @@
 # Getting started
 
-> Release notes for EldoUI **0.8.1001**. See [Current release](current-release.md) for this version's changes.
+> Release notes for EldoUI **0.8.2000**. See [Current release](current-release.md) for this version's changes.
 
 This guide covers the setup and the first steps in the current version. Get published downloads from the [releases page](https://github.com/Eldodeldo/EldoUI/releases); [Current release](current-release.md) provides the release-note reference.
 
