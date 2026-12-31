@@ -12,6 +12,8 @@ Junk coins and dimmed icons in live bags follow Merchant's sell and keep rules w
 
 Ctrl+Alt+right-click an item in EldoUI's bags or bank to change its junk rule. A gray item switches Never sell, and other items switch Always sell. The modifier pair can be changed or disabled in Merchant settings. The coin, Junk category and tooltip update together.
 
+Middle-click an item to keep its place: after a sort it goes back to its slot. Middle-click again, or move the item yourself, to free it.
+
 The footer shows free general slots and warns as space runs low. Choose Used of total for the previous count format. Hover the count for each bag's capacity, or the count and gold for vendor values and saved usual auction prices grouped by item kind. Nearly full bags can mark their lowest-value eligible stack. The Loot window names the same stack after the game reports that an item does not fit. Both cues have their own switches.
 
 ## Bag Actions
@@ -57,6 +59,8 @@ The Upgrades tab lists the gear from your last full scan that is an upgrade for 
 Shopping also shows deals from searches and full scans you start. Set a target price on the watch list, open an exact result in Buy, and see a warning when your proposed sale is far below the usual price.
 
 Prices and posting history stay with their faction or neutral market. Saved prices are available once the game identifies the market.
+
+Give Post, Skip and Cancel a key of your own on the Quick Sell and Cancel Undercut tabs. One press posts or cancels one auction.
 
 Item tooltips show the last auction price and a usual price once your searches cover at least three days. An arrow marks three days of clearly higher or lower prices, and the tooltip says when a vendor pays more after the auction house takes its share. Hold Shift for the last seven daily lows. Quick Sell suggests the usual price if there are no current listings and you have no remembered price.
 

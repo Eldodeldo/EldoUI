@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "name": "EldoUI",
-  "summary": "An AI-made, deeply modular UI for WoW: Forever. Turn every module on or off, pick one of eleven layouts and your role, and move and style everything yourself.",
+  "summary": "An AI-made, deeply modular UI for WoW: Forever. Turn every module on or off, pick one of twelve layouts and your role, and move and style everything yourself.",
   "license": "Apache-2.0",
-  "licenseNotes": "The EldoUI_LootData folder is GPL-3.0-or-later (generated from CMaNGOS classic-db); the EldoUI_GuideData folder is GPL-3.0 (guides from Polestar); EldoUI_Emoji graphics are CC-BY 4.0 (Twemoji). See THIRD_PARTY_NOTICES.md.",
+  "licenseNotes": "The EldoUI_LootData folder is GPL-3.0-or-later (generated from CMaNGOS classic-db); the EldoUI_GuideData folder is GPL-3.0 (guides from Polestar); the EldoUI_MapData folder is GPL-3.0 (roads between zones from Polestar and Carbonite); EldoUI_Emoji graphics are CC-BY 4.0 (Twemoji). See THIRD_PARTY_NOTICES.md.",
   "categories": [
     "User Interface"
   ],
@@ -754,6 +754,13 @@
       "page": "features/quality-of-life.md#map-notes"
     },
     {
+      "module": "WorldSparkles",
+      "title": "World Sparkles",
+      "text": "Quest loot keeps the game's sparkle, and the herb or vein you come close to gets a light, rising sparks and its name.",
+      "wiki": "modules",
+      "page": "features/quality-of-life.md#world-sparkles"
+    },
+    {
       "module": "RareScanner",
       "title": "Rare Alerts",
       "text": "A card and one sound when a rare, a treasure or an event shows up on the minimap, a nameplate, your target or a yell; quiet zones, an optional Rare History window, a tooltip line and an Info Bar overview of this session.",
@@ -852,6 +859,13 @@
       "page": "features/group.md#ready-check-report"
     },
     {
+      "module": "RunAwards",
+      "title": "Run Awards",
+      "text": "After a dungeon, raid or battleground your group stands on a stage: one headline, four beside it, and an award for everyone with its number.",
+      "wiki": "modules",
+      "page": "features/group.md#run-awards"
+    },
+    {
       "module": "MobAbilities",
       "title": "Cast Tooltips and Mob Abilities",
       "text": "The spell tooltip on the target and focus cast bars, the abilities each mob cast in front of you, and reputation info on tokens.",
@@ -892,6 +906,13 @@
       "text": "Flight masters, boats, zeppelins, the tram and portals on the world map, with where each one goes, and the quickest way there from where you stand.",
       "wiki": "modules",
       "page": "features/quality-of-life.md#transport-maps"
+    },
+    {
+      "module": "LayerHop",
+      "title": "Layer Hop",
+      "text": "Swap to another layer of your zone with one click, and let your character invite others who ask for yours.",
+      "wiki": "modules",
+      "page": "features/quality-of-life.md#layer-hop"
     },
     {
       "module": "MageTravel",

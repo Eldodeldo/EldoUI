@@ -8,11 +8,11 @@ EldoUI separates **where** things sit from **how** they look:
 - **preset packs** combine a layout, skin, styles and other settings;
 - **movers** (`/eui move`) let you place the available frames yourself on top of all of it.
 
-The table below lists the eleven built-in layouts.
+The table below lists the twelve built-in layouts.
 
 ## Layout presets
 
-All eleven are built on EldoUI's own placement grid (zones, spacing and frame tracks on a canvas 1440 units tall). Pick one in the setup, on the Layouts page of `/eui`, on the Overview, or with `/eui layout <name>` (for example `/eui layout EldoZen1000`; `/eui layout` alone lists them). EldoUI Center is the default for new profiles.
+All twelve are built on EldoUI's own placement grid (zones, spacing and frame tracks on a canvas 1440 units tall). Pick one in the setup, on the Layouts page of `/eui`, on the Overview, or with `/eui layout <name>` (for example `/eui layout EldoZen1000`; `/eui layout` alone lists them). EldoUI Center is the default for new profiles.
 
 | Layout | Key | Skin it brings | Idea |
 |---|---|---|---|
@@ -27,6 +27,7 @@ All eleven are built on EldoUI's own placement grid (zones, spacing and frame tr
 | Open Center | `EldoHunter1000` | Forged Metal | An open center for every class: three bar blocks in a row, unit frames low and far apart. |
 | Nameplate Focus | `EldoPlates2000` | Forged Metal | Tank and DPS: your target's details on its nameplate, the player frame inside the center column. |
 | Twin Orbs | `EldoSanctum2000` | Infernal Stone | Your health and power as two liquid orbs at the ends of the action bars, with your target centered above the bars. |
+| Forever Game Art | `EldoForever1000` | Forever Game Art | The game's own look with every EldoUI feature: painted plates with round portraits on both sides of your character, gryphons or wyverns beside the action bars and a round minimap in its bronze ring. |
 
 Each layout also suggests a style for each part of the UI and its own accent color. Picking a layout gives the same result wherever you pick it (the Layouts page, `/eui layout`, the Overview, a pack or the setup): the layout's skin, Blizzard windows and suggested styles, nameplates included.
 
@@ -39,13 +40,13 @@ Each layout also suggests a style for each part of the UI and its own accent col
 
 ### One picker
 
-The Layouts page, the Overview and the move panel share the same eleven built-in choices. **My layouts** contains your imported layouts and saved copies of your own placements. The Overview and move mode show your layout, role, skin and Blizzard windows at a glance.
+The Layouts page, the Overview and the move panel share the same twelve built-in choices. **My layouts** contains your imported layouts and saved copies of your own placements. The Overview and move mode show your layout, role, skin and Blizzard windows at a glance.
 
 Version 0.7.1000 starts with a fresh EldoUI profile. Profiles and presets from earlier patches are not supported. Later updates keep your supported profile settings and dragged positions. Choosing a built-in preset applies its current placement; `/eui layout undo` restores the previous setup.
 
 ## Roles
 
-A role is not a layout. It is a small layer over any of the eleven layouts for the job you do in groups, picked in the setup or on the Role page in `/eui`. Boss frames, boss mod bars and your cast bar never move by role.
+A role is not a layout. It is a small layer over any of the twelve layouts for the job you do in groups, picked in the setup or on the Role page in `/eui`. Boss frames, boss mod bars and your cast bar never move by role.
 
 | Role | What it changes |
 |---|---|
@@ -64,6 +65,21 @@ Bars 1 and 2 always show. A layout may hide bar 3 and the bars after it, and the
 - **Hidden bars.** A bar the layout hides, or a bar from 3 up whose **Show on screen** switch you turn off on the Action Bars page, keeps every action and every key. It hides in combat and shows when you point at it out of combat: bar 3 as a small box next to your bags, bars 4 to 8 at the right edge of the screen. Turn off **Show on mouse over** to keep it out of sight altogether. The same rule, **Mouse over, out of combat**, can be picked for any bar.
 - `/eui keys hidden` shows how buttons out of sight are kept; their keys work either way.
 - **Tray behind bars 1 and 2**, on the Action Bars page, puts one panel of your skin behind both rows so they sit in a single tray. Twin Orbs turns it on.
+
+### Bars 4 to 6
+
+Three extra bars for what does not fit on bars 1 to 3. The setup's **Bars 4 to 6** step and the Action Bars page in `/eui` let you pick, for each bar:
+
+| | Choices |
+|---|---|
+| **Use** | Long cooldowns, Before a fight (buffs, poisons, conjured food and stones), Travel and professions, Pet care (Hunters and Warlocks), or My own buttons |
+| **Place** | Left or right of the main bars, the right edge of the screen, or out of sight |
+| **Shows** | Always, only in combat, only out of combat, or on mouse over out of combat |
+
+- **Ready-made sets** fill in all three bars in one click: Ready for every pull, Pet at hand, Calm screen, Travel at the edge, Two wings and Everything in view. **As the layout has it** changes nothing.
+- **Every layout has its own spots,** sized to match its bars. Your choice stays when you change layout, and the bars move to the new layout's spots. Pick a place another bar has, and the two swap.
+- **A bar you drag stays where you drag it** until you pick a new place for it, and a size you set yourself stays too.
+- **Put spells I know on their empty buttons** is off until you tick it. It fills each bar for its use out of combat, adds spells you learn later, and never touches a button you filled. `/eui fillbars undo` takes the last fill off.
 
 ### Key sets
 
@@ -89,8 +105,8 @@ A key set puts keys on bars 1 to 3 in one go. Pick one in the setup's **Keys and
 Every spell of every class and role has one fixed button: the spells you press in a fight sit on the easy keys of bars 1 and 2, and bar 3 holds what you use between pulls. Nothing is ever cast for you, your own buttons and macros stay yours, and every change below happens out of combat and comes with an Undo.
 
 - **New spells.** A spell you learn has its own button on bars 1 to 3, the same on every character of your class. EldoUI asks to put it there (**Ask me**), does it for you (**Automatic**), or leaves it (**Off**). `/eui spells` opens the keys and spells preview, and `/eui spells undo` takes the last new spells off again.
-- **Spell ranks.** After you learn a rank, EldoUI offers to move your buttons to it, and nothing changes until you apply. **Upgrade spell ranks automatically**, an option you turn on yourself, moves bars 1 to 3 and the gamepad bars for you instead. Macros, spells on your keep list and buttons kept at a low rank never change. `/eui ranks` and `/eui rankcheck` list the lower ranks, and a macro that names a lower rank is marked in the macro editor with a one-click update.
-- **Fill bars 4 and 5**, an option you turn on yourself, puts your out-of-combat class spells, such as teleports, tracking, poisons and pet care, on the empty buttons of bars 4 and 5. `/eui fillbars undo` takes the last fill off.
+- **Spell ranks.** After you learn a rank, EldoUI offers to move your buttons to it, and nothing changes until you apply. **Upgrade spell ranks automatically**, an option you turn on yourself, moves bars 1 to 3 and the gamepad bars for you instead. Macros, spells on your keep list and buttons kept at a low rank never change. `/eui ranks` and `/eui rankcheck` list the lower ranks, and the macro editor marks a macro that names a lower rank: the game casts your highest rank from macro text, so a lower rank needs a button of its own.
+- **Fill bars 4 and 5**, an option you turn on yourself, puts your out-of-combat class spells, such as teleports, tracking, poisons and pet care, on the empty buttons of bars 4 and 5. A bar with a [use](#bars-4-to-6) is left to that use. `/eui fillbars undo` takes the last fill off.
 - **Talent spells.** After a talent reset, a talent spell you learn again goes back to the button you had it on, following your choice for new spells, on empty buttons only and with an Undo.
 - **A new role.** After a role change, EldoUI offers to put the class spells of the new role on your bars: on empty buttons and on buttons where it placed a spell of your old role.
 - **Hidden keys in the Cooldown Manager.** Its **Key text** shows the key of a spell on a button you can't see, such as on a hidden or shortened bar. It can also show the key on every icon, or on none.
@@ -131,7 +147,7 @@ When you play with a controller, the **Gamepad Mode UI** section on the Layouts 
 
 ## Skins
 
-The fourteen skins frame EldoUI panels and windows, and Blizzard's windows when EldoUI may skin them. Pick one on the Appearance page, in the setup's Styles step, or let the layout bring its own.
+The fifteen skins frame EldoUI panels and windows, and Blizzard's windows when EldoUI may skin them. Pick one on the Appearance page, in the setup's Styles step, or let the layout bring its own.
 
 | Skin | Look |
 |---|---|
@@ -141,6 +157,7 @@ The fourteen skins frame EldoUI panels and windows, and Blizzard's windows when 
 | Classic | Stone background with a gold-tinted border. |
 | WoW Forever | Warm dark panels in the bronze frame line of the WoW: Forever action bars and micro menu, drawn from the game's own art. |
 | Vanilla Original | The game's own original frames: the classic player and target frames with the elite dragon, the gryphon-capped action bar and the round minimap border. Windows get carved gray stone with a warm brass double line. |
+| Forever Game Art | WoW: Forever's own frame art on EldoUI: bronze plates and rings on unit frames, the game's slots and gryphons or wyverns on the action bars, and its frames round icons and bars. |
 | Vanilla Refined | The classic look tidied up: satin graphite, a fine bronze double edge and softened corners, with thin portrait rings. |
 | Warcraft Parchment | Dark oak panels in a leather binding with paper trims and stitched seams. |
 | Forged Metal | Hammered iron with clipped steel rims, riveted corner plates and octagon portrait frames. |
@@ -150,14 +167,16 @@ The fourteen skins frame EldoUI panels and windows, and Blizzard's windows when 
 | Infernal Stone | Charred basalt with rusted iron and blood-red gems; its clawed ring holds the liquid orbs of the Orbs unit frames. |
 | High contrast | Black panels with bright 2-pixel borders and no transparency, for low vision (also on the Accessibility page). |
 
+EldoUI's own windows wear the game's own art with every skin except High contrast: a bronze frame around leather, the game's tabs, buttons and sliders, and painted icons. **Appearance > Windows > The game's own art** decides: Always on, Follow skin (only with the skin WoW Forever) or Always off for the skin's plain windows. Bars, frames and nameplates keep the look of your skin.
+
 Switching skins, profiles or themes shows the new look right away, without a reload.
 
 ## Style presets
 
 Most modules have style presets: one click sets a module's presentation, including sizes, fonts, textures, colors and sometimes visibility. Layout-managed neighbors can adjust to a changed size; your dragged positions remain yours. For example:
 
-- **Unit Frames**: Clean bars, Portraits, Minimal, Healer wide, Blizzard-like, Classic frames, Boxed and Orbs. Classic frames gives the player, target, target of target and pet frames the shape of the original frames, with a round portrait.
-- **Party and Raid**: Vertical list, Healer grid, Wide bars, Blizzard-like, Minimal, Boxed and Raid leader.
+- **Unit Frames**: Clean bars, Portraits, Minimal, Healer wide, Blizzard-like, Classic frames, Forever frames, Boxed and Orbs. Classic frames gives the player, target, target of target and pet frames the shape of the original frames, with a round portrait. Forever frames does the same with the frames of WoW: Forever.
+- **Party and Raid**: Vertical list, Healer grid, Wide bars, Blizzard-like, Minimal, Boxed, Forever frames and Raid leader.
 - **Action Bars**: Standard, Clean, Macro names, Compact and Large.
 - **Nameplates**: EldoUI, Frontline, Twilight slim, Whisper, Beacon, Old road, Bastion and Headline.
 - **Minimap**: Square, Large, Minimal, Clock only, Framed, Round and Button rail.

@@ -1,6 +1,6 @@
 # Modules
 
-Everything in EldoUI is a module you can switch on and off: 101 modules in all, listed below by area. Each one has its own page in the config window (`/eui`, then its name in the sidebar).
+Everything in EldoUI is a module you can switch on and off: 104 modules in all, listed below by area. Each one has its own page in the config window (`/eui`, then its name in the sidebar).
 
 - `/eui modules` lists every module and whether it is on.
 - `/eui <name> on`, `off` or `toggle` switches one. The name is the word in the table below, the module's name as the config window shows it (`/eui party and raid off`) or a unique start of it (`/eui na off` switches Nameplates off), ignoring case and spaces. `/eui <name>` alone opens its settings.
@@ -68,6 +68,7 @@ Each module name links to its section in the showcase.
 | [Dungeon Routes](../showcase/features/group.md#dungeon-routes) | Packs, patrols and bosses of the Classic dungeons on a map, with numbered pull routes you can edit, draw on, share and send to your group; the dungeon floor on the world map inside a dungeon, and an optional route card. | `dungeonroutes` | On |
 | [Raid Loot](../showcase/features/group.md#raid-loot) | softres.it and That's My BiS imports on tooltips and loot rolls, and a GDKP ledger with sales, cuts and payouts. | `raidloot` | On |
 | [Ready Check Report](../showcase/features/group.md#ready-check-report) | On a ready check, one panel lists each member's missing buffs, flask or elixir, food, selected protection potions, shared resistance and durability, with one-click Post to group. | `readyreport` | On |
+| [Run Awards](../showcase/features/group.md#run-awards) | After a dungeon, raid or battleground, a stage with the group in 3D: one headline, four beside it, and an award for everyone with the numbers behind it. | `awards` | On |
 | [Party Quests](../showcase/features/group.md#party-quests) | In a group, compare your quests with your party (Shared, Only mine, Only theirs), with one-click Share and Ask and progress sync with members who run EldoUI (addon messages only, never chat). | `partyquests` | On |
 | [Blessing Plan](../showcase/features/group.md#blessing-plan) | Plan which blessing each paladin keeps up on each class, and which raid groups priests, mages and druids buff, then send the plan to the group or post it in chat with one click. | `blessingplan` | On |
 
@@ -123,6 +124,7 @@ Each module name links to its section in the showcase.
 | [Camp Helper](../showcase/features/quality-of-life.md#camp-helper) | Campfire and feature tooltips, class-buff clashes, a camp panel with buff timers and a warning before Camp Benefits ends. | `camp` | On |
 | [Quest Marks](../showcase/features/quality-of-life.md#quest-marks) | Tags and tints quests that are new in WoW: Forever in the quest window, quest log and quest giver lists. | `questmarks` | On |
 | [Gathering](../showcase/features/quality-of-life.md#gathering) | Remembers your herb, ore and treasure finds, shows them on the world map and minimap, and plans a route through them. | `gathering` | On |
+| [World Sparkles](../showcase/features/quality-of-life.md#world-sparkles) | Keeps the game's sparkle on quest loot, and gives the herb or vein you come close to a light, rising sparks and its name; gray when your skill is too low. | `worldsparkles` | On |
 | [Map Notes](../showcase/features/quality-of-life.md#map-notes) | Rares and your own notes on the world map and minimap, and one button on the map that shows or hides every EldoUI pin (and HandyNotes). | `mapnotes` | On |
 | [Rare Alerts](../showcase/features/quality-of-life.md#rare-alerts) | A card and one sound when a rare, a treasure or an event shows up on the minimap, a nameplate, your target or in a yell; quiet zones, an optional Rare History window, a tooltip line and a "Rares" data text. | `rarescanner` | On |
 | [Zone Info](../showcase/features/quality-of-life.md#zone-info) | World map zone tooltip with levels, gathering, dungeons, territory, flight master discovery and logged catches. On a zone map, hover the EldoUI coordinate line to open it. Maps Improve and its coordinates must be on for this. Hold Shift for more detail. Older fishing records appear as account catches. | `zoneinfo` | On |
@@ -136,7 +138,8 @@ Each module name links to its section in the showcase.
 | [Hardcore](../showcase/features/quality-of-life.md#hardcore) | For Hardcore characters: a death log, death alerts, a Tell the guild card, PvP-flag warnings and Self-Found reminders. | `hardcore` | On |
 | [Split Timer](../showcase/features/quality-of-life.md#split-timer) | A leveling timer that races your own best, with a card at each level-up and a Splits tab in the Characters window. | `splittimer` | On |
 | [Flight Games](../showcase/features/quality-of-life.md#flight-games) | 52 games for the time on a flight path: a small Games box shows while you fly, and a click opens arcade games, puzzles, cards, dice and board games against the other faction, and word and WoW quizzes. All of them can be played with others who have EldoUI. A game you leave waits for the next flight. | `flightgames` | On |
-| [Transport Maps](../showcase/features/quality-of-life.md#transport-maps) | Flight masters, boats, zeppelins, the tram and portals on the world map, with where each one goes, and the quickest way there from where you stand. | `transport` | On |
+| [Transport Maps](../showcase/features/quality-of-life.md#transport-maps) | Flight masters, boats, zeppelins, the tram, portals and the roads between zones on the world map, with where each one goes, and the quickest way there from where you stand. | `transport` | On |
+| [Layer Hop](../showcase/features/quality-of-life.md#layer-hop) | Swap to another layer of your zone with one click, and let your character invite others who ask for yours. Works with everybody who uses a layer addon that shares its messages. | `layer` | Off |
 | [Mage Travel](../showcase/features/quality-of-life.md#mage-travel) | For mages: one button that lists the teleports and portals you know with your rune counts; click a row to cast it. | `magetravel` | Off |
 | [NPC Dialog](../showcase/features/quality-of-life.md#npc-dialog) | An optional dialog view for quest and gossip NPCs with big text, numbered choices, Space to go on and Esc to leave. | `dialogue` | Off |
 

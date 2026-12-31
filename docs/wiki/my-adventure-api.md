@@ -52,7 +52,7 @@ A:RegisterSection("myfishing", {
 - **Open it**: `A:OpenSection(key[, arg])`, or `LG:Open("adventure", key)`, `LG:Open("adventure", { section = key, arg = x })`, an address (below), or any other text, which searches the Journey.
 - Another module's own hub uses the same registry: `LG:RegisterHubSection(hub, key, def)`, `LG:UnregisterHubSection(hub, key)`, `LG:OpenHubSection(hub, key, arg)`, `LG:HubContent(hub)`. `A:RegisterSection(key, def)` is `LG:RegisterHubSection("adventure", key, def)`.
 
-Check a section of your own under all six style presets and the eleven built-in layouts: no Lua error, and nothing drawn outside the window.
+Check a section of your own under all six style presets and the twelve built-in layouts: no Lua error, and nothing drawn outside the window.
 
 ## Search: `LG:RegisterSearchProvider`
 

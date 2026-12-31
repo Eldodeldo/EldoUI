@@ -10,10 +10,12 @@ EldoUI is an AI-made, deeply modular UI for **WoW: Forever** (the game folder `_
 
 1. Download `EldoUI-<version>.zip` from the [GitHub releases](https://github.com/Eldodeldo/EldoUI/releases).
 2. Close the game.
-3. Unzip it into `World of Warcraft\_forever_\Interface\AddOns`. You get ten folders, and all ten must sit directly in `AddOns`:
+3. Unzip it into `World of Warcraft\_forever_\Interface\AddOns`. You get twelve folders, and all twelve must sit directly in `AddOns`:
    - `EldoUI`, the addon itself;
    - `EldoUI_LootData`, the data for the Loot Guide (loaded only when the Loot Guide needs it);
    - `EldoUI_GuideData`, the guides for the guide window (loaded only when the guide window needs them);
+   - `EldoUI_MapData`, the roads between zones for Transport Maps (loaded only when a zone map shows them);
+   - `EldoUI_Games`, the games of Flight Games (loaded only when you open them);
    - `EldoUI_LootSim`, the Loot Guide's gear simulator (loaded only when you press a sim button);
    - `EldoUI_Emoji`, the pictures for chat emoji (loaded only when chat emoji are on);
    - `EldoUI_Locale_daDK`, EldoUI's texts in Danish (loaded only when you pick Dansk as EldoUI's language);
@@ -21,9 +23,9 @@ EldoUI is an AI-made, deeply modular UI for **WoW: Forever** (the game folder `_
    - `EldoUI_AuraUpdates`, the aura updates EldoUI Updater finds for you.
 4. Start the game. On the character screen, open **AddOns** and make sure **EldoUI** is ticked.
 
-If you unzip into a folder of its own by mistake (`AddOns\EldoUI-<version>\EldoUI\...`), the game does not see EldoUI. Move the ten folders up into `AddOns`.
+If you unzip into a folder of its own by mistake (`AddOns\EldoUI-<version>\EldoUI\...`), the game does not see EldoUI. Move the twelve folders up into `AddOns`.
 
-Your first login starts a fresh EldoUI profile, and the setup below lets you choose one of the eleven built-in layouts. Updates keep your profile, back to 0.7.1000; see [Updating](updating.md) for older versions.
+Your first login starts a fresh EldoUI profile, and the setup below lets you choose one of the twelve built-in layouts. Updates keep your profile, back to 0.7.1000; see [Updating](updating.md) for older versions.
 
 ## The setup
 
@@ -41,8 +43,9 @@ Then go two ways:
 | Step | What you pick |
 |---|---|
 | **UI scale** | How big the whole UI is. EldoUI is made for 1440p, and Auto (recommended) scales from that reference. Every other value is marked as supported or not recommended. |
-| **Layout** | One of the eleven layouts (see [Layouts and presets](layouts.md)). Click one to preview it. |
+| **Layout** | One of the twelve layouts (see [Layouts and presets](layouts.md)). Click one to preview it. |
 | **Styles** | The skin for every window and panel, and one look per part of the UI. Choices depend on the layout and available space; check the preview before applying. |
+| **Bars 4 to 6** | What the three extra action bars are for, where they stand and when they show: a ready-made set, your own mix, or as the layout has them (see [Bars 4 to 6](layouts.md#bars-4-to-6)). |
 | **Accessibility** | High contrast, large text, an easy-to-read font and color-blind safe colors. Nothing is ticked unless you tick it, and General > Accessibility in `/eui` turns it off again, adds sound cues and can read EldoUI's own alerts aloud with the game's text-to-speech voice. |
 | **Role** | Melee, Ranged, Healer or Tank: a small layer over your layout for the job you do in groups (see [Roles](layouts.md#roles)). Healers can also tick click-casting suggestions; nothing is bound unless you tick it. |
 | **Addons you already use** | Shown only when EldoUI finds an addon that does the same job as part of EldoUI: keep that addon or let EldoUI do it (see [Using EldoUI with other addons](other-addons.md)). |

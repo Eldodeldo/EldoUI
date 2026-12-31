@@ -13,6 +13,7 @@ Every command starts with `/eui` (or `/eldoui`). Names ignore case, and a unique
 | `/eui addons` | Which other addons do an EldoUI job, and who handles each job. `/eui addons use <addon>` lets EldoUI do that addon's jobs, `/eui addons keep <addon>` leaves them to the addon, `/eui addons page` opens the Other addons page, and `/eui addons fit [on\|off] [addon]` lists or switches the layout spots for other addons |
 | `/eui <module> on`, `off`, `toggle` | Switch a module; `/eui <module>` alone opens its settings. `/eui enable <module>` and `/eui disable <module>` do the same |
 | `/eui whatsnew` | What changed in this version |
+| `/eui welcome` | The welcome screen of the last big update: highlights with pictures and every change by category. With a version, such as `/eui welcome 0.8.0000`, the one of an earlier big update |
 | `/eui thanks` | The Thanks page: the people who helped build EldoUI and the people who stand behind it |
 | `/eui version` | The EldoUI version |
 | `/eui tour [name\|reset]` | List the tour helps, show one again by its name, or show them all again |
@@ -128,6 +129,8 @@ Commands that belong to one module.
 | `/eui timeline [test dungeon\|raid\|pull\|stop]` | Encounter Timeline | The timeline settings, or start and stop a test fight |
 | `/eui dbm [setup\|undo\|apply\|test]` | Deadly Boss Mods | Set up Deadly Boss Mods with EldoUI's profile, switch back, apply it again, or show test timers |
 | `/eui readycheck [post]` | Ready Check Report | Open the ready check report, or post its summary to the group |
+| `/eui awards [everyone\|past\|trophies\|best\|end\|post\|test]` | Run Awards | Open the awards of your last run on a tab, end the run now, post them to the group, or show an example |
+| `/eui layer [swap\|guild\|help\|language\|bar\|options\|on\|off]` | Layer Hop | Open the window on a tab, swap layer, ask your guild, or show and hide the small bar |
 | `/eui routes [dungeon\|import]` | Dungeon Routes | The dungeon map with packs and routes; a name opens that dungeon |
 | `/eui instances [log\|add\|count\|stats\|pvp\|options]` | Instances | The run log, today's Tarnished Undermine Reals and how many instances you entered this hour |
 | `/eui deaths` | Hardcore | Open the Hardcore death log |
@@ -136,12 +139,12 @@ Commands that belong to one module.
 | `/eui quickdraw` | Quickdraw | The Quickdraw menu editor |
 | `/eui hud` | Combat HUD | Combat HUD settings |
 | `/eui threat [on\|off\|focus\|target]` | Combat HUD | EldoUI threat meter |
-| `/eui meter [toggle\|reset]` | Combat HUD | Show or hide Blizzard's damage meter, or clear its fights |
+| `/eui meter [toggle\|reset\|report]` | Combat HUD | Show or hide Blizzard's damage meter, clear its fights, or post the last one to your group (`report healing guild 5`: what, where and how many) |
 | `/eui cursor [on\|off]`, `/eui crosshair [on\|off]` | Combat HUD | Cursor ring, crosshair |
 | `/eui cdm [settings\|import\|capture]` | Cooldown Manager | EldoUI options, Blizzard's settings, import or capture this spec's set |
 | `/eui ranks [undo]` | Action Bars | Show the lower spell ranks on your bars and move them to the highest rank you know with Apply; `undo` puts back the last automatic upgrade |
 | `/eui spells [undo]` | Action Bars | Open the keys and spells preview; `undo` takes the new spells EldoUI last put on your bars off again |
-| `/eui fillbars [undo]` | Action Bars | Fill the empty buttons of bars 4 and 5 with your out-of-combat class spells now; `undo` takes the last fill off again |
+| `/eui fillbars [undo]` | Action Bars | Fill the empty buttons of bars 4 to 6 now: what each bar is for, or your out-of-combat class spells on bars 4 and 5; `undo` takes the last fill off again |
 | `/eui rankcheck` | Action Bars | List and light up the action buttons that hold a lower spell rank |
 | `/eui castfx [test [theme] [seconds] [fail]\|dump]` | Cast Bar Effects | Open the page, play a test cast on every enabled cast bar, or list your spellbook with spell IDs |
 | `/eui sct [test\|move]` | Combat Text | Combat Text settings, sample lines in every area, or move the scroll areas |

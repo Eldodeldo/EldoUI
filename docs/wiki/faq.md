@@ -18,7 +18,7 @@ Tick **Load out of date AddOns** on the AddOns list of the character screen. Thi
 
 ## The Loot Guide says its data is not installed, or chat emoji do not show
 
-The Loot Guide data (`EldoUI_LootData`), the guides (`EldoUI_GuideData`), the gear simulator (`EldoUI_LootSim`), the emoji pictures (`EldoUI_Emoji`), the Danish texts (`EldoUI_Locale_daDK`) and the aura engine (`EldoUI_Auras` and three more) are separate addon folders. They must sit directly in `Interface\AddOns`, next to `EldoUI`, not inside it. A release zip already has them in the right place.
+The Loot Guide data (`EldoUI_LootData`), the guides (`EldoUI_GuideData`), the roads between zones (`EldoUI_MapData`), the games (`EldoUI_Games`), the gear simulator (`EldoUI_LootSim`), the emoji pictures (`EldoUI_Emoji`), the Danish texts (`EldoUI_Locale_daDK`) and the aura engine (`EldoUI_Auras` and three more) are separate addon folders. They must sit directly in `Interface\AddOns`, next to `EldoUI`, not inside it. A release zip already has them in the right place.
 
 ## My auras do not show, or /eui wa says no aura engine is running
 
@@ -80,7 +80,7 @@ EldoUI is its own addon, written from scratch for WoW: Forever with AI assistanc
 
 ## Which layouts can I choose?
 
-EldoUI offers eleven built-in presets, listed in [Layouts and presets](layouts.md). Version 0.7.1000 begins with a fresh EldoUI profile; profile and preset updates are supported from that version onward.
+EldoUI offers twelve built-in presets, listed in [Layouts and presets](layouts.md). Version 0.7.1000 begins with a fresh EldoUI profile; profile and preset updates are supported from that version onward.
 
 ## Can I play EldoUI in Danish?
 

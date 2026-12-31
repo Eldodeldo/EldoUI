@@ -2,17 +2,17 @@
 
 **An AI-made, deeply modular UI for WoW: Forever.**
 
-EldoUI replaces and restyles the whole interface in one addon: unit frames, action bars, nameplates, bags, chat, maps, tooltips and the rest of the interface. Every part is a module you can turn on or off on its own. Pick one of eleven layouts and the role you play, move anything you like, and keep one consistent look across every window.
+EldoUI replaces and restyles the whole interface in one addon: unit frames, action bars, nameplates, bags, chat, maps, tooltips and the rest of the interface. Every part is a module you can turn on or off on its own. Pick one of twelve layouts and the role you play, move anything you like, and keep one consistent look across every window.
 
 EldoUI is built with AI assistance, and it is designed and tested for WoW: Forever.
 
 This README and the [player guide](docs/wiki/getting-started.md) describe EldoUI's setup. Get published downloads from the [releases page](https://github.com/Eldodeldo/EldoUI/releases). [Current release](docs/wiki/current-release.md) provides the release-note reference.
 
-- **101 modules.** Choose the parts you want in the config window or with a command. Supported replacements restore Blizzard's interface when turned off; optional helpers simply stop.
-- **Eleven current layouts, four roles.** Start with EldoUI Center or choose another layout, with automatic scaling from a 1440-unit reference canvas and screen-area controls for ultrawide displays. Melee, Ranged, Healer and Tank add role settings; Healer offers group-frame positions and Tank adds threat colors. Check the layout and style previews for your screen and settings.
+- **104 modules.** Choose the parts you want in the config window or with a command. Supported replacements restore Blizzard's interface when turned off; optional helpers simply stop.
+- **Twelve current layouts, four roles.** Start with EldoUI Center or choose another layout, with automatic scaling from a 1440-unit reference canvas and screen-area controls for ultrawide displays. Melee, Ranged, Healer and Tank add role settings; Healer offers group-frame positions and Tank adds threat colors. Check the layout and style previews for your screen and settings.
 - **Guided setup.** A step-by-step setup picks your scale, layout, look, role, modules, chat and keys on the first login, or sets up everything at once from a preset pack. A short tour explains new parts the first time you meet them.
 - **Key sets.** A key set that belongs to your profile and knows US, UK, Nordic, German and French keyboards. The Keys and spells step shows your keys, class spells and macros first and changes nothing on your bars until you press Apply.
-- **Your layout and look.** `/eui move` opens the available movers, with grid snap and pixel nudging. Fourteen skins set the art, module styles set details such as size and text, and preset packs combine a layout, look and settings. Your dragged positions stay unless you choose to reset them.
+- **Your layout and look.** `/eui move` opens the available movers, with grid snap and pixel nudging. Fifteen skins set the art, module styles set details such as size and text, and preset packs combine a layout, look and settings. Your dragged positions stay unless you choose to reset them.
 - **Undo when you change your mind.** Every layout or pack change can be undone from the alert after the change or with `/eui layout undo`, and a Recent changes list in the config window undoes single settings.
 - **One config window.** Search finds any setting by name, description, or choice, and changed rows are marked.
 - **Ready for your class.** Class layouts fill your cooldown rows and aura groups for each talent tree of all nine classes with one click, and can follow your talents. Reminders, click casting and the Class Bar know your class spells too.
@@ -39,8 +39,8 @@ What changed in each release is in the [changelog](CHANGELOG.md). Updates keep y
 | Chat and social | Chat with history and search, Instant Messages, Chat Bubbles, Chat Input, Player Notes, Streamer Mode |
 | Items and economy | Bags and bank across your characters, Upgrades, Auction House, Merchant, Mail, Trade, Appearances, Profession Planner, Alts |
 | Guides | Eldostar, Loot Guide with Attunements, the My Adventure journal, Zone Quests, Training, Talent Planner, Legacy Planner, Dungeon Routes |
-| Group | Raid Tools, Ready Check Report, Party Quests, Raid Loot, Blessing Plan, Battleground Timers, Instances |
-| Quality of life | Waypoints, Transport Maps, Map Notes, Rare Alerts, Gathering, Fishing, Farming, Flight Games, Finder, Macro Editor, Camp Helper, Mage Travel, Hardcore, and more |
+| Group | Raid Tools, Ready Check Report, Run Awards, Party Quests, Raid Loot, Blessing Plan, Battleground Timers, Instances |
+| Quality of life | Waypoints, Transport Maps, Map Notes, Rare Alerts, Gathering, World Sparkles, Fishing, Farming, Flight Games, Finder, Macro Editor, Camp Helper, Mage Travel, Layer Hop, Hardcore, and more |
 
 The [module list](docs/wiki/modules.md) describes every module and shows which ones start on, and the [feature showcase](docs/showcase/overview.md) goes into detail.
 
@@ -48,7 +48,7 @@ The [module list](docs/wiki/modules.md) describes every module and shows which o
 
 1. Download `EldoUI-<version>.zip` from the [releases page](https://github.com/Eldodeldo/EldoUI/releases).
 2. Close the game and unzip the file into `World of Warcraft\_forever_\Interface\AddOns`. The WoW: Forever beta used the folder `_classic_beta_`; if you played the beta, install EldoUI again into `_forever_`.
-3. Check that these folders sit directly in `AddOns`: `EldoUI`, `EldoUI_LootData`, `EldoUI_GuideData`, `EldoUI_LootSim`, `EldoUI_Emoji`, `EldoUI_Locale_daDK`, `EldoUI_Auras`, `EldoUI_AuraOptions`, `EldoUI_AuraArchive`, and `EldoUI_AuraUpdates`.
+3. Check that these folders sit directly in `AddOns`: `EldoUI`, `EldoUI_LootData`, `EldoUI_GuideData`, `EldoUI_MapData`, `EldoUI_Games`, `EldoUI_LootSim`, `EldoUI_Emoji`, `EldoUI_Locale_daDK`, `EldoUI_Auras`, `EldoUI_AuraOptions`, `EldoUI_AuraArchive`, and `EldoUI_AuraUpdates`.
 4. Start the game, make sure **EldoUI** is ticked in the AddOns list, and log in.
 
 The nine companion folders load only when you need them: the Loot Guide data, the guides, the gear simulator, the chat emoji, the Danish texts, and the four parts of the aura engine.
@@ -132,7 +132,7 @@ Plugins add their own modules to EldoUI through the global `EldoUI` and get a se
 EldoUI is written from scratch for WoW: Forever, and it builds on the work of the WoW addon community:
 
 - **Builds on** the embedded libraries LibStub, CallbackHandler-1.0, and LibActionButton-1.0; open-source code from What's Training?, Molinari, and Forever Journal; loot data from CMaNGOS classic-db and wowsims/forever; guides from the Polestar community guide project; and open fonts, sounds and emoji.
-- **Inspired by** addons players already love, such as ElvUI, EllesmereUI, Plater, Details!, and Leatrix Plus, and by public community layout presets: seven of the eleven built-in layouts take their general idea from one.
+- **Inspired by** addons players already love, such as ElvUI, EllesmereUI, Plater, Details!, and Leatrix Plus, and by public community layout presets: seven of the twelve built-in layouts take their general idea from one.
 
 Thank you to all of their authors. The full list, with every license, is in [Credits and third-party notices](THIRD_PARTY_NOTICES.md) and the [media credits](LICENSES/Media.md).
 
@@ -140,4 +140,4 @@ Thank you to all of their authors. The full list, with every license, is in [Cre
 
 Copyright 2026-2027 Eldodeldo. EldoUI is licensed under the [Apache License, Version 2.0](LICENSE) (see also [NOTICE](NOTICE)).
 
-Bundled libraries, adapted code, data, fonts, and sounds keep their own licenses. The `EldoUI_LootData` folder is licensed under GPL-3.0-or-later because its data comes from CMaNGOS classic-db, and the `EldoUI_GuideData` folder under GPL-3.0 because its guides come from Polestar. The aura engine in `EldoUI_Auras`, `EldoUI_AuraOptions` and `EldoUI_AuraArchive` is licensed under GPL-2.0, like the projects it is built on (see [EldoUI_Auras in the notices](THIRD_PARTY_NOTICES.md)).
+Bundled libraries, adapted code, data, fonts, and sounds keep their own licenses. The `EldoUI_LootData` folder is licensed under GPL-3.0-or-later because its data comes from CMaNGOS classic-db, and the `EldoUI_GuideData` folder under GPL-3.0 because its guides come from Polestar. The `EldoUI_MapData` folder is licensed under GPL-3.0 too: its list of roads between zones comes from Polestar and Carbonite. The aura engine in `EldoUI_Auras`, `EldoUI_AuraOptions` and `EldoUI_AuraArchive` is licensed under GPL-2.0, like the projects it is built on (see [EldoUI_Auras in the notices](THIRD_PARTY_NOTICES.md)).
